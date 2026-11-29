@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "timezone": "Europe/Lisbon",
-  "updated_at": "2026-11-29T21:16:34.986992+00:00",
+  "updated_at": "2026-11-29T21:41:28.888173+00:00",
   "schema_version": 1,
   "score_is_probability": false,
   "settings": {
@@ -24,54 +24,54 @@
     "history_min_sample": 30,
     "history_warning_roi": -10
   },
-  "total_collected": 682,
-  "total_eligible": 182,
+  "total_collected": 690,
+  "total_eligible": 180,
   "total_selected": 0,
   "discarded": {
-    "other_day": 131,
+    "other_day": 150,
     "started_or_soon": 41,
     "stale": 0,
-    "threshold": 336,
+    "threshold": 327,
     "conflict": 0,
     "excluded": 0
   },
   "data": [],
   "watchlist": [
     {
-      "sport": "american_football",
-      "home": "SF 49ers",
-      "away": "SEA Seahawks",
-      "match": "SF 49ers vs SEA Seahawks",
-      "kickoff": "2026-11-29T21:25:00+00:00",
-      "country": "Desconhecido",
-      "competition": "NFL",
-      "market": "MATCH_WINNER",
-      "outcome": "HOME",
-      "selection": "SF 49ers vence",
-      "odds": 2.0,
+      "sport": "football",
+      "home": "Atletico Mineiro",
+      "away": "Vasco Da Gama",
+      "match": "Atletico Mineiro vs Vasco Da Gama",
+      "kickoff": "2026-11-29T22:30:00+00:00",
+      "country": "Brazil",
+      "competition": "Brazil Serie A",
+      "market": "FT_TOTAL_1.5",
+      "outcome": "OVER",
+      "selection": "Mais de 1.5 golos",
+      "odds": null,
       "source_count": 1,
       "sources": [
         {
-          "source": "olbg",
-          "sport": "american_football",
-          "home": "SF 49ers",
-          "away": "SEA Seahawks",
+          "source": "statarea",
+          "sport": "football",
+          "home": "Atletico Mineiro",
+          "away": "Vasco Da Gama",
           "event_date": "2026-11-29",
-          "kickoff": "2026-11-29T21:25:00+00:00",
-          "market": "MATCH_WINNER",
-          "outcome": "HOME",
-          "url": "https://www.olbg.com/betting-tips/American_Football/NFL/NFL/SEA_Seahawks_@_SF_49ers/11?event_id=30420",
-          "fetched_at": "2026-11-29T21:16:27.127132+00:00",
-          "competition": "NFL",
-          "metric": 75.0,
-          "metric_kind": "vote_pct",
-          "votes_for": 15,
-          "votes_total": 20,
-          "odds": 2.0,
+          "kickoff": null,
+          "market": "FT_TOTAL_1.5",
+          "outcome": "OVER",
+          "url": "https://www.statarea.com/olddevices/prediction/2026-11-29/",
+          "fetched_at": "2026-11-29T21:41:24.606533+00:00",
+          "competition": "Brazil Serie A",
+          "metric": 73.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
           "event_id": "",
           "segment": "open",
           "status": "scheduled",
-          "country": "Desconhecido"
+          "country": "Brazil"
         }
       ],
       "status": "awaiting_independent_source",
@@ -84,76 +84,76 @@
     },
     {
       "sport": "football",
-      "home": "Corinthians",
-      "away": "Gremio",
-      "match": "Corinthians vs Gremio",
-      "kickoff": "2026-11-29T21:30:00+00:00",
+      "home": "Atletico Mineiro",
+      "away": "Vasco Da Gama",
+      "match": "Atletico Mineiro vs Vasco Da Gama",
+      "kickoff": "2026-11-29T22:30:00+00:00",
       "country": "Brazil",
       "competition": "Brazil Serie A",
+      "market": "FT_TOTAL_3.5",
+      "outcome": "UNDER",
+      "selection": "Menos de 3.5 golos",
+      "odds": null,
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "statarea",
+          "sport": "football",
+          "home": "Atletico Mineiro",
+          "away": "Vasco Da Gama",
+          "event_date": "2026-11-29",
+          "kickoff": null,
+          "market": "FT_TOTAL_3.5",
+          "outcome": "UNDER",
+          "url": "https://www.statarea.com/olddevices/prediction/2026-11-29/",
+          "fetched_at": "2026-11-29T21:41:24.606533+00:00",
+          "competition": "Brazil Serie A",
+          "metric": 75.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Brazil"
+        }
+      ],
+      "status": "awaiting_independent_source",
+      "is_recommendation": false,
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    },
+    {
+      "sport": "football",
+      "home": "Boca Juniors",
+      "away": "Gimnasia L.P.",
+      "match": "Boca Juniors vs Gimnasia L.P.",
+      "kickoff": "2026-11-29T23:30:00+00:00",
+      "country": "Argentina",
+      "competition": "Argentina Liga Profesional Argentina",
       "market": "FT_1X2",
       "outcome": "HOME",
-      "selection": "Corinthians vence",
-      "odds": 1.65,
+      "selection": "Boca Juniors vence",
+      "odds": null,
       "source_count": 1,
       "sources": [
         {
-          "source": "olbg",
+          "source": "betclan",
           "sport": "football",
-          "home": "Corinthians",
-          "away": "Gremio",
+          "home": "Boca Juniors",
+          "away": "Gimnasia L.P.",
           "event_date": "2026-11-29",
-          "kickoff": "2026-11-29T21:30:00+00:00",
+          "kickoff": null,
           "market": "FT_1X2",
           "outcome": "HOME",
-          "url": "https://www.olbg.com/betting-tips/Football/World_Competitions/Brazil_Serie_A/Corinthians_v_Gremio/1?event_id=2050150",
-          "fetched_at": "2026-11-29T21:16:26.647116+00:00",
-          "competition": "Brazil Serie A",
-          "metric": 80.0,
-          "metric_kind": "vote_pct",
-          "votes_for": 12,
-          "votes_total": 15,
-          "odds": 1.65,
-          "event_id": "",
-          "segment": "open",
-          "status": "scheduled",
-          "country": "Brazil"
-        }
-      ],
-      "status": "awaiting_independent_source",
-      "is_recommendation": false,
-      "fixture_verification": {
-        "source": "openligadb_calendar",
-        "counts_as_prediction": false,
-        "status": "out_of_scope"
-      }
-    },
-    {
-      "sport": "football",
-      "home": "Corinthians",
-      "away": "Gremio",
-      "match": "Corinthians vs Gremio",
-      "kickoff": "2026-11-29T21:30:00+00:00",
-      "country": "Brazil",
-      "competition": "Brazil Serie A",
-      "market": "FT_TOTAL_1.5",
-      "outcome": "OVER",
-      "selection": "Mais de 1.5 golos",
-      "odds": null,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "statarea",
-          "sport": "football",
-          "home": "Corinthians",
-          "away": "Gremio",
-          "event_date": "2026-11-29",
-          "kickoff": null,
-          "market": "FT_TOTAL_1.5",
-          "outcome": "OVER",
-          "url": "https://www.statarea.com/olddevices/prediction/2026-11-29/",
-          "fetched_at": "2026-11-29T21:16:30.331469+00:00",
-          "competition": "Brazil Serie A",
-          "metric": 73.0,
+          "url": "https://www.betclan.com/predictionsdetails/football/1652887/boca-juniors-v-gimnasia-l.p.-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-11-29T21:41:27.202193+00:00",
+          "competition": "Argentina Liga Profesional Argentina",
+          "metric": 68.0,
           "metric_kind": "model_pct",
           "votes_for": 0,
           "votes_total": 0,
@@ -161,232 +161,7 @@
           "event_id": "",
           "segment": "open",
           "status": "scheduled",
-          "country": "Brazil"
-        }
-      ],
-      "status": "awaiting_independent_source",
-      "is_recommendation": false,
-      "fixture_verification": {
-        "source": "openligadb_calendar",
-        "counts_as_prediction": false,
-        "status": "out_of_scope"
-      }
-    },
-    {
-      "sport": "football",
-      "home": "Corinthians",
-      "away": "Gremio",
-      "match": "Corinthians vs Gremio",
-      "kickoff": "2026-11-29T21:30:00+00:00",
-      "country": "Brazil",
-      "competition": "Brazil Serie A",
-      "market": "FT_TOTAL_3.5",
-      "outcome": "UNDER",
-      "selection": "Menos de 3.5 golos",
-      "odds": null,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "statarea",
-          "sport": "football",
-          "home": "Corinthians",
-          "away": "Gremio",
-          "event_date": "2026-11-29",
-          "kickoff": null,
-          "market": "FT_TOTAL_3.5",
-          "outcome": "UNDER",
-          "url": "https://www.statarea.com/olddevices/prediction/2026-11-29/",
-          "fetched_at": "2026-11-29T21:16:30.331469+00:00",
-          "competition": "Brazil Serie A",
-          "metric": 75.0,
-          "metric_kind": "model_pct",
-          "votes_for": 0,
-          "votes_total": 0,
-          "odds": null,
-          "event_id": "",
-          "segment": "open",
-          "status": "scheduled",
-          "country": "Brazil"
-        }
-      ],
-      "status": "awaiting_independent_source",
-      "is_recommendation": false,
-      "fixture_verification": {
-        "source": "openligadb_calendar",
-        "counts_as_prediction": false,
-        "status": "out_of_scope"
-      }
-    },
-    {
-      "sport": "football",
-      "home": "Internacional",
-      "away": "Bragantino",
-      "match": "Internacional vs Bragantino",
-      "kickoff": "2026-11-29T21:30:00+00:00",
-      "country": "Brazil",
-      "competition": "Brazil Serie A",
-      "market": "FT_TOTAL_1.5",
-      "outcome": "OVER",
-      "selection": "Mais de 1.5 golos",
-      "odds": null,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "statarea",
-          "sport": "football",
-          "home": "Internacional",
-          "away": "Bragantino",
-          "event_date": "2026-11-29",
-          "kickoff": null,
-          "market": "FT_TOTAL_1.5",
-          "outcome": "OVER",
-          "url": "https://www.statarea.com/olddevices/prediction/2026-11-29/",
-          "fetched_at": "2026-11-29T21:16:30.331469+00:00",
-          "competition": "Brazil Serie A",
-          "metric": 81.0,
-          "metric_kind": "model_pct",
-          "votes_for": 0,
-          "votes_total": 0,
-          "odds": null,
-          "event_id": "",
-          "segment": "open",
-          "status": "scheduled",
-          "country": "Brazil"
-        }
-      ],
-      "status": "awaiting_independent_source",
-      "is_recommendation": false,
-      "fixture_verification": {
-        "source": "openligadb_calendar",
-        "counts_as_prediction": false,
-        "status": "out_of_scope"
-      }
-    },
-    {
-      "sport": "football",
-      "home": "Internacional",
-      "away": "Bragantino",
-      "match": "Internacional vs Bragantino",
-      "kickoff": "2026-11-29T21:30:00+00:00",
-      "country": "Brazil",
-      "competition": "Brazil Serie A",
-      "market": "FT_TOTAL_3.5",
-      "outcome": "UNDER",
-      "selection": "Menos de 3.5 golos",
-      "odds": null,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "statarea",
-          "sport": "football",
-          "home": "Internacional",
-          "away": "Bragantino",
-          "event_date": "2026-11-29",
-          "kickoff": null,
-          "market": "FT_TOTAL_3.5",
-          "outcome": "UNDER",
-          "url": "https://www.statarea.com/olddevices/prediction/2026-11-29/",
-          "fetched_at": "2026-11-29T21:16:30.331469+00:00",
-          "competition": "Brazil Serie A",
-          "metric": 73.0,
-          "metric_kind": "model_pct",
-          "votes_for": 0,
-          "votes_total": 0,
-          "odds": null,
-          "event_id": "",
-          "segment": "open",
-          "status": "scheduled",
-          "country": "Brazil"
-        }
-      ],
-      "status": "awaiting_independent_source",
-      "is_recommendation": false,
-      "fixture_verification": {
-        "source": "openligadb_calendar",
-        "counts_as_prediction": false,
-        "status": "out_of_scope"
-      }
-    },
-    {
-      "sport": "football",
-      "home": "Mirassol",
-      "away": "Atletico Paranaense",
-      "match": "Mirassol vs Atletico Paranaense",
-      "kickoff": "2026-11-29T21:30:00+00:00",
-      "country": "Brazil",
-      "competition": "Brazil Serie A",
-      "market": "FT_BTTS",
-      "outcome": "YES",
-      "selection": "Ambas marcam: sim",
-      "odds": null,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "statarea",
-          "sport": "football",
-          "home": "Mirassol",
-          "away": "Atletico Paranaense",
-          "event_date": "2026-11-29",
-          "kickoff": null,
-          "market": "FT_BTTS",
-          "outcome": "YES",
-          "url": "https://www.statarea.com/olddevices/prediction/2026-11-29/",
-          "fetched_at": "2026-11-29T21:16:30.331469+00:00",
-          "competition": "Brazil Serie A",
-          "metric": 66.0,
-          "metric_kind": "model_pct",
-          "votes_for": 0,
-          "votes_total": 0,
-          "odds": null,
-          "event_id": "",
-          "segment": "open",
-          "status": "scheduled",
-          "country": "Brazil"
-        }
-      ],
-      "status": "awaiting_independent_source",
-      "is_recommendation": false,
-      "fixture_verification": {
-        "source": "openligadb_calendar",
-        "counts_as_prediction": false,
-        "status": "out_of_scope"
-      }
-    },
-    {
-      "sport": "football",
-      "home": "Mirassol",
-      "away": "Atletico Paranaense",
-      "match": "Mirassol vs Atletico Paranaense",
-      "kickoff": "2026-11-29T21:30:00+00:00",
-      "country": "Brazil",
-      "competition": "Brazil Serie A",
-      "market": "FT_TOTAL_1.5",
-      "outcome": "OVER",
-      "selection": "Mais de 1.5 golos",
-      "odds": null,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "statarea",
-          "sport": "football",
-          "home": "Mirassol",
-          "away": "Atletico Paranaense",
-          "event_date": "2026-11-29",
-          "kickoff": null,
-          "market": "FT_TOTAL_1.5",
-          "outcome": "OVER",
-          "url": "https://www.statarea.com/olddevices/prediction/2026-11-29/",
-          "fetched_at": "2026-11-29T21:16:30.331469+00:00",
-          "competition": "Brazil Serie A",
-          "metric": 88.0,
-          "metric_kind": "model_pct",
-          "votes_for": 0,
-          "votes_total": 0,
-          "odds": null,
-          "event_id": "",
-          "segment": "open",
-          "status": "scheduled",
-          "country": "Brazil"
+          "country": "Argentina"
         }
       ],
       "status": "awaiting_independent_source",
@@ -403,34 +178,34 @@
   "diagnostics": {
     "coverage": "partial",
     "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
-    "today_forecasts": 551,
-    "today_events": 255,
-    "eligible_forecasts": 182,
-    "eligible_events": 110,
+    "today_forecasts": 540,
+    "today_events": 253,
+    "eligible_forecasts": 180,
+    "eligible_events": 109,
     "threshold_reasons": {
-      "insufficient_votes": 9,
-      "below_source_threshold": 321,
-      "missing_metric": 6
+      "insufficient_votes": 7,
+      "missing_metric": 6,
+      "below_source_threshold": 314
     },
     "comparison_rejections": {
-      "insufficient_sources": 12,
-      "missing_kickoff": 162,
+      "insufficient_sources": 3,
+      "missing_kickoff": 169,
       "odds_filter": 0,
       "below_consensus_score": 0
     },
-    "watchlist_total": 12,
+    "watchlist_total": 3,
     "by_source": [
       {
         "id": "betclan",
         "collected": 40,
-        "today": 8,
+        "today": 2,
         "eligible": 1
       },
       {
         "id": "olbg",
-        "collected": 108,
-        "today": 12,
-        "eligible": 2
+        "collected": 116,
+        "today": 7,
+        "eligible": 0
       },
       {
         "id": "protipster",
@@ -460,8 +235,8 @@
     "by_sport": [
       {
         "id": "football",
-        "forecasts": 544,
-        "eligible": 181,
+        "forecasts": 535,
+        "eligible": 180,
         "events": 248,
         "confirmed": 0,
         "sources": [
@@ -501,13 +276,11 @@
       },
       {
         "id": "american_football",
-        "forecasts": 2,
-        "eligible": 1,
-        "events": 2,
+        "forecasts": 0,
+        "eligible": 0,
+        "events": 0,
         "confirmed": 0,
-        "sources": [
-          "olbg"
-        ]
+        "sources": []
       }
     ]
   },
@@ -515,7 +288,7 @@
     {
       "date": "2026-11-30",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-11-29T21:16:34.986992+00:00",
+      "updated_at": "2026-11-29T21:41:28.888173+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -538,14 +311,14 @@
         "history_min_sample": 30,
         "history_warning_roi": -10
       },
-      "total_collected": 682,
+      "total_collected": 690,
       "total_eligible": 5,
       "total_selected": 0,
       "discarded": {
-        "other_day": 641,
+        "other_day": 638,
         "started_or_soon": 0,
         "stale": 0,
-        "threshold": 36,
+        "threshold": 47,
         "conflict": 0,
         "excluded": 0
       },
@@ -574,7 +347,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1558286/miedz-legnica-v-polonia-bytom-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-11-29T21:16:34.186932+00:00",
+              "fetched_at": "2026-11-29T21:41:28.138112+00:00",
               "competition": "Poland I Liga",
               "metric": 65.0,
               "metric_kind": "model_pct",
@@ -619,7 +392,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1584476/be%C5%9Fikta%C5%9F-v-galatasaray-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-11-29T21:16:34.015902+00:00",
+              "fetched_at": "2026-11-29T21:41:27.763967+00:00",
               "competition": "Türkiye Süper Lig",
               "metric": 66.0,
               "metric_kind": "model_pct",
@@ -664,7 +437,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1555554/maccabi-netanya-v-hapoel-beer-sheva-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-11-29T21:16:34.256891+00:00",
+              "fetched_at": "2026-11-29T21:41:28.100479+00:00",
               "competition": "Israel Ligat Haal",
               "metric": 65.0,
               "metric_kind": "model_pct",
@@ -709,7 +482,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.betclan.com/predictionsdetails/football/1575547/benfica-v-famalicao-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-11-29T21:16:33.912487+00:00",
+              "fetched_at": "2026-11-29T21:41:27.863906+00:00",
               "competition": "Portugal Primeira Liga",
               "metric": 85.0,
               "metric_kind": "model_pct",
@@ -754,7 +527,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1575547/benfica-v-famalicao-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-11-29T21:16:33.912487+00:00",
+              "fetched_at": "2026-11-29T21:41:27.863906+00:00",
               "competition": "Portugal Primeira Liga",
               "metric": 68.0,
               "metric_kind": "model_pct",
@@ -781,13 +554,13 @@
       "diagnostics": {
         "coverage": "partial",
         "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
-        "today_forecasts": 41,
-        "today_events": 23,
+        "today_forecasts": 52,
+        "today_events": 30,
         "eligible_forecasts": 5,
         "eligible_events": 4,
         "threshold_reasons": {
-          "insufficient_votes": 23,
-          "below_source_threshold": 13
+          "insufficient_votes": 30,
+          "below_source_threshold": 17
         },
         "comparison_rejections": {
           "insufficient_sources": 5,
@@ -800,13 +573,13 @@
           {
             "id": "betclan",
             "collected": 40,
-            "today": 18,
+            "today": 22,
             "eligible": 5
           },
           {
             "id": "olbg",
-            "collected": 108,
-            "today": 23,
+            "collected": 116,
+            "today": 30,
             "eligible": 0
           },
           {
@@ -837,9 +610,9 @@
         "by_sport": [
           {
             "id": "football",
-            "forecasts": 32,
+            "forecasts": 41,
             "eligible": 5,
-            "events": 14,
+            "events": 19,
             "confirmed": 0,
             "sources": [
               "betclan",
@@ -848,9 +621,9 @@
           },
           {
             "id": "tennis",
-            "forecasts": 4,
+            "forecasts": 6,
             "eligible": 0,
-            "events": 4,
+            "events": 6,
             "confirmed": 0,
             "sources": [
               "olbg"
@@ -898,7 +671,7 @@
     {
       "date": "2026-12-01",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-11-29T21:16:34.986992+00:00",
+      "updated_at": "2026-11-29T21:41:28.888173+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -921,14 +694,14 @@
         "history_min_sample": 30,
         "history_warning_roi": -10
       },
-      "total_collected": 682,
-      "total_eligible": 4,
+      "total_collected": 690,
+      "total_eligible": 5,
       "total_selected": 0,
       "discarded": {
-        "other_day": 647,
+        "other_day": 651,
         "started_or_soon": 0,
         "stale": 0,
-        "threshold": 31,
+        "threshold": 34,
         "conflict": 0,
         "excluded": 0
       },
@@ -957,7 +730,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1564440/blackpool-v-luton-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-11-29T21:16:34.954772+00:00",
+              "fetched_at": "2026-11-29T21:41:28.527854+00:00",
               "competition": "England League One",
               "metric": 88.0,
               "metric_kind": "model_pct",
@@ -1002,7 +775,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1563891/crawley-town-v-port-vale-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-11-29T21:16:34.694270+00:00",
+              "fetched_at": "2026-11-29T21:41:28.622005+00:00",
               "competition": "England League Two",
               "metric": 88.0,
               "metric_kind": "model_pct",
@@ -1013,6 +786,51 @@
               "segment": "open",
               "status": "scheduled",
               "country": "England"
+            }
+          ],
+          "status": "awaiting_independent_source",
+          "is_recommendation": false,
+          "fixture_verification": {
+            "source": "openligadb_calendar",
+            "counts_as_prediction": false,
+            "status": "out_of_scope"
+          }
+        },
+        {
+          "sport": "football",
+          "home": "Dunfermline",
+          "away": "Arbroath",
+          "match": "Dunfermline vs Arbroath",
+          "kickoff": "2026-12-01T19:45:00+00:00",
+          "country": "Scotland",
+          "competition": "Scotland Championship",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "selection": "Dunfermline vence",
+          "odds": null,
+          "source_count": 1,
+          "sources": [
+            {
+              "source": "betclan",
+              "sport": "football",
+              "home": "Dunfermline",
+              "away": "Arbroath",
+              "event_date": "2026-12-01",
+              "kickoff": null,
+              "market": "FT_1X2",
+              "outcome": "HOME",
+              "url": "https://www.betclan.com/predictionsdetails/football/1556897/dunfermline-v-arbroath-prediction-h2h-tip-and-match-preview/",
+              "fetched_at": "2026-11-29T21:41:28.851407+00:00",
+              "competition": "Scotland Championship",
+              "metric": 72.0,
+              "metric_kind": "model_pct",
+              "votes_for": 0,
+              "votes_total": 0,
+              "odds": null,
+              "event_id": "",
+              "segment": "open",
+              "status": "scheduled",
+              "country": "Scotland"
             }
           ],
           "status": "awaiting_independent_source",
@@ -1047,7 +865,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1563893/grimsby-v-colchester-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-11-29T21:16:34.317962+00:00",
+              "fetched_at": "2026-11-29T21:41:28.351619+00:00",
               "competition": "England League Two",
               "metric": 88.0,
               "metric_kind": "model_pct",
@@ -1092,7 +910,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1564444/huddersfield-v-stevenage-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-11-29T21:16:34.479840+00:00",
+              "fetched_at": "2026-11-29T21:41:28.496131+00:00",
               "competition": "England League One",
               "metric": 88.0,
               "metric_kind": "model_pct",
@@ -1119,32 +937,32 @@
       "diagnostics": {
         "coverage": "partial",
         "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
-        "today_forecasts": 35,
-        "today_events": 21,
-        "eligible_forecasts": 4,
-        "eligible_events": 4,
+        "today_forecasts": 39,
+        "today_events": 23,
+        "eligible_forecasts": 5,
+        "eligible_events": 5,
         "threshold_reasons": {
-          "insufficient_votes": 21,
-          "below_source_threshold": 10
+          "insufficient_votes": 23,
+          "below_source_threshold": 11
         },
         "comparison_rejections": {
-          "insufficient_sources": 4,
+          "insufficient_sources": 5,
           "missing_kickoff": 0,
           "odds_filter": 0,
           "below_consensus_score": 0
         },
-        "watchlist_total": 4,
+        "watchlist_total": 5,
         "by_source": [
           {
             "id": "betclan",
             "collected": 40,
-            "today": 14,
-            "eligible": 4
+            "today": 16,
+            "eligible": 5
           },
           {
             "id": "olbg",
-            "collected": 108,
-            "today": 21,
+            "collected": 116,
+            "today": 23,
             "eligible": 0
           },
           {
@@ -1175,9 +993,9 @@
         "by_sport": [
           {
             "id": "football",
-            "forecasts": 31,
-            "eligible": 4,
-            "events": 17,
+            "forecasts": 34,
+            "eligible": 5,
+            "events": 18,
             "confirmed": 0,
             "sources": [
               "betclan",
@@ -1204,9 +1022,9 @@
           },
           {
             "id": "hockey",
-            "forecasts": 2,
+            "forecasts": 3,
             "eligible": 0,
-            "events": 2,
+            "events": 3,
             "confirmed": 0,
             "sources": [
               "olbg"
@@ -1254,7 +1072,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-11-29T21:16:34.986992+00:00",
+    "generated_at": "2026-11-29T21:41:28.888173+00:00",
     "window_from": "2026-11-29",
     "window_through": "2026-12-01",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -6542,6 +6360,15 @@
     {
       "id": "espn",
       "name": "ESPN",
+      "resource": "soccer/all/20261130",
+      "checked_at": "2026-11-29T21:41:28.888173+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-11-30T00:41:28.888173+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
       "resource": "soccer/all/20261129",
       "checked_at": "2026-11-29T20:51:32.392510+00:00",
       "collected": 1,
@@ -6552,10 +6379,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/tur.1/20261129",
-      "checked_at": "2026-11-29T18:28:03.102054+00:00",
+      "checked_at": "2026-11-29T21:41:28.888173+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-11-29T21:28:03.102054+00:00"
+      "status": "ok",
+      "next_check_at": "2026-11-30T00:41:28.888173+00:00"
     },
     {
       "id": "espn",
@@ -6618,16 +6445,16 @@
       "id": "olbg",
       "name": "OLBG",
       "status": "ok",
-      "collected": 108,
-      "raw_rows": 172,
+      "collected": 116,
+      "raw_rows": 170,
       "message": "Recolha concluída",
       "pages": [
         {
           "id": "olbg",
           "url": "https://www.olbg.com/betting-tips/American_Football/11",
           "status": "ok",
-          "raw_rows": 4,
-          "collected": 4,
+          "raw_rows": 2,
+          "collected": 2,
           "missing_scores": 0,
           "message": "Recolha concluída"
         },
@@ -6645,7 +6472,7 @@
           "url": "https://www.olbg.com/betting-tips/Football/1",
           "status": "ok",
           "raw_rows": 100,
-          "collected": 88,
+          "collected": 95,
           "missing_scores": 0,
           "message": "Recolha concluída"
         },
@@ -6654,7 +6481,7 @@
           "url": "https://www.olbg.com/betting-tips/Ice_Hockey/13",
           "status": "ok",
           "raw_rows": 40,
-          "collected": 4,
+          "collected": 5,
           "missing_scores": 0,
           "message": "Recolha concluída"
         },
@@ -6663,13 +6490,13 @@
           "url": "https://www.olbg.com/betting-tips/Tennis/3",
           "status": "ok",
           "raw_rows": 15,
-          "collected": 5,
+          "collected": 7,
           "missing_scores": 0,
           "message": "Recolha concluída"
         }
       ],
-      "today": 12,
-      "eligible": 2
+      "today": 7,
+      "eligible": 0
     },
     {
       "id": "forebet",
@@ -6848,7 +6675,7 @@
       "indexed_by_date": [
         {
           "date": "2026-11-29",
-          "fixtures": 36
+          "fixtures": 30
         },
         {
           "date": "2026-11-30",
@@ -6863,7 +6690,7 @@
         {
           "date": "2026-11-29",
           "sport": "football",
-          "fixtures": 17
+          "fixtures": 12
         },
         {
           "date": "2026-11-29",
@@ -6873,7 +6700,7 @@
         {
           "date": "2026-11-29",
           "sport": "basketball",
-          "fixtures": 16
+          "fixtures": 15
         },
         {
           "date": "2026-11-29",
@@ -6994,21 +6821,6 @@
           "indexed_fixtures": 2
         },
         {
-          "url": "https://www.betclan.com/predictionsdetails/football/1492473/corinthians-v-gremio-prediction-h2h-tip-and-match-preview/",
-          "status": "ok",
-          "collected": 2
-        },
-        {
-          "url": "https://www.betclan.com/predictionsdetails/football/1492476/internacional-v-rb-bragantino-prediction-h2h-tip-and-match-preview/",
-          "status": "ok",
-          "collected": 2
-        },
-        {
-          "url": "https://www.betclan.com/predictionsdetails/football/1492477/mirassol-v-atletico-paranaense-prediction-h2h-tip-and-match-preview/",
-          "status": "ok",
-          "collected": 2
-        },
-        {
           "url": "https://www.betclan.com/predictionsdetails/football/1652887/boca-juniors-v-gimnasia-l.p.-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
@@ -7039,12 +6851,12 @@
           "collected": 0
         },
         {
-          "url": "https://www.betclan.com/predictionsdetails/football/1575547/benfica-v-famalicao-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/predictionsdetails/football/1584481/g%C3%B6ztepe-v-trabzonspor-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
         },
         {
-          "url": "https://www.betclan.com/predictionsdetails/football/1584481/g%C3%B6ztepe-v-trabzonspor-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/predictionsdetails/football/1575547/benfica-v-famalicao-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
         },
@@ -7069,6 +6881,16 @@
           "collected": 2
         },
         {
+          "url": "https://www.betclan.com/predictionsdetails/football/1576539/academica-v-torreense-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
+        },
+        {
+          "url": "https://www.betclan.com/predictionsdetails/football/1601626/catanzaro-v-avellino-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
+        },
+        {
           "url": "https://www.betclan.com/predictionsdetails/football/1557491/coventry-v-ipswich-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
@@ -7079,12 +6901,12 @@
           "collected": 2
         },
         {
-          "url": "https://www.betclan.com/predictionsdetails/football/1564444/huddersfield-v-stevenage-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/predictionsdetails/football/1564445/leyton-orient-v-peterborough-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
         },
         {
-          "url": "https://www.betclan.com/predictionsdetails/football/1564445/leyton-orient-v-peterborough-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/predictionsdetails/football/1564444/huddersfield-v-stevenage-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
         },
@@ -7104,20 +6926,25 @@
           "collected": 2
         },
         {
+          "url": "https://www.betclan.com/predictionsdetails/football/1556897/dunfermline-v-arbroath-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
+        },
+        {
           "url": "https://www.betclan.com/icehockey/predictionsdetails/205115848/Zug-vs-Ambri-Piotta-prediction-h2h-tip-and-match-preview/",
           "status": "partial",
           "collected": 0
         }
       ],
-      "today": 8,
+      "today": 2,
       "eligible": 1
     }
   ],
   "request_id": "",
-  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/46311186758",
+  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/46313518550",
   "status": "partial",
   "pipeline_health": {
-    "checked_at": "2026-11-29T21:16:34.986992+00:00",
+    "checked_at": "2026-11-29T21:41:28.888173+00:00",
     "schedule": "13,43 * * * *",
     "timezone": "UTC",
     "workflow_state": "active",
