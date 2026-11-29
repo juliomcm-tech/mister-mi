@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "timezone": "Europe/Lisbon",
-  "updated_at": "2026-11-29T18:28:03.102054+00:00",
+  "updated_at": "2026-11-29T18:53:09.956362+00:00",
   "schema_version": 1,
   "score_is_probability": false,
   "settings": {
@@ -24,18 +24,90 @@
     "history_min_sample": 30,
     "history_warning_roi": -10
   },
-  "total_collected": 1013,
-  "total_eligible": 336,
-  "total_selected": 0,
+  "total_collected": 820,
+  "total_eligible": 244,
+  "total_selected": 1,
   "discarded": {
-    "other_day": 103,
-    "started_or_soon": 51,
+    "other_day": 99,
+    "started_or_soon": 39,
     "stale": 0,
-    "threshold": 537,
+    "threshold": 445,
     "conflict": 0,
     "excluded": 0
   },
-  "data": [],
+  "data": [
+    {
+      "id": "366d96f400537f72",
+      "sport": "football",
+      "home": "Jagiellonia",
+      "away": "Radomiak Radom",
+      "match": "Jagiellonia vs Radomiak Radom",
+      "competition": "Poland Ekstraklasa",
+      "kickoff": "2026-11-29T19:15:00+00:00",
+      "market": "FT_TOTAL_2.5",
+      "country": "Poland",
+      "odds": null,
+      "odds_source": null,
+      "odds_observed_at": null,
+      "outcome": "OVER",
+      "selection": "Mais de 2.5 golos",
+      "score": 70.4,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Jagiellonia",
+          "away": "Radomiak Radom",
+          "event_date": "2026-11-29",
+          "kickoff": null,
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.betclan.com/predictionsdetails/football/1553237/jagiellonia-v-radomiak-radom-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-11-29T18:53:08.264003+00:00",
+          "competition": "Poland Ekstraklasa",
+          "metric": 72.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Poland"
+        },
+        {
+          "source": "statarea",
+          "sport": "football",
+          "home": "Jagiellonia",
+          "away": "Radomiak Radom",
+          "event_date": "2026-11-29",
+          "kickoff": null,
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.statarea.com/olddevices/prediction/2026-11-29/",
+          "fetched_at": "2026-11-29T18:53:03.078119+00:00",
+          "competition": "Poland Ekstraklasa",
+          "metric": 68.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Poland"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    }
+  ],
   "watchlist": [
     {
       "sport": "football",
@@ -61,7 +133,7 @@
           "market": "FT_TOTAL_1.5",
           "outcome": "OVER",
           "url": "https://www.statarea.com/olddevices/prediction/2026-11-29/",
-          "fetched_at": "2026-11-29T18:27:57.766511+00:00",
+          "fetched_at": "2026-11-29T18:53:03.078119+00:00",
           "competition": "Brazil Serie A",
           "metric": 86.0,
           "metric_kind": "model_pct",
@@ -106,7 +178,7 @@
           "market": "FT_TOTAL_3.5",
           "outcome": "UNDER",
           "url": "https://www.statarea.com/olddevices/prediction/2026-11-29/",
-          "fetched_at": "2026-11-29T18:27:57.766511+00:00",
+          "fetched_at": "2026-11-29T18:53:03.078119+00:00",
           "competition": "Brazil Serie A",
           "metric": 67.0,
           "metric_kind": "model_pct",
@@ -151,7 +223,7 @@
           "market": "FT_TOTAL_1.5",
           "outcome": "OVER",
           "url": "https://www.statarea.com/olddevices/prediction/2026-11-29/",
-          "fetched_at": "2026-11-29T18:27:57.766511+00:00",
+          "fetched_at": "2026-11-29T18:53:03.078119+00:00",
           "competition": "Brazil Serie A",
           "metric": 78.0,
           "metric_kind": "model_pct",
@@ -196,7 +268,7 @@
           "market": "FT_TOTAL_3.5",
           "outcome": "UNDER",
           "url": "https://www.statarea.com/olddevices/prediction/2026-11-29/",
-          "fetched_at": "2026-11-29T18:27:57.766511+00:00",
+          "fetched_at": "2026-11-29T18:53:03.078119+00:00",
           "competition": "Brazil Serie A",
           "metric": 72.0,
           "metric_kind": "model_pct",
@@ -207,6 +279,51 @@
           "segment": "open",
           "status": "scheduled",
           "country": "Brazil"
+        }
+      ],
+      "status": "awaiting_independent_source",
+      "is_recommendation": false,
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    },
+    {
+      "sport": "football",
+      "home": "Jagiellonia",
+      "away": "Radomiak Radom",
+      "match": "Jagiellonia vs Radomiak Radom",
+      "kickoff": "2026-11-29T19:15:00+00:00",
+      "country": "Poland",
+      "competition": "Poland Ekstraklasa",
+      "market": "FT_TOTAL_1.5",
+      "outcome": "OVER",
+      "selection": "Mais de 1.5 golos",
+      "odds": null,
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "statarea",
+          "sport": "football",
+          "home": "Jagiellonia",
+          "away": "Radomiak Radom",
+          "event_date": "2026-11-29",
+          "kickoff": null,
+          "market": "FT_TOTAL_1.5",
+          "outcome": "OVER",
+          "url": "https://www.statarea.com/olddevices/prediction/2026-11-29/",
+          "fetched_at": "2026-11-29T18:53:03.078119+00:00",
+          "competition": "Poland Ekstraklasa",
+          "metric": 84.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Poland"
         }
       ],
       "status": "awaiting_independent_source",
@@ -241,7 +358,7 @@
           "market": "FT_TOTAL_1.5",
           "outcome": "OVER",
           "url": "https://www.statarea.com/olddevices/prediction/2026-11-29/",
-          "fetched_at": "2026-11-29T18:27:57.766511+00:00",
+          "fetched_at": "2026-11-29T18:53:03.078119+00:00",
           "competition": "Italy Serie A",
           "metric": 82.0,
           "metric_kind": "model_pct",
@@ -286,7 +403,7 @@
           "market": "FT_TOTAL_3.5",
           "outcome": "UNDER",
           "url": "https://www.statarea.com/olddevices/prediction/2026-11-29/",
-          "fetched_at": "2026-11-29T18:27:57.766511+00:00",
+          "fetched_at": "2026-11-29T18:53:03.078119+00:00",
           "competition": "Italy Serie A",
           "metric": 68.0,
           "metric_kind": "model_pct",
@@ -331,54 +448,9 @@
           "market": "FT_TOTAL_1.5",
           "outcome": "OVER",
           "url": "https://www.statarea.com/olddevices/prediction/2026-11-29/",
-          "fetched_at": "2026-11-29T18:27:57.766511+00:00",
+          "fetched_at": "2026-11-29T18:53:03.078119+00:00",
           "competition": "France Ligue 1",
           "metric": 81.0,
-          "metric_kind": "model_pct",
-          "votes_for": 0,
-          "votes_total": 0,
-          "odds": null,
-          "event_id": "",
-          "segment": "open",
-          "status": "scheduled",
-          "country": "France"
-        }
-      ],
-      "status": "awaiting_independent_source",
-      "is_recommendation": false,
-      "fixture_verification": {
-        "source": "openligadb_calendar",
-        "counts_as_prediction": false,
-        "status": "out_of_scope"
-      }
-    },
-    {
-      "sport": "football",
-      "home": "Lyon",
-      "away": "Monaco",
-      "match": "Lyon vs Monaco",
-      "kickoff": "2026-11-29T19:45:00+00:00",
-      "country": "France",
-      "competition": "France Ligue 1",
-      "market": "FT_TOTAL_3.5",
-      "outcome": "UNDER",
-      "selection": "Menos de 3.5 golos",
-      "odds": null,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "statarea",
-          "sport": "football",
-          "home": "Lyon",
-          "away": "Monaco",
-          "event_date": "2026-11-29",
-          "kickoff": null,
-          "market": "FT_TOTAL_3.5",
-          "outcome": "UNDER",
-          "url": "https://www.statarea.com/olddevices/prediction/2026-11-29/",
-          "fetched_at": "2026-11-29T18:27:57.766511+00:00",
-          "competition": "France Ligue 1",
-          "metric": 68.0,
           "metric_kind": "model_pct",
           "votes_for": 0,
           "votes_total": 0,
@@ -403,18 +475,18 @@
   "diagnostics": {
     "coverage": "partial",
     "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
-    "today_forecasts": 910,
-    "today_events": 313,
-    "eligible_forecasts": 336,
-    "eligible_events": 176,
+    "today_forecasts": 721,
+    "today_events": 282,
+    "eligible_forecasts": 244,
+    "eligible_events": 137,
     "threshold_reasons": {
-      "insufficient_votes": 21,
-      "below_source_threshold": 513,
-      "missing_metric": 3
+      "insufficient_votes": 22,
+      "below_source_threshold": 417,
+      "missing_metric": 6
     },
     "comparison_rejections": {
       "insufficient_sources": 24,
-      "missing_kickoff": 296,
+      "missing_kickoff": 210,
       "odds_filter": 0,
       "below_consensus_score": 0
     },
@@ -422,15 +494,15 @@
     "by_source": [
       {
         "id": "betclan",
-        "collected": 46,
-        "today": 22,
-        "eligible": 2
+        "collected": 44,
+        "today": 24,
+        "eligible": 3
       },
       {
         "id": "olbg",
-        "collected": 104,
-        "today": 28,
-        "eligible": 1
+        "collected": 103,
+        "today": 27,
+        "eligible": 0
       },
       {
         "id": "protipster",
@@ -440,9 +512,9 @@
       },
       {
         "id": "statarea",
-        "collected": 660,
-        "today": 660,
-        "eligible": 296
+        "collected": 470,
+        "today": 470,
+        "eligible": 204
       },
       {
         "id": "vitibet",
@@ -460,10 +532,10 @@
     "by_sport": [
       {
         "id": "football",
-        "forecasts": 900,
-        "eligible": 336,
-        "events": 303,
-        "confirmed": 0,
+        "forecasts": 710,
+        "eligible": 244,
+        "events": 271,
+        "confirmed": 1,
         "sources": [
           "betclan",
           "olbg",
@@ -483,9 +555,9 @@
       },
       {
         "id": "basketball",
-        "forecasts": 7,
+        "forecasts": 8,
         "eligible": 0,
-        "events": 7,
+        "events": 8,
         "confirmed": 0,
         "sources": [
           "olbg"
@@ -515,7 +587,7 @@
     {
       "date": "2026-11-30",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-11-29T18:28:03.102054+00:00",
+      "updated_at": "2026-11-29T18:53:09.956362+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -538,14 +610,14 @@
         "history_min_sample": 30,
         "history_warning_roi": -10
       },
-      "total_collected": 1013,
-      "total_eligible": 5,
+      "total_collected": 820,
+      "total_eligible": 4,
       "total_selected": 0,
       "discarded": {
-        "other_day": 978,
+        "other_day": 787,
         "started_or_soon": 0,
         "stale": 0,
-        "threshold": 30,
+        "threshold": 29,
         "conflict": 0,
         "excluded": 0
       },
@@ -574,7 +646,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1558286/miedz-legnica-v-polonia-bytom-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-11-29T18:28:02.313847+00:00",
+              "fetched_at": "2026-11-29T18:53:09.264225+00:00",
               "competition": "Poland I Liga",
               "metric": 65.0,
               "metric_kind": "model_pct",
@@ -585,51 +657,6 @@
               "segment": "open",
               "status": "scheduled",
               "country": "Poland"
-            }
-          ],
-          "status": "awaiting_independent_source",
-          "is_recommendation": false,
-          "fixture_verification": {
-            "source": "openligadb_calendar",
-            "counts_as_prediction": false,
-            "status": "out_of_scope"
-          }
-        },
-        {
-          "sport": "football",
-          "home": "Beşiktaş",
-          "away": "Galatasaray",
-          "match": "Beşiktaş vs Galatasaray",
-          "kickoff": "2026-11-30T18:00:00+00:00",
-          "country": "Desconhecido",
-          "competition": "Türkiye Süper Lig",
-          "market": "FT_TOTAL_2.5",
-          "outcome": "OVER",
-          "selection": "Mais de 2.5 golos",
-          "odds": null,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "betclan",
-              "sport": "football",
-              "home": "Beşiktaş",
-              "away": "Galatasaray",
-              "event_date": "2026-11-30",
-              "kickoff": null,
-              "market": "FT_TOTAL_2.5",
-              "outcome": "OVER",
-              "url": "https://www.betclan.com/predictionsdetails/football/1584476/be%C5%9Fikta%C5%9F-v-galatasaray-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-11-29T18:28:02.787953+00:00",
-              "competition": "Türkiye Süper Lig",
-              "metric": 66.0,
-              "metric_kind": "model_pct",
-              "votes_for": 0,
-              "votes_total": 0,
-              "odds": null,
-              "event_id": "",
-              "segment": "open",
-              "status": "scheduled",
-              "country": "Desconhecido"
             }
           ],
           "status": "awaiting_independent_source",
@@ -664,7 +691,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1555554/maccabi-netanya-v-hapoel-beer-sheva-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-11-29T18:28:02.236528+00:00",
+              "fetched_at": "2026-11-29T18:53:09.688142+00:00",
               "competition": "Israel Ligat Haal",
               "metric": 65.0,
               "metric_kind": "model_pct",
@@ -709,7 +736,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.betclan.com/predictionsdetails/football/1575547/benfica-v-famalicao-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-11-29T18:28:01.918029+00:00",
+              "fetched_at": "2026-11-29T18:53:08.928289+00:00",
               "competition": "Portugal Primeira Liga",
               "metric": 85.0,
               "metric_kind": "model_pct",
@@ -754,7 +781,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1575547/benfica-v-famalicao-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-11-29T18:28:01.918029+00:00",
+              "fetched_at": "2026-11-29T18:53:08.928289+00:00",
               "competition": "Portugal Primeira Liga",
               "metric": 68.0,
               "metric_kind": "model_pct",
@@ -781,31 +808,31 @@
       "diagnostics": {
         "coverage": "partial",
         "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
-        "today_forecasts": 35,
+        "today_forecasts": 33,
         "today_events": 17,
-        "eligible_forecasts": 5,
-        "eligible_events": 4,
+        "eligible_forecasts": 4,
+        "eligible_events": 3,
         "threshold_reasons": {
           "insufficient_votes": 17,
-          "below_source_threshold": 13
+          "below_source_threshold": 12
         },
         "comparison_rejections": {
-          "insufficient_sources": 5,
+          "insufficient_sources": 4,
           "missing_kickoff": 0,
           "odds_filter": 0,
           "below_consensus_score": 0
         },
-        "watchlist_total": 5,
+        "watchlist_total": 4,
         "by_source": [
           {
             "id": "betclan",
-            "collected": 46,
-            "today": 18,
-            "eligible": 5
+            "collected": 44,
+            "today": 16,
+            "eligible": 4
           },
           {
             "id": "olbg",
-            "collected": 104,
+            "collected": 103,
             "today": 17,
             "eligible": 0
           },
@@ -817,7 +844,7 @@
           },
           {
             "id": "statarea",
-            "collected": 660,
+            "collected": 470,
             "today": 0,
             "eligible": 0
           },
@@ -837,9 +864,9 @@
         "by_sport": [
           {
             "id": "football",
-            "forecasts": 31,
-            "eligible": 5,
-            "events": 13,
+            "forecasts": 27,
+            "eligible": 4,
+            "events": 11,
             "confirmed": 0,
             "sources": [
               "betclan",
@@ -848,9 +875,9 @@
           },
           {
             "id": "tennis",
-            "forecasts": 2,
+            "forecasts": 3,
             "eligible": 0,
-            "events": 2,
+            "events": 3,
             "confirmed": 0,
             "sources": [
               "olbg"
@@ -858,9 +885,9 @@
           },
           {
             "id": "basketball",
-            "forecasts": 1,
+            "forecasts": 2,
             "eligible": 0,
-            "events": 1,
+            "events": 2,
             "confirmed": 0,
             "sources": [
               "olbg"
@@ -896,7 +923,7 @@
     {
       "date": "2026-12-01",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-11-29T18:28:03.102054+00:00",
+      "updated_at": "2026-11-29T18:53:09.956362+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -919,14 +946,14 @@
         "history_min_sample": 30,
         "history_warning_roi": -10
       },
-      "total_collected": 1013,
-      "total_eligible": 2,
+      "total_collected": 820,
+      "total_eligible": 1,
       "total_selected": 0,
       "discarded": {
-        "other_day": 994,
+        "other_day": 803,
         "started_or_soon": 0,
         "stale": 0,
-        "threshold": 17,
+        "threshold": 16,
         "conflict": 0,
         "excluded": 0
       },
@@ -955,53 +982,8 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1563893/grimsby-v-colchester-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-11-29T18:28:02.519669+00:00",
+              "fetched_at": "2026-11-29T18:53:09.926596+00:00",
               "competition": "England League Two",
-              "metric": 88.0,
-              "metric_kind": "model_pct",
-              "votes_for": 0,
-              "votes_total": 0,
-              "odds": null,
-              "event_id": "",
-              "segment": "open",
-              "status": "scheduled",
-              "country": "England"
-            }
-          ],
-          "status": "awaiting_independent_source",
-          "is_recommendation": false,
-          "fixture_verification": {
-            "source": "openligadb_calendar",
-            "counts_as_prediction": false,
-            "status": "out_of_scope"
-          }
-        },
-        {
-          "sport": "football",
-          "home": "Huddersfield",
-          "away": "Stevenage",
-          "match": "Huddersfield vs Stevenage",
-          "kickoff": "2026-12-01T19:45:00+00:00",
-          "country": "England",
-          "competition": "England League One",
-          "market": "FT_TOTAL_2.5",
-          "outcome": "OVER",
-          "selection": "Mais de 2.5 golos",
-          "odds": null,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "betclan",
-              "sport": "football",
-              "home": "Huddersfield",
-              "away": "Stevenage",
-              "event_date": "2026-12-01",
-              "kickoff": null,
-              "market": "FT_TOTAL_2.5",
-              "outcome": "OVER",
-              "url": "https://www.betclan.com/predictionsdetails/football/1564444/huddersfield-v-stevenage-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-11-29T18:28:03.071846+00:00",
-              "competition": "England League One",
               "metric": 88.0,
               "metric_kind": "model_pct",
               "votes_for": 0,
@@ -1027,31 +1009,31 @@
       "diagnostics": {
         "coverage": "partial",
         "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
-        "today_forecasts": 19,
+        "today_forecasts": 17,
         "today_events": 13,
-        "eligible_forecasts": 2,
-        "eligible_events": 2,
+        "eligible_forecasts": 1,
+        "eligible_events": 1,
         "threshold_reasons": {
           "insufficient_votes": 13,
-          "below_source_threshold": 4
+          "below_source_threshold": 3
         },
         "comparison_rejections": {
-          "insufficient_sources": 2,
+          "insufficient_sources": 1,
           "missing_kickoff": 0,
           "odds_filter": 0,
           "below_consensus_score": 0
         },
-        "watchlist_total": 2,
+        "watchlist_total": 1,
         "by_source": [
           {
             "id": "betclan",
-            "collected": 46,
-            "today": 6,
-            "eligible": 2
+            "collected": 44,
+            "today": 4,
+            "eligible": 1
           },
           {
             "id": "olbg",
-            "collected": 104,
+            "collected": 103,
             "today": 13,
             "eligible": 0
           },
@@ -1063,7 +1045,7 @@
           },
           {
             "id": "statarea",
-            "collected": 660,
+            "collected": 470,
             "today": 0,
             "eligible": 0
           },
@@ -1083,8 +1065,8 @@
         "by_sport": [
           {
             "id": "football",
-            "forecasts": 18,
-            "eligible": 2,
+            "forecasts": 16,
+            "eligible": 1,
             "events": 12,
             "confirmed": 0,
             "sources": [
@@ -1140,7 +1122,7 @@
     "id": "oddspedia",
     "name": "Oddspedia API",
     "configured": true,
-    "checked_at": "2026-11-29T12:37:51.819008+00:00",
+    "checked_at": "2026-11-29T18:53:09.956362+00:00",
     "url": "https://widgets.oddspedia.com/",
     "counts_as_prediction": false,
     "used_in_analysis": false,
@@ -1149,16 +1131,24 @@
     "status": "error",
     "reason": "provider_challenge",
     "http_status": 403,
-    "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
     "response_type": "html",
-    "next_check_at": "2026-11-29T18:37:51.819008+00:00",
-    "deferred": true
+    "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
+    "catalogue": {
+      "endpoint": "/api/sports",
+      "status": "error",
+      "reason": "provider_challenge",
+      "http_status": 403,
+      "response_type": "html",
+      "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação."
+    },
+    "searches": [],
+    "next_check_at": "2026-11-30T00:53:09.956362+00:00"
   },
   "fixture_catalog": {
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
-    "status": "cached",
-    "generated_at": "2026-11-29T18:28:03.102054+00:00",
+    "status": "ok",
+    "generated_at": "2026-11-29T18:53:09.956362+00:00",
     "window_from": "2026-11-29",
     "window_through": "2026-12-01",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -1174,13 +1164,13 @@
         "league": "bl1",
         "season": 2026,
         "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-        "checked_at": "2026-11-29T12:37:51.819008+00:00",
+        "checked_at": "2026-11-29T18:53:09.956362+00:00",
         "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "cached",
-        "next_check_at": "2026-11-29T18:37:51.819008+00:00",
+        "status": "ok",
+        "next_check_at": "2026-11-30T00:53:09.956362+00:00",
         "cache_from": "2026-11-29",
         "cache_through": "2026-12-06",
         "fixtures": [
@@ -1197,7 +1187,7 @@
             "away": "RB Leipzig",
             "date": "2026-11-29",
             "kickoff": "2026-11-29T14:30:00+00:00",
-            "provider_finished": false,
+            "provider_finished": true,
             "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
             "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
             "license": "ODbL-1.0",
@@ -1217,7 +1207,7 @@
             "away": "FC Augsburg",
             "date": "2026-11-29",
             "kickoff": "2026-11-29T16:30:00+00:00",
-            "provider_finished": false,
+            "provider_finished": true,
             "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
             "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
             "license": "ODbL-1.0",
@@ -1433,13 +1423,13 @@
         "league": "bl2",
         "season": 2026,
         "url": "https://api.openligadb.de/getmatchdata/bl2/2026",
-        "checked_at": "2026-11-29T12:37:51.819008+00:00",
+        "checked_at": "2026-11-29T18:53:09.956362+00:00",
         "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "cached",
-        "next_check_at": "2026-11-29T18:37:51.819008+00:00",
+        "status": "ok",
+        "next_check_at": "2026-11-30T00:53:09.956362+00:00",
         "cache_from": "2026-11-29",
         "cache_through": "2026-12-06",
         "fixtures": [
@@ -1456,7 +1446,7 @@
             "away": "Energie Cottbus",
             "date": "2026-11-29",
             "kickoff": "2026-11-29T12:30:00+00:00",
-            "provider_finished": false,
+            "provider_finished": true,
             "source_url": "https://api.openligadb.de/getmatchdata/bl2/2026",
             "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
             "license": "ODbL-1.0",
@@ -1476,7 +1466,7 @@
             "away": "VfL Wolfsburg",
             "date": "2026-11-29",
             "kickoff": "2026-11-29T12:30:00+00:00",
-            "provider_finished": false,
+            "provider_finished": true,
             "source_url": "https://api.openligadb.de/getmatchdata/bl2/2026",
             "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
             "license": "ODbL-1.0",
@@ -1496,7 +1486,7 @@
             "away": "DSC Arminia Bielefeld",
             "date": "2026-11-29",
             "kickoff": "2026-11-29T12:30:00+00:00",
-            "provider_finished": false,
+            "provider_finished": true,
             "source_url": "https://api.openligadb.de/getmatchdata/bl2/2026",
             "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
             "license": "ODbL-1.0",
@@ -1701,15 +1691,15 @@
         "away": "Energie Cottbus",
         "date": "2026-11-29",
         "kickoff": "2026-11-29T12:30:00+00:00",
-        "provider_finished": false,
+        "provider_finished": true,
         "source_url": "https://api.openligadb.de/getmatchdata/bl2/2026",
         "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "started_unconfirmed",
-        "checked_at": "2026-11-29T12:37:51.819008+00:00",
-        "cache_status": "cached"
+        "status": "finished",
+        "checked_at": "2026-11-29T18:53:09.956362+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -1724,15 +1714,15 @@
         "away": "VfL Wolfsburg",
         "date": "2026-11-29",
         "kickoff": "2026-11-29T12:30:00+00:00",
-        "provider_finished": false,
+        "provider_finished": true,
         "source_url": "https://api.openligadb.de/getmatchdata/bl2/2026",
         "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "started_unconfirmed",
-        "checked_at": "2026-11-29T12:37:51.819008+00:00",
-        "cache_status": "cached"
+        "status": "finished",
+        "checked_at": "2026-11-29T18:53:09.956362+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -1747,15 +1737,15 @@
         "away": "DSC Arminia Bielefeld",
         "date": "2026-11-29",
         "kickoff": "2026-11-29T12:30:00+00:00",
-        "provider_finished": false,
+        "provider_finished": true,
         "source_url": "https://api.openligadb.de/getmatchdata/bl2/2026",
         "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "started_unconfirmed",
-        "checked_at": "2026-11-29T12:37:51.819008+00:00",
-        "cache_status": "cached"
+        "status": "finished",
+        "checked_at": "2026-11-29T18:53:09.956362+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -1770,15 +1760,15 @@
         "away": "RB Leipzig",
         "date": "2026-11-29",
         "kickoff": "2026-11-29T14:30:00+00:00",
-        "provider_finished": false,
+        "provider_finished": true,
         "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
         "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "started_unconfirmed",
-        "checked_at": "2026-11-29T12:37:51.819008+00:00",
-        "cache_status": "cached"
+        "status": "finished",
+        "checked_at": "2026-11-29T18:53:09.956362+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -1793,15 +1783,15 @@
         "away": "FC Augsburg",
         "date": "2026-11-29",
         "kickoff": "2026-11-29T16:30:00+00:00",
-        "provider_finished": false,
+        "provider_finished": true,
         "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
         "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "started_unconfirmed",
-        "checked_at": "2026-11-29T12:37:51.819008+00:00",
-        "cache_status": "cached"
+        "status": "finished",
+        "checked_at": "2026-11-29T18:53:09.956362+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -1822,15 +1812,15 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "scheduled",
-        "checked_at": "2026-11-29T12:37:51.819008+00:00",
-        "cache_status": "cached"
+        "status": "started_unconfirmed",
+        "checked_at": "2026-11-29T18:53:09.956362+00:00",
+        "cache_status": "ok"
       }
     ],
     "counts_by_date": [
       {
         "date": "2026-11-29",
-        "scheduled": 1,
+        "scheduled": 0,
         "coverage": "configured_resources_only"
       },
       {
@@ -1848,11 +1838,11 @@
   },
   "performance": {
     "overall": {
-      "total": 68,
+      "total": 69,
       "settled": 49,
       "wins": 28,
       "losses": 21,
-      "pending": 19,
+      "pending": 20,
       "void": 0,
       "hit_rate": 57.1,
       "hit_rate_interval_95": [
@@ -1889,11 +1879,11 @@
       },
       {
         "key": "football",
-        "total": 63,
+        "total": 64,
         "settled": 47,
         "wins": 27,
         "losses": 20,
-        "pending": 16,
+        "pending": 17,
         "void": 0,
         "hit_rate": 57.4,
         "hit_rate_interval_95": [
@@ -2211,11 +2201,11 @@
       },
       {
         "key": "Poland",
-        "total": 2,
+        "total": 3,
         "settled": 1,
         "wins": 1,
         "losses": 0,
-        "pending": 1,
+        "pending": 2,
         "void": 0,
         "hit_rate": 100.0,
         "hit_rate_interval_95": [
@@ -2353,11 +2343,11 @@
       },
       {
         "key": "FT_TOTAL_2.5",
-        "total": 13,
+        "total": 14,
         "settled": 8,
         "wins": 4,
         "losses": 4,
-        "pending": 5,
+        "pending": 6,
         "void": 0,
         "hit_rate": 50.0,
         "hit_rate_interval_95": [
@@ -2726,11 +2716,11 @@
       {
         "sport": "football",
         "country": "Poland",
-        "total": 2,
+        "total": 3,
         "settled": 1,
         "wins": 1,
         "losses": 0,
-        "pending": 1,
+        "pending": 2,
         "void": 0,
         "hit_rate": 100.0,
         "hit_rate_interval_95": [
@@ -3143,11 +3133,11 @@
       },
       {
         "key": "Poland Ekstraklasa",
-        "total": 2,
+        "total": 3,
         "settled": 1,
         "wins": 1,
         "losses": 0,
-        "pending": 1,
+        "pending": 2,
         "void": 0,
         "hit_rate": 100.0,
         "hit_rate_interval_95": [
@@ -3605,11 +3595,11 @@
       },
       {
         "key": "betclan + statarea",
-        "total": 14,
+        "total": 15,
         "settled": 8,
         "wins": 4,
         "losses": 4,
-        "pending": 6,
+        "pending": 7,
         "void": 0,
         "hit_rate": 50.0,
         "hit_rate_interval_95": [
@@ -3827,11 +3817,11 @@
     "by_tier": [
       {
         "key": "silver",
-        "total": 55,
+        "total": 56,
         "settled": 40,
         "wins": 25,
         "losses": 15,
-        "pending": 15,
+        "pending": 16,
         "void": 0,
         "hit_rate": 62.5,
         "hit_rate_interval_95": [
@@ -3869,11 +3859,11 @@
     "by_score_band": [
       {
         "key": "70–74",
-        "total": 41,
+        "total": 42,
         "settled": 26,
         "wins": 14,
         "losses": 12,
-        "pending": 15,
+        "pending": 16,
         "void": 0,
         "hit_rate": 53.8,
         "hit_rate_interval_95": [
@@ -3958,7 +3948,7 @@
           "pending": 5,
           "void": 0,
           "status": "pending",
-          "late": 8,
+          "late": 9,
           "combined_odds": null,
           "items": [
             {
@@ -6458,7 +6448,7 @@
       "resource": "soccer/tur.1/20261129",
       "checked_at": "2026-11-29T18:28:03.102054+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-11-29T21:28:03.102054+00:00"
     },
     {
@@ -6531,8 +6521,8 @@
       "id": "olbg",
       "name": "OLBG",
       "status": "partial",
-      "collected": 104,
-      "raw_rows": 163,
+      "collected": 103,
+      "raw_rows": 164,
       "message": "Sem mercados suportados nas linhas publicadas",
       "pages": [
         {
@@ -6549,7 +6539,7 @@
           "url": "https://www.olbg.com/betting-tips/Basketball/4",
           "status": "ok",
           "raw_rows": 13,
-          "collected": 8,
+          "collected": 10,
           "missing_scores": 0,
           "message": "Recolha concluída"
         },
@@ -6558,7 +6548,7 @@
           "url": "https://www.olbg.com/betting-tips/Football/1",
           "status": "ok",
           "raw_rows": 100,
-          "collected": 89,
+          "collected": 85,
           "missing_scores": 0,
           "message": "Recolha concluída"
         },
@@ -6575,14 +6565,14 @@
           "id": "olbg",
           "url": "https://www.olbg.com/betting-tips/Tennis/3",
           "status": "ok",
-          "raw_rows": 11,
-          "collected": 2,
+          "raw_rows": 12,
+          "collected": 3,
           "missing_scores": 0,
           "message": "Recolha concluída"
         }
       ],
-      "today": 28,
-      "eligible": 1
+      "today": 27,
+      "eligible": 0
     },
     {
       "id": "forebet",
@@ -6723,7 +6713,7 @@
       "id": "statarea",
       "name": "Statarea",
       "status": "ok",
-      "collected": 660,
+      "collected": 470,
       "raw_rows": 316,
       "message": "Recolha concluída",
       "pages": [
@@ -6732,13 +6722,13 @@
           "url": "https://www.statarea.com/olddevices/prediction/2026-11-29/",
           "status": "ok",
           "raw_rows": 316,
-          "collected": 660,
+          "collected": 470,
           "missing_scores": 0,
           "message": "Recolha concluída"
         }
       ],
-      "today": 660,
-      "eligible": 296
+      "today": 470,
+      "eligible": 204
     },
     {
       "id": "api_football",
@@ -6754,7 +6744,7 @@
       "id": "betclan",
       "name": "BetClan",
       "status": "partial",
-      "collected": 46,
+      "collected": 44,
       "raw_rows": 998,
       "details_requested": 24,
       "detail_limit": 24,
@@ -6907,11 +6897,6 @@
           "indexed_fixtures": 2
         },
         {
-          "url": "https://www.betclan.com/predictionsdetails/football/1570471/real-sociedad-v-sevilla-prediction-h2h-tip-and-match-preview/",
-          "status": "ok",
-          "collected": 2
-        },
-        {
           "url": "https://www.betclan.com/predictionsdetails/football/1570037/almeria-v-sporting-gijon-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
@@ -6927,7 +6912,17 @@
           "collected": 2
         },
         {
+          "url": "https://www.betclan.com/predictionsdetails/football/1570471/real-sociedad-v-sevilla-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
+        },
+        {
           "url": "https://www.betclan.com/predictionsdetails/football/1492474/coritiba-v-flamengo-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
+        },
+        {
+          "url": "https://www.betclan.com/predictionsdetails/football/1492479/vitoria-v-santos-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
         },
@@ -6957,17 +6952,17 @@
           "collected": 2
         },
         {
-          "url": "https://www.betclan.com/predictionsdetails/football/1492479/vitoria-v-santos-prediction-h2h-tip-and-match-preview/",
-          "status": "ok",
-          "collected": 2
-        },
-        {
-          "url": "https://www.betclan.com/predictionsdetails/football/1550212/lecce-v-atalanta-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/predictionsdetails/football/1553237/jagiellonia-v-radomiak-radom-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
         },
         {
           "url": "https://www.betclan.com/predictionsdetails/football/1550208/cagliari-v-ac-milan-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
+        },
+        {
+          "url": "https://www.betclan.com/predictionsdetails/football/1550212/lecce-v-atalanta-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
         },
@@ -6985,6 +6980,11 @@
           "url": "https://www.betclan.com/predictionsdetails/football/1575547/benfica-v-famalicao-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
+        },
+        {
+          "url": "https://www.betclan.com/basketball/predictionsdetails/205402410/MIN-Timberwolves-vs-SAC-Kings-prediction-h2h-tip-and-match-preview/",
+          "status": "partial",
+          "collected": 0
         },
         {
           "url": "https://www.betclan.com/predictionsdetails/football/1584481/g%C3%B6ztepe-v-trabzonspor-prediction-h2h-tip-and-match-preview/",
@@ -7007,11 +7007,6 @@
           "collected": 2
         },
         {
-          "url": "https://www.betclan.com/predictionsdetails/football/1584476/be%C5%9Fikta%C5%9F-v-galatasaray-prediction-h2h-tip-and-match-preview/",
-          "status": "ok",
-          "collected": 2
-        },
-        {
           "url": "https://www.betclan.com/predictionsdetails/football/1557491/coventry-v-ipswich-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
@@ -7020,22 +7015,17 @@
           "url": "https://www.betclan.com/predictionsdetails/football/1563893/grimsby-v-colchester-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
-        },
-        {
-          "url": "https://www.betclan.com/predictionsdetails/football/1564444/huddersfield-v-stevenage-prediction-h2h-tip-and-match-preview/",
-          "status": "ok",
-          "collected": 2
         }
       ],
-      "today": 22,
-      "eligible": 2
+      "today": 24,
+      "eligible": 3
     }
   ],
   "request_id": "",
-  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/46295355080",
+  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/46297700236",
   "status": "partial",
   "pipeline_health": {
-    "checked_at": "2026-11-29T18:28:03.102054+00:00",
+    "checked_at": "2026-11-29T18:53:09.956362+00:00",
     "schedule": "13,43 * * * *",
     "timezone": "UTC",
     "workflow_state": "active",
