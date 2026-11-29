@@ -317,9 +317,9 @@
       "date": "2026-11-19",
       "first_seen": "2026-11-19T18:35:36.589407+00:00",
       "criteria_revision": "90f2af89cf64",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
+      "result": "void",
+      "settled_at": "2026-11-29T20:01:29.562184+00:00",
+      "settlement_source": "sem_resultado_publico",
       "paper_stake_units": 1.0
     },
     {
@@ -6216,6 +6216,20 @@
   ],
   "result_sources": [
     {
+      "id": "openligadb",
+      "name": "OpenLigaDB",
+      "resource": "bl1/2026",
+      "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+      "checked_at": "2026-11-29T20:01:29.562184+00:00",
+      "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
+      "license": "ODbL-1.0",
+      "license_url": "https://www.openligadb.de/en/license",
+      "collected": 0,
+      "status": "ok",
+      "message": "Resultados regulamentares verificados",
+      "next_check_at": "2026-11-30T02:01:29.562184+00:00"
+    },
+    {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261129",
@@ -6248,7 +6262,7 @@
       "resource": "soccer/ita.1/20261129",
       "checked_at": "2026-11-29T19:36:20.805248+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-11-29T22:36:20.805248+00:00"
     },
     {
@@ -6310,7 +6324,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-11-29T19:36:20.805248+00:00",
+    "generated_at": "2026-11-29T20:01:29.562184+00:00",
     "window_from": "2026-11-29",
     "window_through": "2026-12-01",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
