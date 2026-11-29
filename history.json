@@ -5933,6 +5933,84 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "f4eda1cb6eb7609a",
+      "sport": "football",
+      "home": "Sassuolo",
+      "away": "Napoli",
+      "match": "Sassuolo vs Napoli",
+      "competition": "Italy Serie A",
+      "kickoff": "2026-11-29T14:00:00+00:00",
+      "market": "FT_1X2",
+      "country": "Italy",
+      "odds": 1.66,
+      "odds_source": "zulubet",
+      "odds_observed_at": "2026-11-29T11:22:30.664643+00:00",
+      "outcome": "AWAY",
+      "selection": "Napoli vence",
+      "score": 74.0,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "olbg",
+          "sport": "football",
+          "home": "Sassuolo",
+          "away": "Napoli",
+          "event_date": "2026-11-29",
+          "kickoff": "2026-11-29T14:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.olbg.com/betting-tips/Football/European_Competitions/Italy_Serie_A/Sassuolo_v_Napoli/1?event_id=2047766",
+          "fetched_at": "2026-11-29T11:22:28.617397+00:00",
+          "competition": "Italy Serie A",
+          "metric": 78.95,
+          "metric_kind": "vote_pct",
+          "votes_for": 15,
+          "votes_total": 19,
+          "odds": 1.83,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Italy"
+        },
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Sassuolo",
+          "away": "Napoli",
+          "event_date": "2026-11-29",
+          "kickoff": "2026-11-29T14:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.zulubet.com/tips-29-11-2026.html",
+          "fetched_at": "2026-11-29T11:22:30.664643+00:00",
+          "competition": "Italy Serie A",
+          "metric": 71.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.66,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Italy"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-11-29",
+      "first_seen": "2026-11-29T11:22:38.845625+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
@@ -5942,7 +6020,7 @@
       "resource": "soccer/all/20261129",
       "checked_at": "2026-11-29T10:57:28.892755+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-11-29T13:57:28.892755+00:00"
     },
     {
@@ -5987,7 +6065,7 @@
       "resource": "basketball/euroleague/20261120",
       "checked_at": "2026-11-29T10:57:28.892755+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-11-29T13:57:28.892755+00:00"
     },
     {
@@ -5996,7 +6074,7 @@
       "resource": "basketball/euroleague/20261119",
       "checked_at": "2026-11-29T10:57:28.892755+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-11-29T13:57:28.892755+00:00"
     }
   ],
@@ -6004,7 +6082,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-11-29T10:57:28.892755+00:00",
+    "generated_at": "2026-11-29T11:22:38.845625+00:00",
     "window_from": "2026-11-29",
     "window_through": "2026-12-01",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
