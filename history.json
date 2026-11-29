@@ -5568,6 +5568,84 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "c91283b0a9b301c0",
+      "sport": "football",
+      "home": "Ferencvarosi TC",
+      "away": "Zalaegerszegi TE",
+      "match": "Ferencvarosi TC vs Zalaegerszegi TE",
+      "competition": "Hungary Nb I",
+      "kickoff": "2026-11-29T13:15:00+00:00",
+      "market": "FT_1X2",
+      "country": "Desconhecido",
+      "odds": null,
+      "odds_source": null,
+      "odds_observed_at": null,
+      "outcome": "HOME",
+      "selection": "Ferencvarosi TC vence",
+      "score": 70.4,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "statarea",
+          "sport": "football",
+          "home": "Ferencvarosi TC",
+          "away": "Zalaegerszegi TE",
+          "event_date": "2026-11-29",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.statarea.com/olddevices/prediction/2026-11-29/",
+          "fetched_at": "2026-11-29T06:22:29.988273+00:00",
+          "competition": "Hungary Nb I",
+          "metric": 73.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        },
+        {
+          "source": "vitibet",
+          "sport": "football",
+          "home": "Ferencvarosi TC",
+          "away": "Zalaegerszegi TE",
+          "event_date": "2026-11-29",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1560285&league_id=271",
+          "fetched_at": "2026-11-29T06:22:29.414650+00:00",
+          "competition": "Hungary OTP Bank Liga",
+          "metric": 67.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-11-29",
+      "first_seen": "2026-11-29T06:22:36.551092+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
@@ -5595,7 +5673,7 @@
       "resource": "zulubet/29-11-2026",
       "checked_at": "2026-11-29T05:57:35.709332+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-11-29T08:57:35.709332+00:00"
     },
     {
@@ -5656,8 +5734,8 @@
   "fixture_catalog": {
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
-    "status": "cached",
-    "generated_at": "2026-11-29T05:57:35.709332+00:00",
+    "status": "ok",
+    "generated_at": "2026-11-29T06:22:36.551092+00:00",
     "window_from": "2026-11-29",
     "window_through": "2026-12-01",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -5673,13 +5751,13 @@
         "league": "bl1",
         "season": 2026,
         "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-        "checked_at": "2026-11-29T00:12:56.416398+00:00",
+        "checked_at": "2026-11-29T06:22:36.551092+00:00",
         "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "cached",
-        "next_check_at": "2026-11-29T06:12:56.416398+00:00",
+        "status": "ok",
+        "next_check_at": "2026-11-29T12:22:36.551092+00:00",
         "cache_from": "2026-11-29",
         "cache_through": "2026-12-06",
         "fixtures": [
@@ -5932,13 +6010,13 @@
         "league": "bl2",
         "season": 2026,
         "url": "https://api.openligadb.de/getmatchdata/bl2/2026",
-        "checked_at": "2026-11-29T00:12:56.416398+00:00",
+        "checked_at": "2026-11-29T06:22:36.551092+00:00",
         "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "cached",
-        "next_check_at": "2026-11-29T06:12:56.416398+00:00",
+        "status": "ok",
+        "next_check_at": "2026-11-29T12:22:36.551092+00:00",
         "cache_from": "2026-11-29",
         "cache_through": "2026-12-06",
         "fixtures": [
@@ -6207,8 +6285,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-11-29T00:12:56.416398+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-11-29T06:22:36.551092+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -6230,8 +6308,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-11-29T00:12:56.416398+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-11-29T06:22:36.551092+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -6253,8 +6331,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-11-29T00:12:56.416398+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-11-29T06:22:36.551092+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -6276,8 +6354,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-11-29T00:12:56.416398+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-11-29T06:22:36.551092+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -6299,8 +6377,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-11-29T00:12:56.416398+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-11-29T06:22:36.551092+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -6322,8 +6400,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-11-29T00:12:56.416398+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-11-29T06:22:36.551092+00:00",
+        "cache_status": "ok"
       }
     ],
     "counts_by_date": [
@@ -6349,7 +6427,7 @@
     "id": "oddspedia",
     "name": "Oddspedia API",
     "configured": true,
-    "checked_at": "2026-11-29T00:12:56.416398+00:00",
+    "checked_at": "2026-11-29T06:22:36.551092+00:00",
     "url": "https://widgets.oddspedia.com/",
     "counts_as_prediction": false,
     "used_in_analysis": false,
@@ -6358,9 +6436,17 @@
     "status": "error",
     "reason": "provider_challenge",
     "http_status": 403,
-    "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
     "response_type": "html",
-    "next_check_at": "2026-11-29T06:12:56.416398+00:00",
-    "deferred": true
+    "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
+    "catalogue": {
+      "endpoint": "/api/sports",
+      "status": "error",
+      "reason": "provider_challenge",
+      "http_status": 403,
+      "response_type": "html",
+      "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação."
+    },
+    "searches": [],
+    "next_check_at": "2026-11-29T12:22:36.551092+00:00"
   }
 }
