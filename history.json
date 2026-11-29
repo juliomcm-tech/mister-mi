@@ -6007,10 +6007,19 @@
       "date": "2026-11-29",
       "first_seen": "2026-11-29T11:22:38.845625+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "loss",
+      "settled_at": "2026-11-29T16:22:53.365178+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        0,
+        0
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261129",
+        "source_event_id": "401874992",
+        "verified_at": "2026-11-29T16:22:53.365178+00:00"
+      }
     },
     {
       "id": "a8ef1637cc0c9da8",
@@ -6093,6 +6102,20 @@
   ],
   "result_sources": [
     {
+      "id": "openligadb",
+      "name": "OpenLigaDB",
+      "resource": "bl1/2026",
+      "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+      "checked_at": "2026-11-29T16:22:53.365178+00:00",
+      "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
+      "license": "ODbL-1.0",
+      "license_url": "https://www.openligadb.de/en/license",
+      "collected": 0,
+      "status": "ok",
+      "message": "Resultados regulamentares verificados",
+      "next_check_at": "2026-11-29T22:22:53.365178+00:00"
+    },
+    {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261129",
@@ -6102,12 +6125,21 @@
       "next_check_at": "2026-11-29T17:17:45.098038+00:00"
     },
     {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/ita.1/20261129",
+      "checked_at": "2026-11-29T16:22:53.365178+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-11-29T19:22:53.365178+00:00"
+    },
+    {
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/29-11-2026",
       "checked_at": "2026-11-29T15:57:56.075028+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-11-29T18:57:56.075028+00:00"
     },
     {
@@ -6160,7 +6192,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-11-29T15:57:56.075028+00:00",
+    "generated_at": "2026-11-29T16:22:53.365178+00:00",
     "window_from": "2026-11-29",
     "window_through": "2026-12-01",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
