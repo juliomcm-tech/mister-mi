@@ -6889,6 +6889,84 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "2e32dba409d3195a",
+      "sport": "football",
+      "home": "Shakhtar Donetsk",
+      "away": "Bukovyna",
+      "match": "Shakhtar Donetsk vs Bukovyna",
+      "competition": "Ukraine Premier League",
+      "kickoff": "2026-11-30T16:00:00+00:00",
+      "market": "FT_1X2",
+      "country": "Desconhecido",
+      "odds": null,
+      "odds_source": null,
+      "odds_observed_at": null,
+      "outcome": "HOME",
+      "selection": "Shakhtar Donetsk vence",
+      "score": 70.9,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Shakhtar Donetsk",
+          "away": "Bukovyna",
+          "event_date": "2026-11-30",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.betclan.com/predictionsdetails/football/1565544/shakhtar-donetsk-v-bukovyna-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-11-30T13:28:47.602219+00:00",
+          "competition": "Ukraine Premier League",
+          "metric": 75.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        },
+        {
+          "source": "vitibet",
+          "sport": "football",
+          "home": "Shakhtar Donetsk",
+          "away": "Bukovyna",
+          "event_date": "2026-11-30",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1565544&league_id=333",
+          "fetched_at": "2026-11-30T13:28:40.704942+00:00",
+          "competition": "Ukraine Premier Liga",
+          "metric": 74.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-11-30",
+      "first_seen": "2026-11-30T13:28:47.979062+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
@@ -6902,13 +6980,22 @@
       "next_check_at": "2026-11-30T13:58:26.784380+00:00"
     },
     {
+      "id": "zulubet_results",
+      "name": "Zulubet (resultados)",
+      "resource": "zulubet/30-11-2026",
+      "checked_at": "2026-11-30T13:28:47.979062+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-11-30T16:28:47.979062+00:00"
+    },
+    {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261129",
-      "checked_at": "2026-11-30T10:04:02.308189+00:00",
+      "checked_at": "2026-11-30T13:28:47.979062+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-11-30T13:04:02.308189+00:00"
+      "status": "ok",
+      "next_check_at": "2026-11-30T16:28:47.979062+00:00"
     },
     {
       "id": "espn",
@@ -6923,10 +7010,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/esp.1/20261129",
-      "checked_at": "2026-11-30T10:04:02.308189+00:00",
+      "checked_at": "2026-11-30T13:28:47.979062+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-11-30T13:04:02.308189+00:00"
+      "status": "ok",
+      "next_check_at": "2026-11-30T16:28:47.979062+00:00"
     },
     {
       "id": "espn",
@@ -6952,7 +7039,7 @@
       "resource": "soccer/all/20261128",
       "checked_at": "2026-11-30T13:03:42.069537+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-11-30T16:03:42.069537+00:00"
     },
     {
@@ -6961,7 +7048,7 @@
       "resource": "soccer/eng.2/20261128",
       "checked_at": "2026-11-30T13:03:42.069537+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-11-30T16:03:42.069537+00:00"
     },
     {
@@ -6970,15 +7057,15 @@
       "resource": "zulubet/28-11-2026",
       "checked_at": "2026-11-30T13:03:42.069537+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-11-30T16:03:42.069537+00:00"
     }
   ],
   "fixture_catalog": {
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
-    "status": "cached",
-    "generated_at": "2026-11-30T13:03:42.069537+00:00",
+    "status": "ok",
+    "generated_at": "2026-11-30T13:28:47.979062+00:00",
     "window_from": "2026-11-30",
     "window_through": "2026-12-02",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -6994,13 +7081,13 @@
         "league": "bl1",
         "season": 2026,
         "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-        "checked_at": "2026-11-30T07:08:51.256421+00:00",
+        "checked_at": "2026-11-30T13:28:47.979062+00:00",
         "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "cached",
-        "next_check_at": "2026-11-30T13:08:51.256421+00:00",
+        "status": "ok",
+        "next_check_at": "2026-11-30T19:28:47.979062+00:00",
         "cache_from": "2026-11-30",
         "cache_through": "2026-12-07",
         "fixtures": [
@@ -7193,13 +7280,13 @@
         "league": "bl2",
         "season": 2026,
         "url": "https://api.openligadb.de/getmatchdata/bl2/2026",
-        "checked_at": "2026-11-30T07:08:51.256421+00:00",
+        "checked_at": "2026-11-30T13:28:47.979062+00:00",
         "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "cached",
-        "next_check_at": "2026-11-30T13:08:51.256421+00:00",
+        "status": "ok",
+        "next_check_at": "2026-11-30T19:28:47.979062+00:00",
         "cache_from": "2026-11-30",
         "cache_through": "2026-12-07",
         "fixtures": [
@@ -7411,7 +7498,7 @@
     "id": "oddspedia",
     "name": "Oddspedia API",
     "configured": true,
-    "checked_at": "2026-11-30T07:08:51.256421+00:00",
+    "checked_at": "2026-11-30T13:28:47.979062+00:00",
     "url": "https://widgets.oddspedia.com/",
     "counts_as_prediction": false,
     "used_in_analysis": false,
@@ -7420,9 +7507,17 @@
     "status": "error",
     "reason": "provider_challenge",
     "http_status": 403,
-    "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
     "response_type": "html",
-    "next_check_at": "2026-11-30T13:08:51.256421+00:00",
-    "deferred": true
+    "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
+    "catalogue": {
+      "endpoint": "/api/sports",
+      "status": "error",
+      "reason": "provider_challenge",
+      "http_status": 403,
+      "response_type": "html",
+      "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação."
+    },
+    "searches": [],
+    "next_check_at": "2026-11-30T19:28:47.979062+00:00"
   }
 }
