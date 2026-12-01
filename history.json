@@ -7300,10 +7300,19 @@
       "date": "2026-12-01",
       "first_seen": "2026-12-01T00:05:56.777835+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-01T20:57:15.957996+00:00",
+      "settlement_source": "zulubet_results",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        2,
+        1
+      ],
+      "settlement_evidence": {
+        "source_url": "https://www.zulubet.com/tips-01-12-2026.html",
+        "source_event_id": "",
+        "verified_at": "2026-12-01T20:57:15.957996+00:00"
+      }
     },
     {
       "id": "ea4b0e009b48a744",
@@ -8204,10 +8213,19 @@
       "date": "2026-12-01",
       "first_seen": "2026-12-01T13:26:20.102677+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-01T20:57:15.957996+00:00",
+      "settlement_source": "zulubet_results",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        4,
+        0
+      ],
+      "settlement_evidence": {
+        "source_url": "https://www.zulubet.com/tips-01-12-2026.html",
+        "source_event_id": "",
+        "verified_at": "2026-12-01T20:57:15.957996+00:00"
+      }
     },
     {
       "id": "2fcf301964d34824",
@@ -8638,26 +8656,26 @@
       "resource": "soccer/all/20261202",
       "checked_at": "2026-12-01T20:32:14.679212+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-01T23:32:14.679212+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261201",
-      "checked_at": "2026-12-01T17:36:58.476176+00:00",
+      "checked_at": "2026-12-01T20:57:15.957996+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-01T20:36:58.476176+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-01T23:57:15.957996+00:00"
     },
     {
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/01-12-2026",
-      "checked_at": "2026-12-01T17:36:58.476176+00:00",
-      "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-01T20:36:58.476176+00:00"
+      "checked_at": "2026-12-01T20:57:15.957996+00:00",
+      "collected": 2,
+      "status": "ok",
+      "next_check_at": "2026-12-01T23:57:15.957996+00:00"
     },
     {
       "id": "espn",
@@ -8708,10 +8726,10 @@
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/29-11-2026",
-      "checked_at": "2026-12-01T17:36:58.476176+00:00",
+      "checked_at": "2026-12-01T20:57:15.957996+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-01T20:36:58.476176+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-01T23:57:15.957996+00:00"
     },
     {
       "id": "espn",
@@ -8744,8 +8762,8 @@
   "fixture_catalog": {
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
-    "status": "ok",
-    "generated_at": "2026-12-01T20:32:14.679212+00:00",
+    "status": "cached",
+    "generated_at": "2026-12-01T20:57:15.957996+00:00",
     "window_from": "2026-12-01",
     "window_through": "2026-12-03",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -8766,7 +8784,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "ok",
+        "status": "cached",
         "next_check_at": "2026-12-02T02:32:14.679212+00:00",
         "cache_from": "2026-12-01",
         "cache_through": "2026-12-08",
@@ -8965,7 +8983,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "ok",
+        "status": "cached",
         "next_check_at": "2026-12-02T02:32:14.679212+00:00",
         "cache_from": "2026-12-01",
         "cache_through": "2026-12-08",
@@ -9187,17 +9205,9 @@
     "status": "error",
     "reason": "provider_challenge",
     "http_status": 403,
-    "response_type": "html",
     "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
-    "catalogue": {
-      "endpoint": "/api/sports",
-      "status": "error",
-      "reason": "provider_challenge",
-      "http_status": 403,
-      "response_type": "html",
-      "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação."
-    },
-    "searches": [],
-    "next_check_at": "2026-12-02T02:32:14.679212+00:00"
+    "response_type": "html",
+    "next_check_at": "2026-12-02T02:32:14.679212+00:00",
+    "deferred": true
   }
 }
