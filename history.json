@@ -7721,10 +7721,19 @@
       "date": "2026-12-01",
       "first_seen": "2026-12-01T01:20:58.575718+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-01T18:52:02.300487+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        1,
+        0
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard?dates=20261201",
+        "source_event_id": "186856",
+        "verified_at": "2026-12-01T18:52:02.300487+00:00"
+      }
     },
     {
       "id": "8038359a5bd96250",
@@ -8455,6 +8464,84 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "4a7af1d59125f680",
+      "sport": "football",
+      "home": "Numancia",
+      "away": "Athletic Club",
+      "match": "Numancia vs Athletic Club",
+      "competition": "Spain Copa del Rey",
+      "kickoff": "2026-12-01T20:00:00+00:00",
+      "market": "FT_1X2",
+      "country": "Spain",
+      "odds": 1.3,
+      "odds_source": "zulubet",
+      "odds_observed_at": "2026-12-01T18:51:54.774741+00:00",
+      "outcome": "AWAY",
+      "selection": "Athletic Club vence",
+      "score": 71.4,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Numancia",
+          "away": "Athletic Club",
+          "event_date": "2026-12-01",
+          "kickoff": "2026-12-01T20:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.zulubet.com/tips-01-12-2026.html",
+          "fetched_at": "2026-12-01T18:51:54.774741+00:00",
+          "competition": "Spain Copa del Rey",
+          "metric": 81.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.3,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Spain"
+        },
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Numancia",
+          "away": "Athletic Club",
+          "event_date": "2026-12-01",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.betclan.com/predictionsdetails/football/1651672/numancia-v-athletic-club-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-01T18:52:01.280040+00:00",
+          "competition": "Spain Copa del Rey",
+          "metric": 75.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Spain"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-01",
+      "first_seen": "2026-12-01T18:52:02.300487+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
@@ -8466,6 +8553,15 @@
       "collected": 0,
       "status": "cached",
       "next_check_at": "2026-12-01T20:36:58.476176+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "tennis/wta/20261201",
+      "checked_at": "2026-12-01T18:52:02.300487+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-12-01T21:52:02.300487+00:00"
     },
     {
       "id": "zulubet_results",
@@ -8534,35 +8630,35 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261128",
-      "checked_at": "2026-12-01T15:32:00.180334+00:00",
+      "checked_at": "2026-12-01T18:52:02.300487+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-01T18:32:00.180334+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-01T21:52:02.300487+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/eng.2/20261128",
-      "checked_at": "2026-12-01T15:32:00.180334+00:00",
+      "checked_at": "2026-12-01T18:52:02.300487+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-01T18:32:00.180334+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-01T21:52:02.300487+00:00"
     },
     {
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/28-11-2026",
-      "checked_at": "2026-12-01T15:32:00.180334+00:00",
+      "checked_at": "2026-12-01T18:52:02.300487+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-01T18:32:00.180334+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-01T21:52:02.300487+00:00"
     }
   ],
   "fixture_catalog": {
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-01T18:27:05.639023+00:00",
+    "generated_at": "2026-12-01T18:52:02.300487+00:00",
     "window_from": "2026-12-01",
     "window_through": "2026-12-03",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
