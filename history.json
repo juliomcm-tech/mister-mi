@@ -8304,10 +8304,19 @@
       "date": "2026-12-01",
       "first_seen": "2026-12-01T13:26:20.102677+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-01T19:17:07.599808+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        2,
+        1
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.dfb_pokal/scoreboard?dates=20261201",
+        "source_event_id": "401932937",
+        "verified_at": "2026-12-01T19:17:07.599808+00:00"
+      }
     },
     {
       "id": "807691479baf49a2",
@@ -8542,6 +8551,84 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "a01cb13121c0de39",
+      "sport": "football",
+      "home": "Reading",
+      "away": "Doncaster",
+      "match": "Reading vs Doncaster",
+      "competition": "England League One",
+      "kickoff": "2026-12-01T20:00:00+00:00",
+      "market": "FT_1X2",
+      "country": "England",
+      "odds": 1.44,
+      "odds_source": "olbg",
+      "odds_observed_at": "2026-12-01T19:16:57.557168+00:00",
+      "outcome": "HOME",
+      "selection": "Reading vence",
+      "score": 78.3,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "olbg",
+          "sport": "football",
+          "home": "Reading",
+          "away": "Doncaster",
+          "event_date": "2026-12-01",
+          "kickoff": "2026-12-01T20:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.olbg.com/betting-tips/Football/UK/England_League_One/Reading_v_Doncaster/1?event_id=2050538",
+          "fetched_at": "2026-12-01T19:16:57.557168+00:00",
+          "competition": "England League One",
+          "metric": 87.8,
+          "metric_kind": "vote_pct",
+          "votes_for": 36,
+          "votes_total": 41,
+          "odds": 1.44,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "England"
+        },
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Reading",
+          "away": "Doncaster",
+          "event_date": "2026-12-01",
+          "kickoff": "2026-12-01T20:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.zulubet.com/tips-01-12-2026.html",
+          "fetched_at": "2026-12-01T19:16:58.931736+00:00",
+          "competition": "England League One",
+          "metric": 74.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.51,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "England"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-01",
+      "first_seen": "2026-12-01T19:17:07.599808+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
@@ -8557,11 +8644,11 @@
     {
       "id": "espn",
       "name": "ESPN",
-      "resource": "tennis/wta/20261201",
-      "checked_at": "2026-12-01T18:52:02.300487+00:00",
+      "resource": "soccer/ger.dfb_pokal/20261201",
+      "checked_at": "2026-12-01T19:17:07.599808+00:00",
       "collected": 1,
       "status": "ok",
-      "next_check_at": "2026-12-01T21:52:02.300487+00:00"
+      "next_check_at": "2026-12-01T22:17:07.599808+00:00"
     },
     {
       "id": "zulubet_results",
@@ -8585,10 +8672,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261129",
-      "checked_at": "2026-12-01T15:56:47.586420+00:00",
+      "checked_at": "2026-12-01T19:17:07.599808+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-01T18:56:47.586420+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-01T22:17:07.599808+00:00"
     },
     {
       "id": "espn",
@@ -8603,10 +8690,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/esp.1/20261129",
-      "checked_at": "2026-12-01T15:56:47.586420+00:00",
+      "checked_at": "2026-12-01T19:17:07.599808+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-01T18:56:47.586420+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-01T22:17:07.599808+00:00"
     },
     {
       "id": "espn",
@@ -8632,7 +8719,7 @@
       "resource": "soccer/all/20261128",
       "checked_at": "2026-12-01T18:52:02.300487+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-01T21:52:02.300487+00:00"
     },
     {
@@ -8641,7 +8728,7 @@
       "resource": "soccer/eng.2/20261128",
       "checked_at": "2026-12-01T18:52:02.300487+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-01T21:52:02.300487+00:00"
     },
     {
@@ -8650,7 +8737,7 @@
       "resource": "zulubet/28-11-2026",
       "checked_at": "2026-12-01T18:52:02.300487+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-01T21:52:02.300487+00:00"
     }
   ],
@@ -8658,7 +8745,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-01T18:52:02.300487+00:00",
+    "generated_at": "2026-12-01T19:17:07.599808+00:00",
     "window_from": "2026-12-01",
     "window_through": "2026-12-03",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
