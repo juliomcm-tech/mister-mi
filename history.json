@@ -7799,10 +7799,19 @@
       "date": "2026-12-01",
       "first_seen": "2026-12-01T02:36:06.063826+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-01T17:11:52.976269+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        1,
+        0
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard?dates=20261201",
+        "source_event_id": "186858",
+        "verified_at": "2026-12-01T17:11:52.976269+00:00"
+      }
     },
     {
       "id": "a89d4a6a1cf83822",
@@ -8290,16 +8299,103 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "807691479baf49a2",
+      "sport": "football",
+      "home": "Grimsby",
+      "away": "Colchester",
+      "match": "Grimsby vs Colchester",
+      "competition": "England League Two",
+      "kickoff": "2026-12-01T19:45:00+00:00",
+      "market": "FT_1X2",
+      "country": "England",
+      "odds": 1.52,
+      "odds_source": "zulubet",
+      "odds_observed_at": "2026-12-01T17:11:46.213704+00:00",
+      "outcome": "HOME",
+      "selection": "Grimsby vence",
+      "score": 76.2,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "olbg",
+          "sport": "football",
+          "home": "Grimsby",
+          "away": "Colchester",
+          "event_date": "2026-12-01",
+          "kickoff": "2026-12-01T19:45:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.olbg.com/betting-tips/Football/UK/England_League_Two/Grimsby_v_Colchester/1?event_id=2050488",
+          "fetched_at": "2026-12-01T17:11:44.017447+00:00",
+          "competition": "England League Two",
+          "metric": 83.33,
+          "metric_kind": "vote_pct",
+          "votes_for": 25,
+          "votes_total": 30,
+          "odds": 1.75,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "England"
+        },
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Grimsby",
+          "away": "Colchester",
+          "event_date": "2026-12-01",
+          "kickoff": "2026-12-01T19:45:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.zulubet.com/tips-01-12-2026.html",
+          "fetched_at": "2026-12-01T17:11:46.213704+00:00",
+          "competition": "England League Two",
+          "metric": 74.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.52,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "England"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-01",
+      "first_seen": "2026-12-01T17:11:52.976269+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
     {
       "id": "espn",
       "name": "ESPN",
+      "resource": "tennis/wta/20261201",
+      "checked_at": "2026-12-01T17:11:52.976269+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-12-01T20:11:52.976269+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
       "resource": "soccer/all/20261130",
       "checked_at": "2026-12-01T16:46:53.183379+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-01T19:46:53.183379+00:00"
     },
     {
@@ -8317,7 +8413,7 @@
       "resource": "soccer/tur.1/20261129",
       "checked_at": "2026-12-01T16:46:53.183379+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-01T19:46:53.183379+00:00"
     },
     {
@@ -8379,7 +8475,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-01T16:46:53.183379+00:00",
+    "generated_at": "2026-12-01T17:11:52.976269+00:00",
     "window_from": "2026-12-01",
     "window_through": "2026-12-03",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
