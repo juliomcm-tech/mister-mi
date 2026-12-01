@@ -7144,10 +7144,19 @@
       "date": "2026-12-01",
       "first_seen": "2026-12-01T00:05:56.777835+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "loss",
+      "settled_at": "2026-12-01T22:12:24.662903+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        2,
+        2
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261201",
+        "source_event_id": "401880708",
+        "verified_at": "2026-12-01T22:12:24.662903+00:00"
+      }
     },
     {
       "id": "6aebde56aec9ca30",
@@ -7387,10 +7396,19 @@
       "date": "2026-12-01",
       "first_seen": "2026-12-01T00:05:56.777835+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "loss",
+      "settled_at": "2026-12-01T22:12:24.662903+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        0,
+        2
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261201",
+        "source_event_id": "401880717",
+        "verified_at": "2026-12-01T22:12:24.662903+00:00"
+      }
     },
     {
       "id": "f4e68bdebcd2d51a",
@@ -8122,10 +8140,19 @@
       "date": "2026-12-01",
       "first_seen": "2026-12-01T09:41:49.596842+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-01T22:12:24.662903+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        1,
+        0
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261201",
+        "source_event_id": "401880713",
+        "verified_at": "2026-12-01T22:12:24.662903+00:00"
+      }
     },
     {
       "id": "2aeb2f2bd06c283c",
@@ -8418,10 +8445,19 @@
       "date": "2026-12-01",
       "first_seen": "2026-12-01T17:11:52.976269+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-01T22:12:24.662903+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        2,
+        1
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard?dates=20261201",
+        "source_event_id": "401881234",
+        "verified_at": "2026-12-01T22:12:24.662903+00:00"
+      }
     },
     {
       "id": "30c8a7844f145ac8",
@@ -8574,10 +8610,19 @@
       "date": "2026-12-01",
       "first_seen": "2026-12-01T18:52:02.300487+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-01T22:12:24.662903+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        0,
+        2
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard?dates=20261201",
+        "source_event_id": "401936399",
+        "verified_at": "2026-12-01T22:12:24.662903+00:00"
+      }
     },
     {
       "id": "a01cb13121c0de39",
@@ -8652,13 +8697,76 @@
       "date": "2026-12-01",
       "first_seen": "2026-12-01T19:17:07.599808+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "loss",
+      "settled_at": "2026-12-01T22:12:24.662903+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        1,
+        2
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261201",
+        "source_event_id": "401880707",
+        "verified_at": "2026-12-01T22:12:24.662903+00:00"
+      }
     }
   ],
   "result_sources": [
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/eng.3/20261202",
+      "checked_at": "2026-12-01T22:12:24.662903+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-12-02T01:12:24.662903+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/all/20261202",
+      "checked_at": "2026-12-01T22:12:24.662903+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-12-02T01:12:24.662903+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/ita.coppa_italia/20261202",
+      "checked_at": "2026-12-01T22:12:24.662903+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-12-02T01:12:24.662903+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/eng.4/20261202",
+      "checked_at": "2026-12-01T22:12:24.662903+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-12-02T01:12:24.662903+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/esp.copa_del_rey/20261202",
+      "checked_at": "2026-12-01T22:12:24.662903+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-12-02T01:12:24.662903+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/eng.3/20261201",
+      "checked_at": "2026-12-01T22:12:24.662903+00:00",
+      "collected": 4,
+      "status": "ok",
+      "next_check_at": "2026-12-02T01:12:24.662903+00:00"
+    },
     {
       "id": "espn",
       "name": "ESPN",
@@ -8667,6 +8775,33 @@
       "collected": 0,
       "status": "cached",
       "next_check_at": "2026-12-01T23:57:15.957996+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/ita.coppa_italia/20261201",
+      "checked_at": "2026-12-01T22:12:24.662903+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-12-02T01:12:24.662903+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/eng.4/20261201",
+      "checked_at": "2026-12-01T22:12:24.662903+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-12-02T01:12:24.662903+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/esp.copa_del_rey/20261201",
+      "checked_at": "2026-12-01T22:12:24.662903+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-12-02T01:12:24.662903+00:00"
     },
     {
       "id": "zulubet_results",
@@ -8735,35 +8870,35 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261128",
-      "checked_at": "2026-12-01T18:52:02.300487+00:00",
+      "checked_at": "2026-12-01T22:12:24.662903+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-01T21:52:02.300487+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-02T01:12:24.662903+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/eng.2/20261128",
-      "checked_at": "2026-12-01T18:52:02.300487+00:00",
+      "checked_at": "2026-12-01T22:12:24.662903+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-01T21:52:02.300487+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-02T01:12:24.662903+00:00"
     },
     {
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/28-11-2026",
-      "checked_at": "2026-12-01T18:52:02.300487+00:00",
+      "checked_at": "2026-12-01T22:12:24.662903+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-01T21:52:02.300487+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-02T01:12:24.662903+00:00"
     }
   ],
   "fixture_catalog": {
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-01T21:47:16.881697+00:00",
+    "generated_at": "2026-12-01T22:12:24.662903+00:00",
     "window_from": "2026-12-01",
     "window_through": "2026-12-03",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
