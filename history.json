@@ -7634,10 +7634,19 @@
       "date": "2026-12-01",
       "first_seen": "2026-12-01T00:55:54.243536+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "loss",
+      "settled_at": "2026-12-01T12:36:19.019819+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        0,
+        1
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard?dates=20261201",
+        "source_event_id": "186871",
+        "verified_at": "2026-12-01T12:36:19.019819+00:00"
+      }
     },
     {
       "id": "416163586c73673d",
@@ -8078,6 +8087,15 @@
     {
       "id": "espn",
       "name": "ESPN",
+      "resource": "tennis/wta/20261201",
+      "checked_at": "2026-12-01T12:36:19.019819+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-12-01T15:36:19.019819+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
       "resource": "soccer/all/20261130",
       "checked_at": "2026-12-01T10:06:46.289920+00:00",
       "collected": 0,
@@ -8088,10 +8106,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261129",
-      "checked_at": "2026-12-01T09:16:40.094231+00:00",
+      "checked_at": "2026-12-01T12:36:19.019819+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-01T12:16:40.094231+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-01T15:36:19.019819+00:00"
     },
     {
       "id": "espn",
@@ -8106,10 +8124,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/esp.1/20261129",
-      "checked_at": "2026-12-01T09:16:40.094231+00:00",
+      "checked_at": "2026-12-01T12:36:19.019819+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-01T12:16:40.094231+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-01T15:36:19.019819+00:00"
     },
     {
       "id": "espn",
@@ -8135,7 +8153,7 @@
       "resource": "soccer/all/20261128",
       "checked_at": "2026-12-01T12:11:15.451536+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-01T15:11:15.451536+00:00"
     },
     {
@@ -8144,7 +8162,7 @@
       "resource": "soccer/eng.2/20261128",
       "checked_at": "2026-12-01T12:11:15.451536+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-01T15:11:15.451536+00:00"
     },
     {
@@ -8153,7 +8171,7 @@
       "resource": "zulubet/28-11-2026",
       "checked_at": "2026-12-01T12:11:15.451536+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-01T15:11:15.451536+00:00"
     }
   ],
@@ -8161,7 +8179,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-01T12:11:15.451536+00:00",
+    "generated_at": "2026-12-01T12:36:19.019819+00:00",
     "window_from": "2026-12-01",
     "window_through": "2026-12-03",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
