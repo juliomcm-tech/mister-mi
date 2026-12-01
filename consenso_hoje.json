@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
   "timezone": "Europe/Lisbon",
-  "updated_at": "2026-12-01T23:27:29.800753+00:00",
+  "updated_at": "2026-12-01T23:52:27.986455+00:00",
   "schema_version": 1,
   "score_is_probability": false,
   "settings": {
@@ -59,13 +59,13 @@
     "by_source": [
       {
         "id": "betclan",
-        "collected": 24,
+        "collected": 22,
         "today": 0,
         "eligible": 0
       },
       {
         "id": "olbg",
-        "collected": 149,
+        "collected": 151,
         "today": 0,
         "eligible": 0
       },
@@ -139,7 +139,7 @@
     {
       "date": "2026-12-02",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-12-01T23:27:29.800753+00:00",
+      "updated_at": "2026-12-01T23:52:27.986455+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -163,13 +163,13 @@
         "history_warning_roi": -10
       },
       "total_collected": 418,
-      "total_eligible": 44,
+      "total_eligible": 45,
       "total_selected": 0,
       "discarded": {
         "other_day": 301,
         "started_or_soon": 0,
         "stale": 0,
-        "threshold": 73,
+        "threshold": 72,
         "conflict": 0,
         "excluded": 0
       },
@@ -198,12 +198,12 @@
               "market": "MATCH_WINNER",
               "outcome": "HOME",
               "url": "https://www.olbg.com/betting-tips/Ice_Hockey/NHL/NHL/CGY_Flames_@_DET_Red_Wings/13?event_id=201465",
-              "fetched_at": "2026-12-01T23:27:19.848857+00:00",
+              "fetched_at": "2026-12-01T23:52:20.730143+00:00",
               "competition": "NHL",
-              "metric": 93.33,
+              "metric": 93.75,
               "metric_kind": "vote_pct",
-              "votes_for": 14,
-              "votes_total": 15,
+              "votes_for": 15,
+              "votes_total": 16,
               "odds": 1.71,
               "event_id": "",
               "segment": "open",
@@ -243,13 +243,58 @@
               "market": "MATCH_WINNER",
               "outcome": "AWAY",
               "url": "https://www.olbg.com/betting-tips/Ice_Hockey/NHL/NHL/FLA_Panthers_@_NY_Islanders/13?event_id=201469",
-              "fetched_at": "2026-12-01T23:27:19.848857+00:00",
+              "fetched_at": "2026-12-01T23:52:20.730143+00:00",
               "competition": "NHL",
-              "metric": 76.47,
+              "metric": 78.95,
               "metric_kind": "vote_pct",
-              "votes_for": 13,
-              "votes_total": 17,
+              "votes_for": 15,
+              "votes_total": 19,
               "odds": 1.77,
+              "event_id": "",
+              "segment": "open",
+              "status": "scheduled",
+              "country": "Desconhecido"
+            }
+          ],
+          "status": "awaiting_independent_source",
+          "is_recommendation": false,
+          "fixture_verification": {
+            "source": "openligadb_calendar",
+            "counts_as_prediction": false,
+            "status": "out_of_scope"
+          }
+        },
+        {
+          "sport": "hockey",
+          "home": "WAS Capitals",
+          "away": "VAN Canucks",
+          "match": "WAS Capitals vs VAN Canucks",
+          "kickoff": "2026-12-02T00:07:00+00:00",
+          "country": "Desconhecido",
+          "competition": "NHL",
+          "market": "MATCH_WINNER",
+          "outcome": "HOME",
+          "selection": "WAS Capitals vence",
+          "odds": 1.25,
+          "source_count": 1,
+          "sources": [
+            {
+              "source": "olbg",
+              "sport": "hockey",
+              "home": "WAS Capitals",
+              "away": "VAN Canucks",
+              "event_date": "2026-12-02",
+              "kickoff": "2026-12-02T00:07:00+00:00",
+              "market": "MATCH_WINNER",
+              "outcome": "HOME",
+              "url": "https://www.olbg.com/betting-tips/Ice_Hockey/NHL/NHL/VAN_Canucks_@_WAS_Capitals/13?event_id=201472",
+              "fetched_at": "2026-12-01T23:52:20.730143+00:00",
+              "competition": "NHL",
+              "metric": 93.75,
+              "metric_kind": "vote_pct",
+              "votes_for": 15,
+              "votes_total": 16,
+              "odds": 1.25,
               "event_id": "",
               "segment": "open",
               "status": "scheduled",
@@ -275,7 +320,7 @@
           "market": "MATCH_WINNER",
           "outcome": "HOME",
           "selection": "CLE Cavaliers vence",
-          "odds": 1.83,
+          "odds": 1.85,
           "source_count": 1,
           "sources": [
             {
@@ -288,13 +333,13 @@
               "market": "MATCH_WINNER",
               "outcome": "HOME",
               "url": "https://www.olbg.com/betting-tips/Basketball/NBA/NBA/IND_Pacers_@_CLE_Cavaliers/4?event_id=538688",
-              "fetched_at": "2026-12-01T23:27:19.980177+00:00",
+              "fetched_at": "2026-12-01T23:52:20.694417+00:00",
               "competition": "NBA",
-              "metric": 91.67,
+              "metric": 100.0,
               "metric_kind": "vote_pct",
-              "votes_for": 22,
-              "votes_total": 24,
-              "odds": 1.83,
+              "votes_for": 29,
+              "votes_total": 29,
+              "odds": 1.85,
               "event_id": "",
               "segment": "open",
               "status": "scheduled",
@@ -320,7 +365,7 @@
           "market": "MATCH_WINNER",
           "outcome": "HOME",
           "selection": "PHI 76ers vence",
-          "odds": 1.61,
+          "odds": 1.62,
           "source_count": 1,
           "sources": [
             {
@@ -333,13 +378,13 @@
               "market": "MATCH_WINNER",
               "outcome": "HOME",
               "url": "https://www.olbg.com/betting-tips/Basketball/NBA/NBA/MEM_Grizzlies_@_PHI_76ers/4?event_id=538689",
-              "fetched_at": "2026-12-01T23:27:19.980177+00:00",
+              "fetched_at": "2026-12-01T23:52:20.694417+00:00",
               "competition": "NBA",
-              "metric": 82.76,
+              "metric": 84.85,
               "metric_kind": "vote_pct",
-              "votes_for": 24,
-              "votes_total": 29,
-              "odds": 1.61,
+              "votes_for": 28,
+              "votes_total": 33,
+              "odds": 1.62,
               "event_id": "",
               "segment": "open",
               "status": "scheduled",
@@ -365,7 +410,7 @@
           "market": "MATCH_WINNER",
           "outcome": "HOME",
           "selection": "NJ Devils vence",
-          "odds": 1.36,
+          "odds": 1.4,
           "source_count": 1,
           "sources": [
             {
@@ -378,13 +423,13 @@
               "market": "MATCH_WINNER",
               "outcome": "HOME",
               "url": "https://www.olbg.com/betting-tips/Ice_Hockey/NHL/NHL/SJ_Sharks_@_NJ_Devils/13?event_id=201471",
-              "fetched_at": "2026-12-01T23:27:19.848857+00:00",
+              "fetched_at": "2026-12-01T23:52:20.730143+00:00",
               "competition": "NHL",
-              "metric": 90.0,
+              "metric": 90.91,
               "metric_kind": "vote_pct",
-              "votes_for": 18,
-              "votes_total": 20,
-              "odds": 1.36,
+              "votes_for": 20,
+              "votes_total": 22,
+              "odds": 1.4,
               "event_id": "",
               "segment": "open",
               "status": "scheduled",
@@ -410,7 +455,7 @@
           "market": "MATCH_WINNER",
           "outcome": "HOME",
           "selection": "MIA Heat vence",
-          "odds": 1.71,
+          "odds": 1.7,
           "source_count": 1,
           "sources": [
             {
@@ -423,13 +468,13 @@
               "market": "MATCH_WINNER",
               "outcome": "HOME",
               "url": "https://www.olbg.com/betting-tips/Basketball/NBA/NBA/ATL_Hawks_@_MIA_Heat/4?event_id=538690",
-              "fetched_at": "2026-12-01T23:27:19.980177+00:00",
+              "fetched_at": "2026-12-01T23:52:20.694417+00:00",
               "competition": "NBA",
-              "metric": 83.33,
+              "metric": 78.57,
               "metric_kind": "vote_pct",
-              "votes_for": 20,
-              "votes_total": 24,
-              "odds": 1.71,
+              "votes_for": 22,
+              "votes_total": 28,
+              "odds": 1.7,
               "event_id": "",
               "segment": "open",
               "status": "scheduled",
@@ -468,58 +513,13 @@
               "market": "MATCH_WINNER",
               "outcome": "HOME",
               "url": "https://www.olbg.com/betting-tips/Ice_Hockey/NHL/NHL/BUF_Sabres_@_EDM_Oilers/13?event_id=201467",
-              "fetched_at": "2026-12-01T23:27:19.848857+00:00",
+              "fetched_at": "2026-12-01T23:52:20.730143+00:00",
               "competition": "NHL",
-              "metric": 81.25,
+              "metric": 83.33,
               "metric_kind": "vote_pct",
-              "votes_for": 13,
-              "votes_total": 16,
+              "votes_for": 15,
+              "votes_total": 18,
               "odds": 1.73,
-              "event_id": "",
-              "segment": "open",
-              "status": "scheduled",
-              "country": "Desconhecido"
-            }
-          ],
-          "status": "awaiting_independent_source",
-          "is_recommendation": false,
-          "fixture_verification": {
-            "source": "openligadb_calendar",
-            "counts_as_prediction": false,
-            "status": "out_of_scope"
-          }
-        },
-        {
-          "sport": "basketball",
-          "home": "CHI Bulls",
-          "away": "NY Knicks",
-          "match": "CHI Bulls vs NY Knicks",
-          "kickoff": "2026-12-02T01:10:00+00:00",
-          "country": "Desconhecido",
-          "competition": "NBA",
-          "market": "MATCH_WINNER",
-          "outcome": "AWAY",
-          "selection": "NY Knicks vence",
-          "odds": 1.35,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "olbg",
-              "sport": "basketball",
-              "home": "CHI Bulls",
-              "away": "NY Knicks",
-              "event_date": "2026-12-02",
-              "kickoff": "2026-12-02T01:10:00+00:00",
-              "market": "MATCH_WINNER",
-              "outcome": "AWAY",
-              "url": "https://www.olbg.com/betting-tips/Basketball/NBA/NBA/NY_Knicks_@_CHI_Bulls/4?event_id=538691",
-              "fetched_at": "2026-12-01T23:27:19.980177+00:00",
-              "competition": "NBA",
-              "metric": 90.91,
-              "metric_kind": "vote_pct",
-              "votes_for": 20,
-              "votes_total": 22,
-              "odds": 1.35,
               "event_id": "",
               "segment": "open",
               "status": "scheduled",
@@ -541,32 +541,32 @@
         "coverage": "partial",
         "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
         "today_forecasts": 117,
-        "today_events": 86,
-        "eligible_forecasts": 44,
-        "eligible_events": 32,
+        "today_events": 88,
+        "eligible_forecasts": 45,
+        "eligible_events": 35,
         "threshold_reasons": {
-          "insufficient_votes": 36,
+          "insufficient_votes": 35,
           "below_source_threshold": 37
         },
         "comparison_rejections": {
-          "insufficient_sources": 18,
+          "insufficient_sources": 21,
           "missing_kickoff": 14,
           "odds_filter": 0,
           "below_consensus_score": 0
         },
-        "watchlist_total": 18,
+        "watchlist_total": 21,
         "by_source": [
           {
             "id": "betclan",
-            "collected": 24,
-            "today": 24,
-            "eligible": 13
+            "collected": 22,
+            "today": 22,
+            "eligible": 11
           },
           {
             "id": "olbg",
-            "collected": 149,
-            "today": 56,
-            "eligible": 12
+            "collected": 151,
+            "today": 58,
+            "eligible": 15
           },
           {
             "id": "statarea",
@@ -590,10 +590,10 @@
         "by_sport": [
           {
             "id": "football",
-            "forecasts": 81,
-            "eligible": 34,
+            "forecasts": 79,
+            "eligible": 32,
             "events": 50,
-            "confirmed": 5,
+            "confirmed": 4,
             "sources": [
               "betclan",
               "olbg",
@@ -602,9 +602,9 @@
           },
           {
             "id": "tennis",
-            "forecasts": 10,
+            "forecasts": 12,
             "eligible": 0,
-            "events": 10,
+            "events": 12,
             "confirmed": 0,
             "sources": [
               "olbg"
@@ -613,7 +613,7 @@
           {
             "id": "basketball",
             "forecasts": 10,
-            "eligible": 6,
+            "eligible": 8,
             "events": 10,
             "confirmed": 0,
             "sources": [
@@ -623,7 +623,7 @@
           {
             "id": "hockey",
             "forecasts": 16,
-            "eligible": 4,
+            "eligible": 5,
             "events": 16,
             "confirmed": 0,
             "sources": [
@@ -643,7 +643,7 @@
       "analysis_mode": "future_preview",
       "is_preview": true,
       "day_offset": 1,
-      "total_consensus_candidates": 5,
+      "total_consensus_candidates": 4,
       "data": [],
       "candidates": [
         {
@@ -658,7 +658,7 @@
           "country": "England",
           "odds": 1.3,
           "odds_source": "olbg",
-          "odds_observed_at": "2026-12-01T23:27:20.046776+00:00",
+          "odds_observed_at": "2026-12-01T23:52:20.953037+00:00",
           "outcome": "HOME",
           "selection": "Liverpool vence",
           "score": 90.9,
@@ -675,12 +675,12 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.olbg.com/betting-tips/Football/UK/England_Premier_League/Liverpool_v_Sunderland/1?event_id=2049392",
-              "fetched_at": "2026-12-01T23:27:20.046776+00:00",
+              "fetched_at": "2026-12-01T23:52:20.953037+00:00",
               "competition": "England Premier League",
-              "metric": 84.52,
+              "metric": 85.06,
               "metric_kind": "vote_pct",
-              "votes_for": 71,
-              "votes_total": 84,
+              "votes_for": 74,
+              "votes_total": 87,
               "odds": 1.3,
               "event_id": "",
               "segment": "open",
@@ -697,7 +697,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.betclan.com/predictionsdetails/football/1557493/liverpool-v-sunderland-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-01T23:27:26.928784+00:00",
+              "fetched_at": "2026-12-01T23:52:25.745472+00:00",
               "competition": "England Premier League",
               "metric": 73.0,
               "metric_kind": "model_pct",
@@ -719,7 +719,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1557493&league_id=39",
-              "fetched_at": "2026-12-01T23:27:23.466919+00:00",
+              "fetched_at": "2026-12-01T23:52:23.086888+00:00",
               "competition": "",
               "metric": 65.0,
               "metric_kind": "model_pct",
@@ -753,7 +753,7 @@
           "country": "Spain",
           "odds": 1.44,
           "odds_source": "olbg",
-          "odds_observed_at": "2026-12-01T23:27:20.046776+00:00",
+          "odds_observed_at": "2026-12-01T23:52:20.953037+00:00",
           "outcome": "AWAY",
           "selection": "Real Madrid vence",
           "score": 85.1,
@@ -770,7 +770,7 @@
               "market": "FT_1X2",
               "outcome": "AWAY",
               "url": "https://www.olbg.com/betting-tips/Football/European_Competitions/Spain_Primera_Liga/Real_Sociedad_v_Real_Madrid/1?event_id=2049596",
-              "fetched_at": "2026-12-01T23:27:20.046776+00:00",
+              "fetched_at": "2026-12-01T23:52:20.953037+00:00",
               "competition": "Spain Primera Liga",
               "metric": 86.67,
               "metric_kind": "vote_pct",
@@ -792,7 +792,7 @@
               "market": "FT_1X2",
               "outcome": "AWAY",
               "url": "https://www.betclan.com/predictionsdetails/football/1570561/real-sociedad-v-real-madrid-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-01T23:27:27.434882+00:00",
+              "fetched_at": "2026-12-01T23:52:26.661856+00:00",
               "competition": "Spain La Liga",
               "metric": 66.0,
               "metric_kind": "model_pct",
@@ -814,7 +814,7 @@
               "market": "FT_1X2",
               "outcome": "AWAY",
               "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1570561&league_id=140",
-              "fetched_at": "2026-12-01T23:27:23.466919+00:00",
+              "fetched_at": "2026-12-01T23:52:23.086888+00:00",
               "competition": "Spain LaLiga",
               "metric": 66.0,
               "metric_kind": "model_pct",
@@ -865,7 +865,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.betclan.com/predictionsdetails/football/1556722/rangers-v-dundee-utd-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-01T23:27:28.764144+00:00",
+              "fetched_at": "2026-12-01T23:52:27.952284+00:00",
               "competition": "Scotland Premiership",
               "metric": 80.0,
               "metric_kind": "model_pct",
@@ -887,7 +887,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1556722&league_id=179",
-              "fetched_at": "2026-12-01T23:27:23.466919+00:00",
+              "fetched_at": "2026-12-01T23:52:23.086888+00:00",
               "competition": "Scotland Premiership",
               "metric": 76.0,
               "metric_kind": "model_pct",
@@ -938,7 +938,7 @@
               "market": "FT_1X2",
               "outcome": "AWAY",
               "url": "https://www.betclan.com/predictionsdetails/football/1556718/dundee-v-celtic-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-01T23:27:29.175412+00:00",
+              "fetched_at": "2026-12-01T23:52:27.777103+00:00",
               "competition": "Scotland Premiership",
               "metric": 76.0,
               "metric_kind": "model_pct",
@@ -960,7 +960,7 @@
               "market": "FT_1X2",
               "outcome": "AWAY",
               "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1556718&league_id=179",
-              "fetched_at": "2026-12-01T23:27:23.466919+00:00",
+              "fetched_at": "2026-12-01T23:52:23.086888+00:00",
               "competition": "Scotland Premiership",
               "metric": 72.0,
               "metric_kind": "model_pct",
@@ -981,86 +981,13 @@
             "counts_as_prediction": false,
             "status": "out_of_scope"
           }
-        },
-        {
-          "id": "97faf63aeeb10c27",
-          "sport": "football",
-          "home": "Barcelona",
-          "away": "Atletico Madrid",
-          "match": "Barcelona vs Atletico Madrid",
-          "competition": "Spain La Liga",
-          "kickoff": "2026-12-02T20:30:00+00:00",
-          "market": "FT_1X2",
-          "country": "Spain",
-          "odds": null,
-          "odds_source": null,
-          "odds_observed_at": null,
-          "outcome": "HOME",
-          "selection": "Barcelona vence",
-          "score": 70.5,
-          "tier": "silver",
-          "source_count": 2,
-          "sources": [
-            {
-              "source": "betclan",
-              "sport": "football",
-              "home": "Barcelona",
-              "away": "Atletico Madrid",
-              "event_date": "2026-12-02",
-              "kickoff": null,
-              "market": "FT_1X2",
-              "outcome": "HOME",
-              "url": "https://www.betclan.com/predictionsdetails/football/1570555/barcelona-v-atletico-madrid-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-01T23:27:29.767698+00:00",
-              "competition": "Spain La Liga",
-              "metric": 68.0,
-              "metric_kind": "model_pct",
-              "votes_for": 0,
-              "votes_total": 0,
-              "odds": null,
-              "event_id": "",
-              "segment": "open",
-              "status": "scheduled",
-              "country": "Spain"
-            },
-            {
-              "source": "vitibet",
-              "sport": "football",
-              "home": "Barcelona",
-              "away": "Atletico Madrid",
-              "event_date": "2026-12-02",
-              "kickoff": null,
-              "market": "FT_1X2",
-              "outcome": "HOME",
-              "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1570555&league_id=140",
-              "fetched_at": "2026-12-01T23:27:23.466919+00:00",
-              "competition": "Spain LaLiga",
-              "metric": 73.0,
-              "metric_kind": "model_pct",
-              "votes_for": 0,
-              "votes_total": 0,
-              "odds": null,
-              "event_id": "",
-              "segment": "open",
-              "status": "scheduled",
-              "country": "Spain"
-            }
-          ],
-          "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
-          "status": "preliminary_consensus",
-          "is_recommendation": false,
-          "fixture_verification": {
-            "source": "openligadb_calendar",
-            "counts_as_prediction": false,
-            "status": "out_of_scope"
-          }
         }
       ]
     },
     {
       "date": "2026-12-03",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-12-01T23:27:29.800753+00:00",
+      "updated_at": "2026-12-01T23:52:27.986455+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -1105,8 +1032,8 @@
         "eligible_forecasts": 9,
         "eligible_events": 9,
         "threshold_reasons": {
-          "insufficient_votes": 15,
-          "below_source_threshold": 28
+          "below_source_threshold": 28,
+          "insufficient_votes": 15
         },
         "comparison_rejections": {
           "insufficient_sources": 0,
@@ -1118,13 +1045,13 @@
         "by_source": [
           {
             "id": "betclan",
-            "collected": 24,
+            "collected": 22,
             "today": 0,
             "eligible": 0
           },
           {
             "id": "olbg",
-            "collected": 149,
+            "collected": 151,
             "today": 16,
             "eligible": 0
           },
@@ -1227,7 +1154,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-01T23:27:29.800753+00:00",
+    "generated_at": "2026-12-01T23:52:27.986455+00:00",
     "window_from": "2026-12-01",
     "window_through": "2026-12-03",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -7816,7 +7743,7 @@
       "resource": "soccer/all/20261130",
       "checked_at": "2026-12-01T23:27:29.800753+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-02T02:27:29.800753+00:00"
     },
     {
@@ -7834,7 +7761,7 @@
       "resource": "soccer/tur.1/20261129",
       "checked_at": "2026-12-01T23:27:29.800753+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-02T02:27:29.800753+00:00"
     },
     {
@@ -7898,8 +7825,8 @@
       "id": "olbg",
       "name": "OLBG",
       "status": "ok",
-      "collected": 149,
-      "raw_rows": 209,
+      "collected": 151,
+      "raw_rows": 211,
       "message": "Recolha concluída",
       "pages": [
         {
@@ -7942,8 +7869,8 @@
           "id": "olbg",
           "url": "https://www.olbg.com/betting-tips/Tennis/3",
           "status": "ok",
-          "raw_rows": 27,
-          "collected": 10,
+          "raw_rows": 29,
+          "collected": 12,
           "missing_scores": 0,
           "message": "Recolha concluída"
         }
@@ -8121,15 +8048,11 @@
       "id": "betclan",
       "name": "BetClan",
       "status": "partial",
-      "collected": 24,
+      "collected": 22,
       "raw_rows": 629,
       "details_requested": 24,
       "detail_limit": 24,
       "indexed_by_date": [
-        {
-          "date": "2026-12-01",
-          "fixtures": 1
-        },
         {
           "date": "2026-12-02",
           "fixtures": 278
@@ -8140,31 +8063,6 @@
         }
       ],
       "indexed_by_sport_date": [
-        {
-          "date": "2026-12-01",
-          "sport": "football",
-          "fixtures": 0
-        },
-        {
-          "date": "2026-12-01",
-          "sport": "tennis",
-          "fixtures": 0
-        },
-        {
-          "date": "2026-12-01",
-          "sport": "basketball",
-          "fixtures": 1
-        },
-        {
-          "date": "2026-12-01",
-          "sport": "hockey",
-          "fixtures": 0
-        },
-        {
-          "date": "2026-12-01",
-          "sport": "american_football",
-          "fixtures": 0
-        },
         {
           "date": "2026-12-02",
           "sport": "football",
@@ -8284,12 +8182,12 @@
           "collected": 0
         },
         {
-          "url": "https://www.betclan.com/basketball/predictionsdetails/205466969/TOR-Raptors-vs-HOU-Rockets-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/basketball/predictionsdetails/205466908/IND-Pacers-vs-CLE-Cavaliers-prediction-h2h-tip-and-match-preview/",
           "status": "partial",
           "collected": 0
         },
         {
-          "url": "https://www.betclan.com/basketball/predictionsdetails/205466908/IND-Pacers-vs-CLE-Cavaliers-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/basketball/predictionsdetails/205466969/TOR-Raptors-vs-HOU-Rockets-prediction-h2h-tip-and-match-preview/",
           "status": "partial",
           "collected": 0
         },
@@ -8304,7 +8202,17 @@
           "collected": 0
         },
         {
+          "url": "https://www.betclan.com/basketball/predictionsdetails/205466928/UTA-Jazz-vs-GS-Warriors-prediction-h2h-tip-and-match-preview/",
+          "status": "partial",
+          "collected": 0
+        },
+        {
           "url": "https://www.betclan.com/basketball/predictionsdetails/205466918/LA-Clippers-vs-PHX-Suns-prediction-h2h-tip-and-match-preview/",
+          "status": "partial",
+          "collected": 0
+        },
+        {
+          "url": "https://www.betclan.com/basketball/predictionsdetails/205466922/MIN-Timberwolves-vs-POR-Trail-Blazers-prediction-h2h-tip-and-match-preview/",
           "status": "partial",
           "collected": 0
         },
@@ -8330,6 +8238,11 @@
         },
         {
           "url": "https://www.betclan.com/icehockey/predictionsdetails/205467812/CGY-Flames-vs-DET-Red-Wings-prediction-h2h-tip-and-match-preview/",
+          "status": "partial",
+          "collected": 0
+        },
+        {
+          "url": "https://www.betclan.com/icehockey/predictionsdetails/205467818/VAN-Canucks-vs-WAS-Capitals-prediction-h2h-tip-and-match-preview/",
           "status": "partial",
           "collected": 0
         },
@@ -8364,19 +8277,9 @@
           "collected": 2
         },
         {
-          "url": "https://www.betclan.com/basketball/predictionsdetails/205466928/UTA-Jazz-vs-GS-Warriors-prediction-h2h-tip-and-match-preview/",
-          "status": "partial",
-          "collected": 0
-        },
-        {
           "url": "https://www.betclan.com/predictionsdetails/football/1556722/rangers-v-dundee-utd-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
-        },
-        {
-          "url": "https://www.betclan.com/basketball/predictionsdetails/205466922/MIN-Timberwolves-vs-POR-Trail-Blazers-prediction-h2h-tip-and-match-preview/",
-          "status": "partial",
-          "collected": 0
         },
         {
           "url": "https://www.betclan.com/predictionsdetails/football/1556718/dundee-v-celtic-prediction-h2h-tip-and-match-preview/",
@@ -8387,11 +8290,6 @@
           "url": "https://www.betclan.com/predictionsdetails/football/1637926/como-v-cremonese-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
-        },
-        {
-          "url": "https://www.betclan.com/predictionsdetails/football/1570555/barcelona-v-atletico-madrid-prediction-h2h-tip-and-match-preview/",
-          "status": "ok",
-          "collected": 2
         }
       ],
       "today": 0,
@@ -8399,10 +8297,10 @@
     }
   ],
   "request_id": "",
-  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/46769880998",
+  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/46773770876",
   "status": "partial",
   "pipeline_health": {
-    "checked_at": "2026-12-01T23:27:29.800753+00:00",
+    "checked_at": "2026-12-01T23:52:27.986455+00:00",
     "schedule": "13,43 * * * *",
     "timezone": "UTC",
     "workflow_state": "active",
