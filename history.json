@@ -9927,6 +9927,84 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "445ce1ca96ac0dbe",
+      "sport": "football",
+      "home": "Arosa",
+      "away": "Celta Vigo",
+      "match": "Arosa vs Celta Vigo",
+      "competition": "Spain Copa del Rey",
+      "kickoff": "2026-12-02T20:00:00+00:00",
+      "market": "FT_1X2",
+      "country": "Spain",
+      "odds": 1.22,
+      "odds_source": "zulubet",
+      "odds_observed_at": "2026-12-02T19:32:44.331936+00:00",
+      "outcome": "AWAY",
+      "selection": "Celta Vigo vence",
+      "score": 71.2,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Arosa",
+          "away": "Celta Vigo",
+          "event_date": "2026-12-02",
+          "kickoff": "2026-12-02T20:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.zulubet.com/tips-02-12-2026.html",
+          "fetched_at": "2026-12-02T19:32:44.331936+00:00",
+          "competition": "Spain Copa del Rey",
+          "metric": 67.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.22,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Spain"
+        },
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Arosa",
+          "away": "Celta Vigo",
+          "event_date": "2026-12-02",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.betclan.com/predictionsdetails/football/1651660/arosa-v-celta-vigo-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-02T19:32:58.259477+00:00",
+          "competition": "Spain Copa del Rey",
+          "metric": 87.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Spain"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-02",
+      "first_seen": "2026-12-02T19:33:02.838767+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
@@ -9956,6 +10034,15 @@
       "collected": 0,
       "status": "cached",
       "next_check_at": "2026-12-02T21:17:35.256901+00:00"
+    },
+    {
+      "id": "zulubet_results",
+      "name": "Zulubet (resultados)",
+      "resource": "zulubet/02-12-2026",
+      "checked_at": "2026-12-02T19:33:02.838767+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-12-02T22:33:02.838767+00:00"
     },
     {
       "id": "espn",
@@ -9997,10 +10084,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261130",
-      "checked_at": "2026-12-02T16:12:15.555973+00:00",
+      "checked_at": "2026-12-02T19:33:02.838767+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-02T19:12:15.555973+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-02T22:33:02.838767+00:00"
     },
     {
       "id": "espn",
@@ -10015,10 +10102,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/tur.1/20261129",
-      "checked_at": "2026-12-02T16:12:15.555973+00:00",
+      "checked_at": "2026-12-02T19:33:02.838767+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-02T19:12:15.555973+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-02T22:33:02.838767+00:00"
     },
     {
       "id": "espn",
@@ -10079,7 +10166,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-02T19:07:38.641698+00:00",
+    "generated_at": "2026-12-02T19:33:02.838767+00:00",
     "window_from": "2026-12-02",
     "window_through": "2026-12-04",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
