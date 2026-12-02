@@ -9527,10 +9527,19 @@
       "date": "2026-12-02",
       "first_seen": "2026-12-02T05:43:13.647258+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-02T14:32:20.129915+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        1,
+        0
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard?dates=20261202",
+        "source_event_id": "186870",
+        "verified_at": "2026-12-02T14:32:20.129915+00:00"
+      }
     },
     {
       "id": "78c49d6b370f312c",
@@ -9862,6 +9871,15 @@
       "next_check_at": "2026-12-02T14:36:46.965946+00:00"
     },
     {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "tennis/wta/20261202",
+      "checked_at": "2026-12-02T14:32:20.129915+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-12-02T17:32:20.129915+00:00"
+    },
+    {
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/02-12-2026",
@@ -9948,7 +9966,7 @@
       "resource": "soccer/ita.1/20261129",
       "checked_at": "2026-12-02T14:07:14.613170+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-02T17:07:14.613170+00:00"
     },
     {
@@ -9992,7 +10010,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-02T14:07:14.613170+00:00",
+    "generated_at": "2026-12-02T14:32:20.129915+00:00",
     "window_from": "2026-12-02",
     "window_through": "2026-12-04",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
