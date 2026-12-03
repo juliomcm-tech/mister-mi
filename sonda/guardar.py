@@ -935,6 +935,62 @@ POLY_R2 = {"bkbbl": ("11466", [("2026-04-01", "2026-12-03")]),
 KW2 = ("HANDBALL", "HBL", "EHF", "RUGBY", "TOP14", "PREMIERSHIP", "URC", "SNOOKER", "BBLGAME", "ACBGAME", "SIXNATIONS")
 
 
+BE_T = {"basketball": {"spain": ["acb"], "germany": ["bbl"], "europe": ["euroleague", "eurocup"]},
+        "handball": {"spain": ["liga-asobal"], "germany": ["bundesliga"], "france": ["starligue"], "denmark": ["herreligaen"],
+                     "norway": ["ligaen-women"], "slovenia": ["1-nlb-lig"], "serbia": ["arkus-liga", "superliga"],
+                     "europe": ["ehf-champions-league", "european-championship", "ehf-european-league"]}}
+
+
+def r3_betexp():
+    import re
+    global BE_SLEEP
+    seen_pages = set()
+    got = {}
+
+    def fetch(path, name):
+        for i in range(3):
+            st, txt = be_fetch(path, name)
+            if st != 429:
+                return st, txt
+            time.sleep(30 + 30 * i)
+        return st, txt
+
+    for sport, C in BE_T.items():
+        for c, keys in C.items():
+            if left() < 300:
+                break
+            st, txt = fetch(f"/{sport}/{c}/", f"idx2_{sport}_{c}")
+            slugs = sorted(set(re.findall(rf'href="/{sport}/{c}/([a-z0-9-]+)/"', txt)))
+            got[f"{sport}/{c}"] = slugs
+            for key in keys:
+                bases = [x for x in slugs if key in x and not re.search(r"\d{4}", x) and "women" not in x.replace("ligaen-women", "") and not x.startswith("2-")
+                         and "u1" not in x and "u2" not in x and "cup" not in x]
+                if key == "bundesliga":
+                    bases = [x for x in bases if x == "bundesliga"] or bases[:1]
+                yearly = [x for x in slugs if key in x and re.search(r"-(2025-2026|2024-2025|2026|2025)$", x) and "women" not in x.replace("ligaen-women", "")
+                          and not x.startswith("2-") and "u1" not in x and "u2" not in x and "cup" not in x and "qualif" not in x]
+                if key == "bundesliga":
+                    yearly = [x for x in yearly if x.startswith("bundesliga-")]
+                pages = [b for b in bases[:2]] + yearly[-4:]
+                log(f"{sport}/{c}/{key}: {pages}")
+                for pg in pages:
+                    if left() < 200:
+                        break
+                    path = f"/{sport}/{c}/{pg}/results/"
+                    if path in seen_pages:
+                        continue
+                    seen_pages.add(path)
+                    st, txt = fetch(path, f"r3_{sport}_{c}_{pg}")
+                    stages = sorted(set(re.findall(r'\?stage=([A-Za-z0-9]+)', txt)))
+                    for sg in stages:
+                        if left() < 200:
+                            break
+                        fetch(f"{path}?stage={sg}", f"r3_{sport}_{c}_{pg}_st{sg}")
+                        time.sleep(3)
+                    time.sleep(3)
+    save("be_index2.json", got)
+
+
 # ======================================================================= PARTES
 FALL = ("2026-09-01", "2026-12-03")
 POLY_A = {"cbb": ("10470", [("2025-11-01", "2026-04-10"), ("2026-10-25", "2026-12-03")]),
@@ -972,6 +1028,8 @@ try:
         kalshi()
     elif PART == "extra":
         extra()
+    elif PART == "r3_betexp":
+        r3_betexp()
     elif PART == "r2_fontes":
         r2_fontes()
     elif PART == "r2_betexp":
