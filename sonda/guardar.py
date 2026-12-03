@@ -9,24 +9,30 @@ def get(u):
         except Exception as e:
             err = e; time.sleep(1.5)
     raise err
-SERIES = {"epl": 10188, "lal": 10193, "sea": 10203, "bun": 10194, "fl1": 10195, "ucl": 10204, "uel": 10209, "elc": 10355,
-          "ere": 10286, "por": 10330, "bl2": 10670, "itsb": 10676, "spl": 10361, "efl": 10329}
 log, events = [], []
-for code, ser in SERIES.items():
-    for closed in ("true", "false"):
-        off = 0
-        while off < 600:
-            u = f"https://gamma-api.polymarket.com/events?series_id={ser}&closed={closed}&limit=100&offset={off}&end_date_min=2026-11-18T00:00:00Z"
-            try:
-                page = get(u)
-            except Exception as e:
-                log.append(f"falhou {code} {closed} {off} {e}"); break
-            for e in page:
-                e["_league"] = code
-            events += page; log.append(f"ok {code} {closed} {off} {len(page)}")
-            if len(page) < 100: break
-            off += 100
-            time.sleep(0.3)
+# variantes para descobrir o que o servidor aceita
+for u in ["https://gamma-api.polymarket.com/events?tag_slug=soccer&closed=true&limit=5&end_date_min=2026-11-18T00:00:00Z",
+          "https://gamma-api.polymarket.com/events?series_id=10188&limit=5",
+          "https://gamma-api.polymarket.com/events?tag_id=82&closed=true&limit=5",
+          "https://gamma-api.polymarket.com/events?tag_slug=epl&closed=true&limit=5"]:
+    try: r = get(u); log.append(f"variante ok {len(r)} {u}")
+    except Exception as e: log.append(f"variante falhou {e} {u}")
+seen = set()
+for closed in ("true", "false"):
+    off = 0
+    while off < 3000:
+        u = f"https://gamma-api.polymarket.com/events?tag_slug=soccer&closed={closed}&limit=100&offset={off}&end_date_min=2026-11-18T00:00:00Z"
+        try:
+            page = get(u)
+        except Exception as e:
+            log.append(f"falhou soccer {closed} {off} {e}"); break
+        for e in page:
+            if e.get("id") not in seen:
+                seen.add(e.get("id")); e["_league"] = e.get("seriesSlug"); events.append(e)
+        log.append(f"ok soccer {closed} {off} {len(page)}")
+        if len(page) < 100: break
+        off += 100
+        time.sleep(0.3)
 # guardar o essencial
 slim = []
 for e in events:
