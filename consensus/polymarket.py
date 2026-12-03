@@ -127,7 +127,9 @@ def normalize_game(main: dict, extra: list[dict], code: str) -> dict | None:
         if kind == "moneyline":
             if outcomes[:2] == ["Yes", "No"]:           # futebol: um mercado sim/não por equipa e outro para o empate
                 key = "draw" if title.lower().startswith("draw") else title
-                ml_yes[key] = (p, q, vol)
+                bid, ask = _num(m.get("bestBid")), _num(m.get("bestAsk"))
+                tight = bid is not None and ask is not None and 0 <= ask - bid <= MAX_SPREAD
+                ml_yes[key] = (p, tight, vol)
             elif len(outcomes) == 2:                     # 2 resultados: [equipa A, equipa B]
                 game["ml"] = {outcomes[0]: p, outcomes[1]: round(1 - p, 4), "q": q, "vol": vol}
                 game["teams"] = outcomes[:2]             # nomes exatos (lutadores, tenistas)
@@ -145,7 +147,8 @@ def normalize_game(main: dict, extra: list[dict], code: str) -> dict | None:
         total = sum(v[0] for v in ml_yes.values())
         if 0.85 <= total <= 1.2 and len(ml_yes) >= 2:   # normaliza a margem dos três mercados sim/não
             game["ml"] = {k: round(v[0] / total, 4) for k, v in ml_yes.items()}
-            game["ml"]["q"] = int(all(v[1] for v in ml_yes.values()))
+            # fiável quando os três têm compra/venda apertada e o jogo já tem dinheiro (o volume entra perto do jogo)
+            game["ml"]["q"] = int(all(v[1] for v in ml_yes.values()) and sum(v[2] for v in ml_yes.values()) >= 2 * MIN_VOLUME)
             game["ml"]["vol"] = sum(v[2] for v in ml_yes.values())
     return game if (game["ml"] or game["spreads"] or game["totals"] or game["btts"]) else None
 
