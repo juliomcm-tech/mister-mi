@@ -44,6 +44,15 @@ def main():
     except Exception:
         pass
     Path("web/data/polymarket.json").write_text(json.dumps(poly, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    # Mister Mi · Mercado: seleções a 85%+ pelo preço do mercado, registadas antes do jogo e conferidas depois
+    try:
+        from .mercado import update_history, settle, build
+        hist = update_history(load_json("web/data/mercado_hist.json", {"picks": {}}), poly, now)
+        settle(hist, now)
+        Path("web/data/mercado_hist.json").write_text(json.dumps(hist, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        Path("web/data/mercado.json").write_text(json.dumps(build(poly, hist, now), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    except Exception as exc:
+        print("mercado:", type(exc).__name__, exc)
     tips, sources = collect(now)
     now = datetime.now(UTC)
     settings = load_json(args.settings, {})

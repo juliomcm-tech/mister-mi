@@ -17,7 +17,7 @@ try:
     git("worktree", "add", "--detach", str(destination), "FETCH_HEAD" if existing else "HEAD")
     if not existing:
         git("switch", "--orphan", "data", cwd=destination)
-    names = ["consenso_hoje.json", "history.json"] + [n for n in ("polymarket.json", "polymarket_log.json", "fecho.json") if (root / "web" / "data" / n).exists()]
+    names = ["consenso_hoje.json", "history.json"] + [n for n in ("polymarket.json", "polymarket_log.json", "fecho.json", "mercado.json", "mercado_hist.json") if (root / "web" / "data" / n).exists()]
     for name in names:
         shutil.copyfile(root / "web" / "data" / name, destination / name)
     git("add", *names, cwd=destination)
