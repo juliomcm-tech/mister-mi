@@ -1,6 +1,6 @@
 import unittest
 from datetime import datetime, timezone
-from consensus.polymarket import market_price, normalize_game, split_title, update_log
+from consensus.polymarket import closing_snapshot, market_price, normalize_game, split_title, update_log
 
 
 def m(kind, title, outcomes, prices, bid=None, ask=None, vol=5000, last=None, gst="2026-12-05 20:00:00+00"):
@@ -86,6 +86,19 @@ class PolymarketTests(unittest.TestCase):
         self.assertEqual((b["games"]["1"]["first"]["ml"]["A"], b["games"]["1"]["last"]["ml"]["A"]), (0.5, 0.6))
         c = update_log(b, {"games": [{**snap["games"][0], "ml": {"A": 0.9}}]}, datetime(2026, 12, 5, 21, tzinfo=timezone.utc))
         self.assertEqual(c["games"]["1"]["last"]["ml"]["A"], 0.6)   # depois do início não se mexe
+
+
+class ClosingTests(unittest.TestCase):
+    def test_closing_keeps_recent_started_games(self):
+        from datetime import datetime, timezone
+        now = datetime(2026, 12, 4, 12, 0, tzinfo=timezone.utc)
+        log = {"games": {
+            "a": {"teams": ["A", "B"], "sport": "hockey", "start": "2026-12-04T01:00:00Z", "last": {"ml": {"A": 0.6, "B": 0.4, "q": 1}, "at": "x"}},
+            "b": {"teams": ["C", "D"], "sport": "hockey", "start": "2026-12-04T20:00:00Z", "last": {"ml": {"C": 0.5}, "at": "x"}},
+            "c": {"teams": ["E", "F"], "sport": "hockey", "start": "2026-11-20T20:00:00Z", "last": {"ml": {"E": 0.5}, "at": "x"}}}}
+        snap = closing_snapshot(log, now)
+        self.assertEqual([g["id"] for g in snap["games"]], ["a"])
+        self.assertEqual(snap["games"][0]["ml"]["A"], 0.6)
 
 
 if __name__ == "__main__":

@@ -228,7 +228,8 @@ def update_log(old: dict, snap: dict, now: datetime, keep_days: int = 45) -> dic
         if start <= now:
             continue
         cur = games.get(g["id"]) or {"teams": g["teams"], "sport": g["sport"], "league": g["league"], "start": g["start"], "first": None}
-        slim = {"ml": g["ml"], "totals": g["totals"], "spreads": g["spreads"][:12], "btts": g["btts"], "volume": g["volume"], "at": stamp}
+        sp = sorted(g["spreads"], key=lambda s: -(s.get("vol") or 0))[:16]      # as linhas com mais dinheiro
+        slim = {"ml": g["ml"], "totals": g["totals"], "spreads": sp, "btts": g["btts"], "volume": g["volume"], "at": stamp}
         if g.get("kalshi"):
             slim["kalshi"] = g["kalshi"]
         cur["first"] = cur.get("first") or slim
@@ -239,3 +240,20 @@ def update_log(old: dict, snap: dict, now: datetime, keep_days: int = 45) -> dic
     for k in [k for k, v in games.items() if str(v.get("start") or "") < cutoff.isoformat()]:
         games.pop(k, None)
     return {"updated_at": stamp, "games": games}
+
+
+def closing_snapshot(log: dict, now: datetime, days: int = 3) -> dict:
+    """Último preço antes do jogo dos jogos que começaram nos últimos dias — o Boss compara-o com o preço que viu
+    quando decidiu (o mercado mexeu-se a favor ou contra a seleção?)."""
+    lo = (now - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    hi = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    games = []
+    for gid, g in (log or {}).get("games", {}).items():
+        start = _utc(g.get("start"))
+        last = g.get("last") or {}
+        if not (lo <= start <= hi) or not last:
+            continue
+        games.append({"id": gid, "sport": g.get("sport"), "teams": g.get("teams"), "start": start, "volume": last.get("volume"),
+                      "ml": last.get("ml") or {}, "spreads": last.get("spreads") or [], "totals": last.get("totals") or [],
+                      "btts": last.get("btts"), "kalshi": last.get("kalshi"), "at": last.get("at")})
+    return {"updated_at": now.isoformat(), "games": games}

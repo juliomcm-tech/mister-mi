@@ -37,7 +37,10 @@ def main():
         poly["kalshi"] = {"status": "error", "events": 0, "matched": 0, "log": [type(exc).__name__]}
     try:
         old_log = load_json("web/data/polymarket_log.json", {"games": {}})
-        Path("web/data/polymarket_log.json").write_text(json.dumps(update_log(old_log, poly, now), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        new_log = update_log(old_log, poly, now)
+        Path("web/data/polymarket_log.json").write_text(json.dumps(new_log, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        from .polymarket import closing_snapshot
+        Path("web/data/fecho.json").write_text(json.dumps(closing_snapshot(new_log, now), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     except Exception:
         pass
     Path("web/data/polymarket.json").write_text(json.dumps(poly, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
