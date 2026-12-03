@@ -49,6 +49,8 @@ def main():
         from .mercado import update_history, settle, build
         hist = update_history(load_json("web/data/mercado_hist.json", {"picks": {}}), poly, now)
         settle(hist, now)
+        from .mercado import usd_eur
+        usd_eur(hist)
         Path("web/data/mercado_hist.json").write_text(json.dumps(hist, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         Path("web/data/mercado.json").write_text(json.dumps(build(poly, hist, now), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     except Exception as exc:

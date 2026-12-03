@@ -161,6 +161,21 @@ def stats(hist: dict) -> dict:
             "recent": [{k: p.get(k) for k in ("title", "label", "p", "sport", "league_name", "start", "volume", "result")} for p in recent]}
 
 
+def usd_eur(hist: dict) -> dict | None:
+    """Câmbio do dia do Banco Central Europeu (o Polymarket e o Kalshi contam em dólares). Guarda o último no histórico."""
+    try:
+        req = urllib.request.Request("https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml", headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            xml = r.read().decode("utf-8")
+        import re
+        rate = float(re.search(r"currency=.USD.\s+rate=.([0-9.]+)", xml).group(1))      # 1 € = rate $
+        day = re.search(r"time=.([0-9-]{10})", xml).group(1)
+        hist["fx"] = {"usd_eur": round(1 / rate, 5), "date": day}
+    except Exception:  # noqa: BLE001 — fica o último câmbio guardado
+        pass
+    return hist.get("fx")
+
+
 def build(poly: dict, hist: dict, now: datetime) -> dict:
     games = [g for g in poly.get("games", []) if (_utc(g.get("start")) or now) > now]
     picks = []
@@ -177,4 +192,5 @@ def build(poly: dict, hist: dict, now: datetime) -> dict:
         fav = max((t for t in g["teams"] if M.get(t) is not None), key=lambda t: M[t], default=None)
         v.update({"fav": fav, "fav_p": M.get(fav) if fav else None, "draw": M.get("draw"), "q": M.get("q", 0)})
         top_view.append(v)
-    return {"updated_at": now.isoformat(), "status": poly.get("status"), "min_p": MIN_P, "picks": picks, "top": top_view, "stats": stats(hist)}
+    return {"updated_at": now.isoformat(), "status": poly.get("status"), "min_p": MIN_P, "picks": picks, "top": top_view, "stats": stats(hist),
+            "fx": hist.get("fx")}

@@ -8,7 +8,9 @@ const MAX_AGE_H = 3;
 const $ = id => document.getElementById(id);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const pct = p => p == null ? '—' : Math.round(p * 100) + '%';
-const money = v => !v ? '—' : v >= 1e6 ? (v / 1e6).toFixed(1).replace('.', ',') + ' M$' : v >= 1e3 ? Math.round(v / 1e3) + ' mil $' : Math.round(v) + ' $';
+// o Polymarket e o Kalshi contam em dólares: mostra em euros ao câmbio do dia do BCE (se não houver câmbio, fica em $)
+const money = v => { if (!v) return '—'; const fx = DATA?.fx?.usd_eur, x = fx ? v * fx : v, u = fx ? '€' : '$';
+  return x >= 1e6 ? (x / 1e6).toFixed(1).replace('.', ',') + ' M' + u : x >= 1e3 ? Math.round(x / 1e3) + ' mil ' + u : Math.round(x) + ' ' + u; };
 const SPORT = { football: ['⚽', 'Futebol'], basketball: ['🏀', 'Basquetebol'], hockey: ['🏒', 'Hóquei'], american_football: ['🏈', 'F. americano'], mma: ['🥊', 'MMA'], tennis: ['🎾', 'Ténis'], rugby: ['🏉', 'Rugby'] };
 const fmt = (d, o) => new Intl.DateTimeFormat('pt-PT', { timeZone: 'Europe/Lisbon', ...o }).format(d);
 const dayKey = d => fmt(d, { year: 'numeric', month: '2-digit', day: '2-digit' });
@@ -58,7 +60,7 @@ function vHoje() {
 
 function vDinheiro() {
   if (!DATA) return '';
-  return `<h2>Onde está mais dinheiro</h2><p class="lead">Os jogos com mais dinheiro apostado no Polymarket. Muito dinheiro quer dizer preço mais fiável — <b>não</b> quer dizer resultado mais certo: o que diz o quão provável é, é a percentagem.</p>
+  return `<h2>Onde está mais dinheiro</h2><p class="lead">Os jogos com mais dinheiro já negociado no Polymarket${DATA.fx ? ` (convertido de dólares ao câmbio do BCE de ${esc(DATA.fx.date.split('-').reverse().join('/'))})` : ''}. Muito dinheiro quer dizer preço mais fiável — <b>não</b> quer dizer resultado mais certo: o que diz o quão provável é, é a percentagem.</p>
     ${(DATA.top || []).map(g => { const s = SPORT[g.sport] || ['•', g.sport]; return `<article class="card slim"><div class="meta"><span>${s[0]} ${esc(g.league_name || s[1])}</span><span>${when(g.start)}</span></div>
       <div class="row"><b class="t">${esc(g.title)}</b><div class="vol">${money(g.volume)}</div></div>
       <div class="foot">Favorito: <b>${esc(g.fav || '—')}</b> ${pct(g.fav_p)}${g.draw != null ? ` · empate ${pct(g.draw)}` : ''}${g.fav_p >= DATA.min_p && g.q ? ' · <b class="ok">está nas seleções</b>' : ''}</div></article>`; }).join('') || '<div class="empty">Sem jogos.</div>'}`;
@@ -84,7 +86,8 @@ function vSobre() {
   return `<h2>Como funciona</h2>
   <p class="lead">O Mister Mi deixou de juntar palpites de sites de prognósticos — falhava muito e não ajudava. Agora lê os mercados de previsão.</p>
   <ol class="how"><li><b>Lê o Polymarket e o Kalshi</b> a cada ~25 minutos (futebol, NBA, Euroliga, Liga Endesa, BBL, NHL, NFL, UFC, ténis — incluindo Challenger — e rugby).</li>
-  <li><b>Fica só com preços fiáveis</b>: compra/venda apertada e dinheiro suficiente. O preço é a probabilidade que o dinheiro dá.</li>
+  <li><b>Fica só com preços fiáveis</b>: diferença entre compra e venda de 10 pontos ou menos e pelo menos ~1000 € negociados no jogo. O preço é a probabilidade que o dinheiro dá.</li>
+  <li><b>«X mil € apostados»</b> é o dinheiro já negociado nesse jogo (o Polymarket conta em dólares; o Mi converte ao câmbio do dia). Cresce muito nas horas antes do jogo.</li>
   <li><b>Mostra o que está a ${pct(DATA?.min_p ?? 0.85)} ou mais</b>: a vitória do favorito ou, no futebol, a dupla hipótese.</li>
   <li><b>Presta contas</b>: regista antes do jogo e confere depois, por confiança, desporto e dinheiro apostado.</li></ol>
   <p class="lead">Num estudo com 4800 jogos (out.–dez. 2026) estes preços acertaram o que prometiam: um favorito a 85% ganhou ~85% das vezes. Mas não ganham às casas de apostas — servem para escolher com segurança, não para lucrar. Os mesmos preços são o filtro final do Mister Boss.</p>
