@@ -10360,6 +10360,84 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "c9ede227325547d8",
+      "sport": "tennis",
+      "home": "Fernanda Labrana",
+      "away": "Darja Semenistaja",
+      "match": "Fernanda Labrana vs Darja Semenistaja",
+      "competition": "WTA Quito",
+      "kickoff": "2026-12-03T15:00:00+00:00",
+      "market": "MATCH_WINNER",
+      "country": "Desconhecido",
+      "odds": 1.14,
+      "odds_source": "olbg",
+      "odds_observed_at": "2026-12-03T04:43:14.972024+00:00",
+      "outcome": "AWAY",
+      "selection": "Darja Semenistaja vence",
+      "score": 74.2,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "betclan",
+          "sport": "tennis",
+          "home": "Fernanda Labrana",
+          "away": "Darja Semenistaja",
+          "event_date": "2026-12-03",
+          "kickoff": "2026-12-03T15:00:00+00:00",
+          "market": "MATCH_WINNER",
+          "outcome": "AWAY",
+          "url": "https://www.betclan.com/tennis/predictionsdetails/205562916/Fernanda-Labrana-vs-Darja-Semenistaja-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-03T04:43:21.669355+00:00",
+          "competition": "WTA Quito",
+          "metric": 85.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        },
+        {
+          "source": "olbg",
+          "sport": "tennis",
+          "home": "Fernanda Labrana",
+          "away": "Darja Semenistaja",
+          "event_date": "2026-12-03",
+          "kickoff": "2026-12-03T15:00:00+00:00",
+          "market": "MATCH_WINNER",
+          "outcome": "AWAY",
+          "url": "https://www.olbg.com/betting-tips/Tennis/All_Tennis/All_Events/Fernanda_Labrana_v_Darja_Semenistaja/3?event_id=909833",
+          "fetched_at": "2026-12-03T04:43:14.972024+00:00",
+          "competition": "",
+          "metric": 75.0,
+          "metric_kind": "vote_pct",
+          "votes_for": 12,
+          "votes_total": 16,
+          "odds": 1.14,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-03",
+      "first_seen": "2026-12-03T04:43:23.989772+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
@@ -10382,21 +10460,12 @@
       "next_check_at": "2026-12-03T04:48:07.451015+00:00"
     },
     {
-      "id": "zulubet_results",
-      "name": "Zulubet (resultados)",
-      "resource": "zulubet/03-12-2026",
-      "checked_at": "2026-12-03T03:53:21.011823+00:00",
-      "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-03T06:53:21.011823+00:00"
-    },
-    {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/ita.coppa_italia/20261202",
       "checked_at": "2026-12-03T04:18:20.628539+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-03T07:18:20.628539+00:00"
     },
     {
@@ -10405,7 +10474,7 @@
       "resource": "soccer/all/20261202",
       "checked_at": "2026-12-03T04:18:20.628539+00:00",
       "collected": 1,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-03T07:18:20.628539+00:00"
     },
     {
@@ -10414,7 +10483,7 @@
       "resource": "soccer/esp.copa_del_rey/20261202",
       "checked_at": "2026-12-03T04:18:20.628539+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-03T07:18:20.628539+00:00"
     },
     {
@@ -10441,7 +10510,7 @@
       "resource": "soccer/ita.coppa_italia/20261201",
       "checked_at": "2026-12-03T04:18:20.628539+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-03T07:18:20.628539+00:00"
     },
     {
@@ -10450,7 +10519,7 @@
       "resource": "soccer/esp.copa_del_rey/20261201",
       "checked_at": "2026-12-03T04:18:20.628539+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-03T07:18:20.628539+00:00"
     },
     {
@@ -10475,10 +10544,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261129",
-      "checked_at": "2026-12-03T01:23:14.254661+00:00",
+      "checked_at": "2026-12-03T04:43:23.989772+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-03T04:23:14.254661+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-03T07:43:23.989772+00:00"
     },
     {
       "id": "espn",
@@ -10493,10 +10562,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/esp.1/20261129",
-      "checked_at": "2026-12-03T01:23:14.254661+00:00",
+      "checked_at": "2026-12-03T04:43:23.989772+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-03T04:23:14.254661+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-03T07:43:23.989772+00:00"
     },
     {
       "id": "espn",
@@ -10522,7 +10591,7 @@
       "resource": "soccer/all/20261128",
       "checked_at": "2026-12-03T04:18:20.628539+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-03T07:18:20.628539+00:00"
     },
     {
@@ -10531,7 +10600,7 @@
       "resource": "soccer/eng.2/20261128",
       "checked_at": "2026-12-03T04:18:20.628539+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-03T07:18:20.628539+00:00"
     },
     {
@@ -10540,7 +10609,7 @@
       "resource": "zulubet/28-11-2026",
       "checked_at": "2026-12-03T04:18:20.628539+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-03T07:18:20.628539+00:00"
     }
   ],
@@ -10548,7 +10617,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-03T04:18:20.628539+00:00",
+    "generated_at": "2026-12-03T04:43:23.989772+00:00",
     "window_from": "2026-12-03",
     "window_through": "2026-12-05",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
