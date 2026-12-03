@@ -17,9 +17,10 @@ try:
     git("worktree", "add", "--detach", str(destination), "FETCH_HEAD" if existing else "HEAD")
     if not existing:
         git("switch", "--orphan", "data", cwd=destination)
-    for name in ["consenso_hoje.json", "history.json"]:
+    names = ["consenso_hoje.json", "history.json"] + [n for n in ("polymarket.json", "polymarket_log.json") if (root / "web" / "data" / n).exists()]
+    for name in names:
         shutil.copyfile(root / "web" / "data" / name, destination / name)
-    git("add", "consenso_hoje.json", "history.json", cwd=destination)
+    git("add", *names, cwd=destination)
     if git("diff", "--cached", "--quiet", check=False, cwd=destination).returncode:
         git("-c", "user.name=Mister Mi", "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com",
             "commit", "-m", "Mister Mi: análise diária e histórico", cwd=destination)

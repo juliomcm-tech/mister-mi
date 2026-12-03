@@ -21,6 +21,18 @@ def main():
     parser.add_argument("--results", default="config/results.json")
     args = parser.parse_args()
     now = datetime.now(UTC)
+    # Polymarket primeiro e à parte: uma falha aqui nunca impede a análise do dia
+    try:
+        from .polymarket import collect_polymarket, update_log
+        poly = collect_polymarket(now)
+    except Exception as exc:
+        poly = {"updated_at": now.isoformat(), "status": "error", "games": [], "log": [type(exc).__name__]}
+    try:
+        old_log = load_json("web/data/polymarket_log.json", {"games": {}})
+        Path("web/data/polymarket_log.json").write_text(json.dumps(update_log(old_log, poly, now), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    except Exception:
+        pass
+    Path("web/data/polymarket.json").write_text(json.dumps(poly, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     tips, sources = collect(now)
     now = datetime.now(UTC)
     settings = load_json(args.settings, {})

@@ -47,6 +47,7 @@ jobs:
         run: |
           if git fetch origin data; then
             git show FETCH_HEAD:history.json > web/data/history.json
+            git show FETCH_HEAD:polymarket_log.json > web/data/polymarket_log.json 2>/dev/null || rm -f web/data/polymarket_log.json
           fi
       - name: Recolher e analisar o dia corrente em Lisboa
         env:
