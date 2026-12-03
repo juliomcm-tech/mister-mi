@@ -78,9 +78,25 @@ def market_price(m: dict) -> tuple[float | None, int]:
 
 
 def split_title(title: str) -> tuple[str, str] | None:
-    base = re.sub(r"^[A-Z0-9 ]{2,12}:\s*", "", str(title or "").split(" - ")[0]).strip()
+    """«Lakers vs. Bucks», «Taipei: Wong vs Hou», «UFC 334: Hokit vs. Gane (Heavyweight, Main Card)»."""
+    base = str(title or "").split(" - ")[0]
+    base = base.rsplit(": ", 1)[-1]                       # tira o torneio / evento antes de «: »
+    base = re.sub(r"\s*\([^)]*\)\s*$", "", base).strip()   # tira «(Heavyweight, Main Card)»
     m = re.match(r"(.+?)\s+(?:vs\.?|v\.?|@)\s+(.+)$", base)
     return (m.group(1).strip(), m.group(2).strip()) if m else None
+
+
+def _line(m: dict, title: str) -> float | None:
+    line = _num(m.get("line"))
+    if line is not None:
+        return line
+    mm = re.search(r"\(([+-]?\d+(?:\.\d+)?)\)", title) or re.search(r"O/U\s*(\d+(?:\.\d+)?)", title) \
+        or re.search(r"([+-]?\d+(?:\.\d+)?)", title)
+    return float(mm.group(1)) if mm else None
+
+
+SPREAD_KINDS = {"spreads", "tennis_game_handicap"}       # no ténis: handicap de JOGOS (não o de sets)
+TOTAL_KINDS = {"totals", "tennis_match_totals"}           # no ténis: total de jogos do encontro
 
 
 def normalize_game(main: dict, extra: list[dict], code: str) -> dict | None:
@@ -92,9 +108,9 @@ def normalize_game(main: dict, extra: list[dict], code: str) -> dict | None:
     start = None
     for m in main.get("markets", []):
         if m.get("gameStartTime"):
-            start = str(m["gameStartTime"]).replace(" ", "T").replace("+00", "+00:00")
+            start = _utc(m["gameStartTime"])
             break
-    start = start or main.get("startTime")
+    start = start or (_utc(main["startTime"]) if main.get("startTime") else None)
     game = {"id": str(main.get("id")), "sport": sport, "league": code, "title": main.get("title"), "teams": list(teams),
             "start": start, "volume": round(_num(main.get("volume")) or 0), "ml": {}, "spreads": [], "totals": [], "btts": None}
     ml_yes = {}
@@ -114,14 +130,15 @@ def normalize_game(main: dict, extra: list[dict], code: str) -> dict | None:
                 ml_yes[key] = (p, q, vol)
             elif len(outcomes) == 2:                     # 2 resultados: [equipa A, equipa B]
                 game["ml"] = {outcomes[0]: p, outcomes[1]: round(1 - p, 4), "q": q, "vol": vol}
-        elif kind == "spreads" and len(outcomes) == 2:
-            mm = re.search(r"\(([+-]?\d+(?:\.\d+)?)\)", title)
-            if mm:
-                game["spreads"].append({"team": outcomes[0], "line": float(mm.group(1)), "p": p, "q": q, "vol": vol})
-        elif kind == "totals" and outcomes[:2] == ["Over", "Under"]:
-            mm = re.search(r"O/U\s*(\d+(?:\.\d+)?)", title) or re.search(r"(\d+(?:\.\d+)?)", title)
-            if mm:
-                game["totals"].append({"line": float(mm.group(1)), "over": p, "q": q, "vol": vol})
+                game["teams"] = outcomes[:2]             # nomes exatos (lutadores, tenistas)
+        elif kind in SPREAD_KINDS and len(outcomes) == 2:
+            line = _line(m, title)
+            if line is not None and (q or vol >= 200):   # linhas extremas sem dinheiro só fazem peso
+                game["spreads"].append({"team": outcomes[0], "line": line, "p": p, "q": q, "vol": vol})
+        elif kind in TOTAL_KINDS and outcomes[:2] == ["Over", "Under"]:
+            line = _line(m, title)
+            if line is not None and (q or vol >= 200):
+                game["totals"].append({"line": abs(line), "over": p, "q": q, "vol": vol})
         elif kind == "both_teams_to_score" and outcomes[:2] == ["Yes", "No"]:
             game["btts"] = {"yes": p, "q": q, "vol": vol}
     if ml_yes:
@@ -131,6 +148,19 @@ def normalize_game(main: dict, extra: list[dict], code: str) -> dict | None:
             game["ml"]["q"] = int(all(v[1] for v in ml_yes.values()))
             game["ml"]["vol"] = sum(v[2] for v in ml_yes.values())
     return game if (game["ml"] or game["spreads"] or game["totals"] or game["btts"]) else None
+
+
+def _utc(stamp) -> str:
+    """«2026-11-12 00:30:00+00» / «…+00:00» / «…Z» → «2026-11-12T00:30:00Z» (comparável como texto)."""
+    s = str(stamp or "").strip().replace(" ", "T").replace("Z", "+00:00")
+    if re.search(r"[+-]\d\d$", s):
+        s += ":00"
+    try:
+        d = datetime.fromisoformat(s)
+        d = d.replace(tzinfo=timezone.utc) if d.tzinfo is None else d.astimezone(timezone.utc)
+        return d.strftime("%Y-%m-%dT%H:%M:%SZ")
+    except ValueError:
+        return str(stamp or "")
 
 
 def series_ids(log: list) -> dict:
@@ -150,10 +180,12 @@ def collect_polymarket(now: datetime, hours_ahead: int = 40) -> dict:
     log, games, ok, failed = [], [], 0, 0
     for code, ser in series_ids(log).items():
         events, off = [], 0
+        long_end = OTHER.get(code) in ("tennis", "mma")        # o fim do evento fica dias depois do jogo
+        hi_q = (now + timedelta(hours=hours_ahead + (24 * 9 if long_end else 0))).strftime("%Y-%m-%dT%H:%M:%SZ")
         try:
-            while off < 400:
+            while off < (1200 if long_end else 400):
                 q = urllib.parse.urlencode({"series_id": ser, "closed": "false", "limit": 50, "offset": off,
-                                            "end_date_min": lo, "end_date_max": hi})
+                                            "end_date_min": lo, "end_date_max": hi_q})
                 page = _get(f"{GAMMA}/events?{q}")
                 events += page
                 if len(page) < 50:
@@ -171,7 +203,7 @@ def collect_polymarket(now: datetime, hours_ahead: int = 40) -> dict:
             (extras if " - " in str(e.get("title") or "") else mains).setdefault(base, []).append(e)
         for base, ms in mains.items():
             g = normalize_game(ms[0], extras.get(base, []), code)
-            if g:
+            if g and (not g.get("start") or lo <= _utc(g["start"]) <= hi):
                 games.append(g)
         time.sleep(0.1)
     status = "ok" if ok and not failed else "partial" if ok else "error"
