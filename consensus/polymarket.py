@@ -24,12 +24,15 @@ GAMMA = "https://gamma-api.polymarket.com"
 SOCCER = ["epl", "elc", "el1", "el2", "lal", "es2", "sea", "itsb", "bun", "bl2", "fl1", "fr2", "ere", "por", "ucl", "uel",
           "conl", "tur", "spl", "den", "aut", "sui", "gre1", "mls", "bra", "arg", "jap", "mex"]
 OTHER = {"nba": "basketball", "euroleague": "basketball", "nfl": "american_football", "nhl": "hockey", "ufc": "mma",
-         "atp": "tennis", "wta": "tennis"}
+         "atp": "tennis", "wta": "tennis",
+         # competições que a Betano oferece (dez 2026): basket europeu e rugby
+         "bkligend": "basketball", "bkbbl": "basketball", "rutopft": "rugby", "ruprem": "rugby", "ruurc": "rugby", "rueuchamp": "rugby"}
 FALLBACK_SERIES = {"epl": 10188, "elc": 10355, "el1": 11435, "el2": 11436, "lal": 10193, "es2": 10672, "sea": 10203,
                    "itsb": 10676, "bun": 10194, "bl2": 10670, "fl1": 10195, "fr2": 10675, "ere": 10286, "por": 10330,
                    "ucl": 10204, "uel": 10209, "conl": 10673, "tur": 10292, "spl": 10361, "den": 10363, "aut": 11636,
                    "sui": 12319, "gre1": 12356, "mls": 10189, "bra": 10359, "arg": 10312, "jap": 10360, "mex": 10290,
-                   "nba": 10345, "euroleague": 10371, "nfl": 12185, "nhl": 10346, "ufc": 38, "atp": 10365, "wta": 10366}
+                   "nba": 10345, "euroleague": 10371, "nfl": 12185, "nhl": 10346, "ufc": 38, "atp": 10365, "wta": 10366,
+                   "bkligend": 10878, "bkbbl": 11466, "rutopft": 10841, "ruprem": 10840, "ruurc": 10881, "rueuchamp": 10882}
 MIN_VOLUME = 500        # $ num mercado para o preço contar como fiável
 MAX_SPREAD = 0.10       # intervalo compra/venda máximo
 

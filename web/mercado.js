@@ -9,7 +9,7 @@ const $ = id => document.getElementById(id);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const pct = p => p == null ? '—' : Math.round(p * 100) + '%';
 const money = v => !v ? '—' : v >= 1e6 ? (v / 1e6).toFixed(1).replace('.', ',') + ' M$' : v >= 1e3 ? Math.round(v / 1e3) + ' mil $' : Math.round(v) + ' $';
-const SPORT = { football: ['⚽', 'Futebol'], basketball: ['🏀', 'Basquetebol'], hockey: ['🏒', 'Hóquei'], american_football: ['🏈', 'F. americano'], mma: ['🥊', 'MMA'], tennis: ['🎾', 'Ténis'] };
+const SPORT = { football: ['⚽', 'Futebol'], basketball: ['🏀', 'Basquetebol'], hockey: ['🏒', 'Hóquei'], american_football: ['🏈', 'F. americano'], mma: ['🥊', 'MMA'], tennis: ['🎾', 'Ténis'], rugby: ['🏉', 'Rugby'] };
 const fmt = (d, o) => new Intl.DateTimeFormat('pt-PT', { timeZone: 'Europe/Lisbon', ...o }).format(d);
 const dayKey = d => fmt(d, { year: 'numeric', month: '2-digit', day: '2-digit' });
 const when = iso => { const d = new Date(iso), t = new Date(), m = new Date(Date.now() + 864e5); const day = dayKey(d) === dayKey(t) ? 'hoje' : dayKey(d) === dayKey(m) ? 'amanhã' : fmt(d, { weekday: 'short', day: '2-digit', month: '2-digit' }); return `${day} · ${fmt(d, { hour: '2-digit', minute: '2-digit' })}`; };
@@ -82,7 +82,7 @@ function vResultados() {
 function vSobre() {
   return `<h2>Como funciona</h2>
   <p class="lead">O Mister Mi deixou de juntar palpites de sites de prognósticos — falhava muito e não ajudava. Agora lê os mercados de previsão.</p>
-  <ol class="how"><li><b>Lê o Polymarket e o Kalshi</b> a cada ~25 minutos (futebol, NBA, Euroliga, NHL, NFL, UFC, ténis).</li>
+  <ol class="how"><li><b>Lê o Polymarket e o Kalshi</b> a cada ~25 minutos (futebol, NBA, Euroliga, Liga Endesa, BBL, NHL, NFL, UFC, ténis — incluindo Challenger — e rugby).</li>
   <li><b>Fica só com preços fiáveis</b>: compra/venda apertada e dinheiro suficiente. O preço é a probabilidade que o dinheiro dá.</li>
   <li><b>Mostra o que está a ${pct(DATA?.min_p ?? 0.85)} ou mais</b>: a vitória do favorito ou, no futebol, a dupla hipótese.</li>
   <li><b>Presta contas</b>: regista antes do jogo e confere depois, por confiança, desporto e dinheiro apostado.</li></ol>

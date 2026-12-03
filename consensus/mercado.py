@@ -16,14 +16,15 @@ GAMMA = "https://gamma-api.polymarket.com"
 UA = "MisterMi/1.0 (+https://github.com/juliomcm-tech/mister-mi)"
 MIN_P = 0.85           # só entra o que o mercado dá a 85% ou mais
 KEEP_DAYS = 60
-SETTLE_AFTER_H = {"tennis": 6, "mma": 8}   # quanto esperar depois do início antes de conferir (o resto: 3 h)
+SETTLE_AFTER_H = {"tennis": 6, "mma": 8, "rugby": 4}   # quanto esperar depois do início antes de conferir (o resto: 3 h)
 LEAGUE_NAMES = {
     "epl": "Premier League", "elc": "Championship", "el1": "League One", "el2": "League Two", "lal": "La Liga", "es2": "La Liga 2",
     "sea": "Serie A", "itsb": "Serie B", "bun": "Bundesliga", "bl2": "2. Bundesliga", "fl1": "Ligue 1", "fr2": "Ligue 2",
     "ere": "Eredivisie", "por": "Liga Portugal", "ucl": "Liga dos Campeões", "uel": "Liga Europa", "conl": "Conference League",
     "tur": "Super Lig", "spl": "Saudi Pro League", "den": "Superliga (DIN)", "aut": "Bundesliga (AUT)", "sui": "Super League (SUI)",
     "gre1": "Super League (GRE)", "mls": "MLS", "bra": "Brasileirão", "arg": "Liga Argentina", "jap": "J1 League", "mex": "Liga MX",
-    "nba": "NBA", "euroleague": "Euroliga", "nfl": "NFL", "nhl": "NHL", "ufc": "UFC", "atp": "ATP", "wta": "WTA",
+    "nba": "NBA", "euroleague": "Euroliga", "bkligend": "Liga Endesa", "bkbbl": "BBL (Alemanha)",
+    "rutopft": "Top 14", "ruprem": "Premiership Rugby", "ruurc": "URC", "rueuchamp": "Champions Cup", "nfl": "NFL", "nhl": "NHL", "ufc": "UFC", "atp": "ATP", "wta": "WTA",
 }
 
 

@@ -30,6 +30,7 @@ SERIES = {
     "KXUECLGAME": "football", "KXEREDIVISIEGAME": "football", "KXLIGAPORTUGALGAME": "football", "KXMLSGAME": "football",
     "KXBRASILEIROGAME": "football", "KXSAUDIPLGAME": "football", "KXLIGAMXGAME": "football", "KXSUPERLIGGAME": "football",
     "KXBELGIANPLGAME": "football", "KXJLEAGUEGAME": "football", "KXARGPREMDIVGAME": "football",
+    "KXACBGAME": "basketball", "KXBBLGAME": "basketball", "KXRUGBYFRA14MATCH": "rugby", "KXURCMATCH": "rugby",
 }
 MAX_SPREAD = 0.10
 MIN_VOLUME = 1000        # contratos (≈ $) para o preço contar como fiável
