@@ -11424,6 +11424,84 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "a20f145d0aeb3e8a",
+      "sport": "tennis",
+      "home": "Katarina Zavatska",
+      "away": "Clara Burel",
+      "match": "Katarina Zavatska vs Clara Burel",
+      "competition": "",
+      "kickoff": "2026-12-03T18:00:00+00:00",
+      "market": "MATCH_WINNER",
+      "country": "Desconhecido",
+      "odds": 1.25,
+      "odds_source": "olbg",
+      "odds_observed_at": "2026-12-03T16:45:16.967735+00:00",
+      "outcome": "AWAY",
+      "selection": "Clara Burel vence",
+      "score": 74.6,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "olbg",
+          "sport": "tennis",
+          "home": "Katarina Zavatska",
+          "away": "Clara Burel",
+          "event_date": "2026-12-03",
+          "kickoff": "2026-12-03T18:00:00+00:00",
+          "market": "MATCH_WINNER",
+          "outcome": "AWAY",
+          "url": "https://www.olbg.com/betting-tips/Tennis/All_Tennis/All_Events/Katarina_Zavatska_v_Clara_Burel/3?event_id=909767",
+          "fetched_at": "2026-12-03T16:45:16.967735+00:00",
+          "competition": "",
+          "metric": 78.95,
+          "metric_kind": "vote_pct",
+          "votes_for": 15,
+          "votes_total": 19,
+          "odds": 1.25,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        },
+        {
+          "source": "betclan",
+          "sport": "tennis",
+          "home": "Katarina Zavatska",
+          "away": "Clara Burel",
+          "event_date": "2026-12-03",
+          "kickoff": null,
+          "market": "MATCH_WINNER",
+          "outcome": "AWAY",
+          "url": "https://www.betclan.com/tennis/predictionsdetails/205602256/Katarina-Zavatska-vs-Clara-Burel-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-03T16:45:24.460790+00:00",
+          "competition": "WTA Angers",
+          "metric": 81.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-03",
+      "first_seen": "2026-12-03T16:45:27.107798+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
@@ -11433,7 +11511,7 @@
       "resource": "soccer/all/20261203",
       "checked_at": "2026-12-03T16:21:45.072280+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-03T19:21:45.072280+00:00"
     },
     {
@@ -11496,7 +11574,7 @@
       "resource": "soccer/all/20261201",
       "checked_at": "2026-12-03T16:21:45.072280+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-03T19:21:45.072280+00:00"
     },
     {
@@ -11521,10 +11599,10 @@
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/01-12-2026",
-      "checked_at": "2026-12-03T13:43:45.748716+00:00",
+      "checked_at": "2026-12-03T16:45:27.107798+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-03T16:43:45.748716+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-03T19:45:27.107798+00:00"
     },
     {
       "id": "espn",
@@ -11568,17 +11646,17 @@
       "resource": "soccer/ita.1/20261129",
       "checked_at": "2026-12-03T16:21:45.072280+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-03T19:21:45.072280+00:00"
     },
     {
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/29-11-2026",
-      "checked_at": "2026-12-03T13:43:45.748716+00:00",
+      "checked_at": "2026-12-03T16:45:27.107798+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-03T16:43:45.748716+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-03T19:45:27.107798+00:00"
     },
     {
       "id": "espn",
@@ -11611,8 +11689,8 @@
   "fixture_catalog": {
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
-    "status": "ok",
-    "generated_at": "2026-12-03T16:21:45.072280+00:00",
+    "status": "cached",
+    "generated_at": "2026-12-03T16:45:27.107798+00:00",
     "window_from": "2026-12-03",
     "window_through": "2026-12-05",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -11633,7 +11711,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "ok",
+        "status": "cached",
         "next_check_at": "2026-12-03T22:21:45.072280+00:00",
         "cache_from": "2026-12-03",
         "cache_through": "2026-12-10",
@@ -11832,7 +11910,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "ok",
+        "status": "cached",
         "next_check_at": "2026-12-03T22:21:45.072280+00:00",
         "cache_from": "2026-12-03",
         "cache_through": "2026-12-10",
@@ -12043,7 +12121,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-03T16:21:45.072280+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -12066,7 +12144,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-03T16:21:45.072280+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -12089,7 +12167,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-03T16:21:45.072280+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -12112,7 +12190,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-03T16:21:45.072280+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -12135,7 +12213,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-03T16:21:45.072280+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -12158,7 +12236,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-03T16:21:45.072280+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -12181,7 +12259,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-03T16:21:45.072280+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -12204,7 +12282,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-03T16:21:45.072280+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -12227,7 +12305,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-03T16:21:45.072280+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -12250,7 +12328,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-03T16:21:45.072280+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -12273,7 +12351,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-03T16:21:45.072280+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -12296,7 +12374,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-03T16:21:45.072280+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -12319,7 +12397,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-03T16:21:45.072280+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       }
     ],
     "counts_by_date": [
@@ -12354,17 +12432,9 @@
     "status": "error",
     "reason": "provider_challenge",
     "http_status": 403,
-    "response_type": "html",
     "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
-    "catalogue": {
-      "endpoint": "/api/sports",
-      "status": "error",
-      "reason": "provider_challenge",
-      "http_status": 403,
-      "response_type": "html",
-      "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação."
-    },
-    "searches": [],
-    "next_check_at": "2026-12-03T22:21:45.072280+00:00"
+    "response_type": "html",
+    "next_check_at": "2026-12-03T22:21:45.072280+00:00",
+    "deferred": true
   }
 }
