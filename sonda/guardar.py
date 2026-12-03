@@ -11,9 +11,9 @@ def get(url, raw=False, tries=3):
         except Exception as e:
             err = e; time.sleep(1 + i)
     log.append(f'FALHOU {url}: {err}'); return None
-# 1) football-data
+# 1) football-data (já recolhido)
 os.makedirs(OUT + '/fd', exist_ok=True)
-for y in range(5, 27):
+for y in range(5, 5):
     s = f'{y:02d}{y+1:02d}'
     for lg in ('E0', 'P1'):
         b = get(f'https://www.football-data.co.uk/mmz4281/{s}/{lg}.csv', raw=True)
@@ -21,8 +21,13 @@ for y in range(5, 27):
 log.append('football-data ok')
 # 2) ESPN Liga Portugal: lista de jogos por época e resumo de cada um
 def season_events(y):
-    d = get(f'https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates={y}0801-{y+1}0630&limit=1000')
-    return [e['id'] for e in (d or {}).get('events', []) if e.get('status', {}).get('type', {}).get('completed')]
+    ids = []
+    for yy, m in [(y, m) for m in range(8, 13)] + [(y + 1, m) for m in range(1, 7)]:
+        d = get(f'https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates={yy}{m:02d}01-{yy}{m:02d}28&limit=200')
+        d2 = get(f'https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates={yy}{m:02d}29-{yy}{m:02d}31&limit=200') if m != 2 else None
+        for dd in (d, d2):
+            ids += [e['id'] for e in (dd or {}).get('events', []) if e.get('status', {}).get('type', {}).get('completed')]
+    return sorted(set(ids))
 def slim(eid):
     d = get(f'https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/summary?event={eid}')
     if not d: return None
