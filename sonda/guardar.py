@@ -11,7 +11,9 @@ def get(u):
     raise err
 log, events = [], []
 # variantes para descobrir o que o servidor aceita
-for u in ["https://gamma-api.polymarket.com/events?tag_slug=soccer&closed=true&limit=5&end_date_min=2026-11-18T00:00:00Z",
+for u in ["https://gamma-api.polymarket.com/events?tag_slug=soccer&closed=true&limit=50",
+          "https://gamma-api.polymarket.com/events?tag_slug=soccer&closed=true&limit=20&offset=20&end_date_min=2026-11-18T00:00:00Z",
+          "https://gamma-api.polymarket.com/events?tag_slug=soccer&closed=true&limit=5&end_date_min=2026-11-18T00:00:00Z",
           "https://gamma-api.polymarket.com/events?series_id=10188&limit=5",
           "https://gamma-api.polymarket.com/events?tag_id=82&closed=true&limit=5",
           "https://gamma-api.polymarket.com/events?tag_slug=epl&closed=true&limit=5"]:
@@ -21,7 +23,7 @@ seen = set()
 for closed in ("true", "false"):
     off = 0
     while off < 3000:
-        u = f"https://gamma-api.polymarket.com/events?tag_slug=soccer&closed={closed}&limit=100&offset={off}&end_date_min=2026-11-18T00:00:00Z"
+        u = f"https://gamma-api.polymarket.com/events?tag_slug=soccer&closed={closed}&limit=50&offset={off}&end_date_min=2026-11-18T00:00:00Z"
         try:
             page = get(u)
         except Exception as e:
@@ -30,8 +32,8 @@ for closed in ("true", "false"):
             if e.get("id") not in seen:
                 seen.add(e.get("id")); e["_league"] = e.get("seriesSlug"); events.append(e)
         log.append(f"ok soccer {closed} {off} {len(page)}")
-        if len(page) < 100: break
-        off += 100
+        if len(page) < 50: break
+        off += 50
         time.sleep(0.3)
 # guardar o essencial
 slim = []
