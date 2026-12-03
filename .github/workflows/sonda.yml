@@ -1,7 +1,7 @@
-name: sonda do sinal (temporária)
+name: sonda novo mister (temporária)
 on:
   push:
-    branches: [sonda-sinal]
+    branches: [sonda-mister]
     paths: ['sonda/**', '.github/workflows/sonda.yml']
 permissions:
   contents: write
@@ -29,11 +29,13 @@ jobs:
         with:
           sparse-checkout: sonda
       - run: python3 sonda/guardar.py ${{ matrix.parte }}
+        env:
+          GH_TOKEN: ${{ github.token }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sinal-${{ matrix.parte }}
-          path: amostras/sinal/${{ matrix.parte }}
+          name: mister-${{ matrix.parte }}
+          path: amostras/mister/${{ matrix.parte }}
           retention-days: 3
   juntar:
     needs: recolha
@@ -43,14 +45,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: sonda-sinal
+          ref: sonda-mister
       - uses: actions/download-artifact@v4
         with:
           path: tmp_art
       - run: |
-          mkdir -p amostras/sinal
-          for d in tmp_art/sinal-*; do p=${d#tmp_art/sinal-}; rm -rf amostras/sinal/$p; mv "$d" amostras/sinal/$p; done
-          cd amostras/sinal && for f in */*.json; do if [ $(stat -c %s "$f") -gt 40000000 ]; then gzip -f "$f"; fi; done; cd ../..
-          du -sh amostras/sinal/*
+          mkdir -p amostras/mister
+          for d in tmp_art/mister-*; do p=${d#tmp_art/mister-}; rm -rf amostras/mister/$p; mv "$d" amostras/mister/$p; done
+          cd amostras/mister && for f in */*.json; do if [ $(stat -c %s "$f") -gt 40000000 ]; then gzip -f "$f"; fi; done; cd ../..
+          du -sh amostras/mister/*
           git config user.name sonda; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add amostras/sinal && git commit -qm "amostras sinal" && (git push -q origin HEAD:sonda-sinal || (git pull -q --rebase origin sonda-sinal && git push -q origin HEAD:sonda-sinal))
+          git add amostras/mister && git commit -qm "amostras mister" && (git push -q origin HEAD:sonda-mister || (git pull -q --rebase origin sonda-mister && git push -q origin HEAD:sonda-mister))

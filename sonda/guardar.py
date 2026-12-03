@@ -1,19 +1,18 @@
-"""Estudo do sinal dos mercados de previsão (só leitura, simulação).
+"""Sonda para escolher o próximo Mister (só leitura, simulação).
 Uso: python3 sonda/guardar.py <parte>
-partes: espn_us espn_fut kalshi_us kalshi_fut poly_us poly_fut
-Escreve JSON em amostras/sinal/<parte>/
+Escreve JSON em amostras/mister/<parte>/
 """
-import urllib.request, urllib.error, pathlib, json, time, sys, datetime as D
+import urllib.request, urllib.error, urllib.parse, pathlib, json, time, sys, random, os, datetime as D
 
 PART = sys.argv[1]
-UA = "Mozilla/5.0 (research; MisterMi study)"
-OUT = pathlib.Path("amostras/sinal") / PART
+UA = "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Mobile Safari/537.36"
+ORIGIN = "https://juliomcm-tech.github.io"
+OUT = pathlib.Path("amostras/mister") / PART
 OUT.mkdir(parents=True, exist_ok=True)
 T0 = time.time()
-BUDGET = 33 * 60
-D0 = D.datetime(2026, 10, 18, tzinfo=D.timezone.utc)
-D1 = D.datetime(2026, 12, 3, 6, tzinfo=D.timezone.utc)
+BUDGET = 34 * 60
 LOG = []
+NOW = D.datetime(2026, 12, 3, 18, tzinfo=D.timezone.utc)
 
 
 def log(s):
@@ -25,139 +24,622 @@ def left():
     return BUDGET - (time.time() - T0)
 
 
-def get(u, tries=4):
+def raw(u, headers=None, method="GET", timeout=30):
+    h = {"User-Agent": UA, "Accept": "application/json, text/plain, */*", "Origin": ORIGIN, "Referer": ORIGIN + "/"}
+    if headers:
+        h.update(headers)
+    req = urllib.request.Request(u, headers=h, method=method)
+    t = time.time()
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            body = r.read()
+            return r.status, dict(r.headers), body, time.time() - t
+    except urllib.error.HTTPError as e:
+        try:
+            body = e.read()
+        except Exception:
+            body = b""
+        return e.code, dict(e.headers or {}), body, time.time() - t
+
+
+def get(u, tries=4, headers=None):
     err = None
     for i in range(tries):
         try:
-            req = urllib.request.Request(u, headers={"User-Agent": UA, "Accept": "application/json"})
-            with urllib.request.urlopen(req, timeout=30) as r:
-                return json.loads(r.read())
-        except urllib.error.HTTPError as e:
-            err = e
-            if e.code in (404, 400, 422, 406):
-                raise
-            time.sleep(2 + 3 * i if e.code == 429 else 1 + i)
+            st, hd, body, _ = raw(u, headers)
         except Exception as e:
             err = e
             time.sleep(1 + i)
+            continue
+        if st == 200:
+            try:
+                return json.loads(body)
+            except Exception:
+                raise Exception("não é JSON")
+        err = Exception(f"HTTP {st}")
+        if st in (400, 401, 403, 404, 406, 422):
+            raise err
+        time.sleep(3 + 4 * i if st == 429 else 1 + i)
     raise err
 
 
 def save(name, obj):
-    (OUT / name).write_text(json.dumps(obj, separators=(",", ":")))
+    (OUT / name).write_text(json.dumps(obj, separators=(",", ":"), ensure_ascii=False))
 
 
 def strip(o):
     if isinstance(o, dict):
-        return {k: strip(v) for k, v in o.items() if k not in ("$ref", "links", "logos", "logo", "headshot", "flag")}
+        return {k: strip(v) for k, v in o.items() if k not in ("$ref", "links", "logos", "logo", "headshot", "flag", "venue")}
     if isinstance(o, list):
         return [strip(v) for v in o]
     return o
 
 
-# ------------------------------------------------------------------ ESPN
-def weeks():
-    d = D0
-    while d < D1:
-        e = min(d + D.timedelta(days=6), D1)
-        yield d.strftime("%Y%m%d"), e.strftime("%Y%m%d")
-        d = e + D.timedelta(days=1)
-
-
-def days():
-    d = D0
-    while d < D1:
+def daterange(a, b):
+    d = D.datetime.strptime(a, "%Y%m%d")
+    e = D.datetime.strptime(b, "%Y%m%d")
+    while d <= e:
         yield d.strftime("%Y%m%d")
         d += D.timedelta(days=1)
 
 
-KEEPKEY = ("Result", "Money", "Win", "Match", "Draw", "Home", "Away")
+# ======================================================================= FONTES
+PROBES = []
 
 
-def core_odds(sport, league, eid, cid):
-    u = f"https://sports.core.api.espn.com/v2/sports/{sport}/leagues/{league}/events/{eid}/competitions/{cid}/odds?limit=50"
+def probe(name, u, headers=None, method="GET", keep=1500, grep=None, sleep=0.4):
     try:
-        j = get(u)
+        st, hd, body, dt = raw(u, headers, method)
+    except Exception as e:
+        r = {"name": name, "url": u, "err": str(e)[:200]}
+        PROBES.append(r)
+        log(f"{name}: ERRO {e}")
+        return None
+    hl = {k.lower(): v for k, v in hd.items()}
+    r = {"name": name, "url": u, "method": method, "status": st, "secs": round(dt, 2), "bytes": len(body),
+         "acao": hl.get("access-control-allow-origin"), "acah": hl.get("access-control-allow-headers"),
+         "ctype": hl.get("content-type"), "server": hl.get("server"), "cf": hl.get("cf-ray") is not None,
+         "ratelimit": {k: v for k, v in hl.items() if "ratelimit" in k or "rate-limit" in k or k == "retry-after"},
+         "cache": hl.get("cache-control"), "lastmod": hl.get("last-modified"), "location": hl.get("location"),
+         "head": body[:keep].decode("utf-8", "replace")}
+    if grep:
+        txt = body.decode("utf-8", "replace").lower()
+        r["grep"] = {g: txt.count(g.lower()) for g in grep}
+    PROBES.append(r)
+    log(f"{name}: {st} acao={r['acao']} {len(body)}B {r['secs']}s")
+    time.sleep(sleep)
+    try:
+        return json.loads(body)
+    except Exception:
+        return body
+
+
+def fontes():
+    E = "https://site.api.espn.com/apis/site/v2/sports"
+    C = "https://sports.core.api.espn.com/v2/sports"
+    # --- ESPN universitário (NCAAM)
+    sb = probe("espn_ncaam_scoreboard", f"{E}/basketball/mens-college-basketball/scoreboard?dates=20261203&groups=50&limit=400", keep=600)
+    eid = None
+    if isinstance(sb, dict):
+        evs = sb.get("events", [])
+        log(f"  ncaam hoje: {len(evs)} jogos; com odds: {sum(1 for e in evs if e['competitions'][0].get('odds'))}")
+        if evs:
+            eid = evs[0]["id"]
+            save("ncaam_sb_sample_event.json", strip(evs[0]))
+    if eid:
+        sm = probe("espn_ncaam_summary", f"{E}/basketball/mens-college-basketball/summary?event={eid}", keep=300)
+        if isinstance(sm, dict):
+            save("ncaam_summary_keys.json", {"keys": list(sm.keys()), "pickcenter": sm.get("pickcenter"), "predictor": sm.get("predictor"),
+                                              "odds": sm.get("odds"), "winprobability_len": len(sm.get("winprobability") or [])})
+        probe("espn_ncaam_core_odds", f"{C}/basketball/leagues/mens-college-basketball/events/{eid}/competitions/{eid}/odds", keep=2500)
+        probe("espn_ncaam_core_predictor", f"{C}/basketball/leagues/mens-college-basketball/events/{eid}/competitions/{eid}/predictor", keep=2500)
+    probe("espn_ncaam_rankings", f"{E}/basketball/mens-college-basketball/rankings", keep=300)
+    probe("espn_ncaam_teams", f"{E}/basketball/mens-college-basketball/teams?groups=50&limit=500", keep=300)
+    probe("espn_ncaam_team_stats", f"{E}/basketball/mens-college-basketball/teams/150/statistics", keep=300)
+    probe("espn_ncaam_bpi", f"{C}/basketball/leagues/mens-college-basketball/seasons/2027/powerindex?limit=5", keep=2500)
+    probe("barttorvik_json", "https://barttorvik.com/2027_team_results.json", keep=600)
+    probe("barttorvik_csv", "https://barttorvik.com/2026_team_results.csv", keep=600)
+    probe("espn_ncaaw_scoreboard", f"{E}/basketball/womens-college-basketball/scoreboard?dates=20261203&groups=50&limit=400", keep=300)
+    probe("espn_gleague_scoreboard", f"{E}/basketball/nba-development/scoreboard?dates=20261205", keep=300)
+    probe("espn_cfb_bowls", f"{E}/football/college-football/scoreboard?dates=20261212-20270120&groups=80&limit=300", keep=300)
+    probe("espn_ncaa_hockey", f"{E}/hockey/mens-college-hockey/scoreboard?dates=20261205", keep=300)
+    # --- ESPN tem euroliga / dardos / esports?
+    probe("espn_sports_list", f"{C}?limit=200", keep=6000)
+    probe("espn_basket_leagues", f"{C}/basketball/leagues?limit=200", keep=6000)
+    for d in ("20261204", "20261211"):
+        probe(f"espn_euroleague_{d}", f"{E}/basketball/euroleague/scoreboard?dates={d}", keep=800)
+    probe("espn_darts", f"{E}/darts/pdc/scoreboard", keep=300)
+    probe("espn_cricket", f"{E}/cricket/scoreboard", keep=300)
+    # --- Euroliga oficial
+    probe("euroleague_incrowd_E2026", "https://feeds.incrowdsports.com/provider/euroleague-feeds/v2/competitions/E/seasons/E2026/games", keep=1500)
+    probe("euroleague_incrowd_U2026", "https://feeds.incrowdsports.com/provider/euroleague-feeds/v2/competitions/U/seasons/U2026/games", keep=600)
+    probe("euroleague_apilive_v2", "https://api-live.euroleague.net/v2/competitions/E/seasons/E2026/games", keep=1500)
+    probe("euroleague_apilive_v1", "https://api-live.euroleague.net/v1/schedules?seasonCode=E2026", keep=800)
+    probe("euroleague_live_header", "https://live.euroleague.net/api/Header?gamecode=1&seasoncode=E2026", keep=800)
+    probe("acb_web", "https://www.acb.com/calendario", keep=300)
+    probe("fpb_web", "https://www.fpb.pt/calendario/", keep=300)
+    # --- Dardos
+    probe("pdc_web", "https://www.pdc.tv/", keep=300)
+    probe("dartsorakel_web", "https://dartsorakel.com/", keep=300)
+    probe("dartsorakel_api_rank", "https://app.dartsorakel.com/api/stats/player?rankKey=26&showStatsBreakdown=0&organStat=All&tourns=All&limit=5", keep=800)
+    probe("dartsdatabase_web", "https://www.dartsdatabase.co.uk/", keep=300)
+    # Sportradar "gismo" (widgets públicos; o mesmo que a PDC usa)
+    SR = None
+    for cli in ("pdcsrcardiff", "common"):
+        for d in ("2026-12-03", "2025-12-20"):
+            j = probe(f"sportradar_{cli}_darts_{d}", f"https://widgets.fn.sportradar.com/{cli}/en/Etc:UTC/gismo/sport_matches/22/{d}", keep=1500)
+            try:
+                for rc in j["doc"][0]["data"]["sport"]["realcategories"]:
+                    for t in rc["tournaments"]:
+                        for m in t.get("matches", []):
+                            SR = SR or (cli, m["_id"])
+            except Exception:
+                pass
+    if SR:
+        probe("sportradar_darts_match_info", f"https://lmt.fn.sportradar.com/{SR[0]}/en/Etc:UTC/gismo/match_info/{SR[1]}", keep=1500)
+        probe("sportradar_darts_match_odds", f"https://widgets.fn.sportradar.com/{SR[0]}/en/Etc:UTC/gismo/match_bookmakerodds/{SR[1]}", keep=1500)
+    for sp, nm in ((2, "basket"), (109, "cs"), (110, "lol"), (111, "dota")):
+        probe(f"sportradar_common_{nm}", f"https://widgets.fn.sportradar.com/common/en/Etc:UTC/gismo/sport_matches/{sp}/2026-12-03", keep=600)
+    # --- Agregadores multi-desporto
+    SS = None
+    for host in ("https://api.sofascore.com", "https://www.sofascore.com"):
+        for sp, d in (("darts", "2026-12-03"), ("darts", "2025-12-20"), ("basketball", "2026-12-03"), ("esports", "2026-12-03")):
+            j = probe(f"sofascore_{host.split('//')[1].split('.')[0]}_{sp}_{d}", f"{host}/api/v1/sport/{sp}/scheduled-events/{d}", keep=800)
+            if isinstance(j, dict) and j.get("events") and SS is None:
+                SS = (host, j["events"][0]["id"])
+    if SS:
+        probe("sofascore_event_odds", f"{SS[0]}/api/v1/event/{SS[1]}/odds/1/all", keep=1500)
+    for proxy in ("https://corsproxy.io/?url=", "https://api.allorigins.win/raw?url=", "https://api.codetabs.com/v1/proxy?quest="):
+        probe("proxy_" + proxy.split("//")[1].split("/")[0] + "_sofascore", proxy + urllib.parse.quote("https://api.sofascore.com/api/v1/sport/darts/scheduled-events/2026-12-03", safe=""), keep=400)
+    for k in ("123", "3"):
+        for sp in ("Darts", "Basketball", "ESports"):
+            probe(f"thesportsdb_{k}_{sp}", f"https://www.thesportsdb.com/api/v1/json/{k}/eventsday.php?d=2026-12-03&s={sp}", keep=800)
+    # --- Esports
+    probe("opendota_promatches", "https://api.opendota.com/api/proMatches", keep=800)
+    LOLK = {"x-api-key": "0TvQnueqKa5mxJntVWt0w4LpLfEkrV1Ta8rQBb9Z"}
+    probe("lolesports_schedule", "https://esports-api.lolesports.com/persisted/gw/getSchedule?hl=en-US", headers=LOLK, keep=800)
+    probe("lolesports_preflight", "https://esports-api.lolesports.com/persisted/gw/getSchedule?hl=en-US", method="OPTIONS",
+          headers={"Access-Control-Request-Method": "GET", "Access-Control-Request-Headers": "x-api-key"}, keep=200)
+    probe("liquipedia_cs_api", "https://liquipedia.net/counterstrike/api.php?action=query&meta=siteinfo&format=json&origin=*", keep=400)
+    probe("hltv_matches", "https://www.hltv.org/matches", keep=300)
+    probe("pandascore_noauth", "https://api.pandascore.co/csgo/matches/upcoming", keep=300)
+    probe("bo3gg_matches", "https://api.bo3.gg/api/v1/matches?page[offset]=0&page[limit]=5&sort=start_date", keep=800)
+    probe("vlrgg_unofficial", "https://vlrggapi.vercel.app/match?q=upcoming", keep=800)
+    # --- Snooker / críquete
+    probe("snooker_org", "https://api.snooker.org/?t=14&s=-1", keep=400)
+    probe("cricinfo_api", "https://hs-consumer-api.espncricinfo.com/v1/pages/matches/current?lang=en&latest=true", keep=400)
+    # --- Fontes de outros países
+    probe("tr_nesine_bulten", "https://cdnbulten.nesine.com/api/bulten/getprebultenfull", keep=600, grep=["euroleague", "ncaa", "dart", "nba"])
+    probe("tr_iddaa_basket", "https://sportsbookv2.iddaa.com/sportsbook/events?st=2&type=0&version=0", keep=600)
+    probe("tr_mackolik", "https://www.mackolik.com/basketbol/canli-sonuclar", keep=300)
+    probe("gr_stoiximan_api", "https://en.stoiximan.gr/api/sport/basketball/", keep=800, grep=["ncaa", "euroleague", "darts"])
+    probe("cn_nowgoal", "https://www.nowgoal.com/", keep=300)
+    probe("es_acb_api", "https://api2.acb.com/api/matchdata/Result/calendar?idCompetition=1&idEdition=2026", keep=400)
+    # --- Mercados de previsão (CORS)
+    probe("poly_gamma_events", "https://gamma-api.polymarket.com/events?series_id=10470&closed=false&limit=3", keep=400)
+    probe("poly_clob_hist", "https://clob.polymarket.com/prices-history?market=1&interval=1d", keep=300)
+    probe("kalshi_series", "https://api.elections.kalshi.com/trade-api/v2/series?category=Sports", keep=400)
+    probe("kalshi_events_ncaamb", "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXNCAAMBGAME&status=open&limit=200", keep=1500)
+    # --- Betano
+    BG = ["ncaa", "euroliga", "euroleague", "eurocup", "dardos", "darts", "esports", "counter-strike", "league of legends", "dota", "valorant",
+          "liga betclic", "acb", "andebol", "voleibol", "snooker", "críquete", "nhl", "khl", "pdc"]
+    for p in ("/robots.txt", "/sitemap.xml", "/sport/basquetebol/", "/api/sport/basquetebol/", "/sport/dardos/", "/api/sport/dardos/",
+              "/sport/esports/", "/api/sport/esports/", "/sport/"):
+        probe("betano" + p.replace("/", "_"), "https://www.betano.pt" + p, keep=1500, grep=BG,
+              headers={"Accept": "text/html,application/json", "Accept-Language": "pt-PT,pt;q=0.9"})
+    save("probes.json", PROBES)
+
+
+# ======================================================================= GITHUB (datasets abertos)
+REPOS = ["sportsdataverse/hoopR-mbb-data", "sportsdataverse/hoopR-mbb-raw", "lbenz730/ncaahoopR_data", "sportsdataverse/sportsdataverse-data",
+         "Comichimera/OpenDarts", "alexregii/pdc-darts-analysis", "wonderkiduk/darts_data",
+         "Cito-GG/cs2-dataset", "Cito-GG/valorant-esports-dataset", "jparedesDS/hltv-scraper",
+         "umutseve4/euroleague-pipeline", "egemeny13/euroleague-analytics", "giasemidis/euroleague_api", "giasemidis/euroleague_odds",
+         "oddsoreven/oddsoreven", "uei77/EuroLeague-Outcome-Projection", "alibingul-dev/iddaa-scanner", "canerinciweb/bykr0g",
+         "flancast90/sportsbookreview-scraper", "ovignez-hash/ncaab-march-madness-closing-odds", "machina-sports/sports-skills",
+         "gingeleski/odds-portal-scraper", "tunjayoff/sofascore_scraper", "JeffSackmann/tennis_atp"]
+
+
+def github():
+    tok = os.environ.get("GH_TOKEN")
+    H = {"Accept": "application/vnd.github+json"}
+    if tok:
+        H["Authorization"] = "Bearer " + tok
+    out = {}
+    for r in REPOS:
+        o = {}
+        try:
+            j = get(f"https://api.github.com/repos/{r}", headers=H, tries=2)
+            o.update({k: j.get(k) for k in ("pushed_at", "updated_at", "stargazers_count", "size", "default_branch", "description", "archived", "has_pages")})
+            o["license"] = (j.get("license") or {}).get("spdx_id")
+            br = j.get("default_branch") or "main"
+            try:
+                c = get(f"https://api.github.com/repos/{r}/commits?per_page=5", headers=H, tries=2)
+                o["commits"] = [{"date": x["commit"]["committer"]["date"], "msg": x["commit"]["message"][:80], "author": (x["commit"]["author"] or {}).get("name")} for x in c]
+            except Exception as e:
+                o["commits"] = str(e)
+            try:
+                t = get(f"https://api.github.com/repos/{r}/git/trees/{br}?recursive=1", headers=H, tries=2)
+                files = [(x["path"], x.get("size")) for x in t.get("tree", []) if x["type"] == "blob"]
+                o["nfiles"] = len(files)
+                o["truncated"] = t.get("truncated")
+                data = [f for f in files if f[0].lower().endswith((".csv", ".json", ".parquet", ".rds", ".csv.gz", ".json.gz", ".sqlite", ".db", ".xlsx"))]
+                o["data_files_n"] = len(data)
+                o["data_files_sample"] = data[:25] + data[-15:] if len(data) > 40 else data
+                o["top"] = sorted({f[0].split("/")[0] for f in files})[:40]
+                # CORS de um ficheiro raw
+                pick = (data or files)[-1][0] if (data or files) else "README.md"
+                st, hd, body, _ = raw(f"https://raw.githubusercontent.com/{r}/{br}/{urllib.parse.quote(pick)}")
+                o["raw_test"] = {"file": pick, "status": st, "acao": {k.lower(): v for k, v in hd.items()}.get("access-control-allow-origin"), "bytes": len(body), "head": body[:600].decode("utf-8", "replace")}
+            except Exception as e:
+                o["tree_err"] = str(e)[:100]
+            try:
+                rel = get(f"https://api.github.com/repos/{r}/releases?per_page=5", headers=H, tries=2)
+                o["releases"] = [{"tag": x["tag_name"], "date": x["published_at"], "assets": [(a["name"], a["size"], a["updated_at"]) for a in x["assets"]][:12], "n_assets": len(x["assets"])} for x in rel]
+                if rel and rel[0]["assets"]:
+                    au = rel[0]["assets"][0]["browser_download_url"]
+                    st, hd, body, _ = raw(au)
+                    o["release_cors"] = {"url": au, "status": st, "acao": {k.lower(): v for k, v in hd.items()}.get("access-control-allow-origin"), "bytes": len(body)}
+            except Exception as e:
+                o["releases"] = str(e)[:100]
+        except Exception as e:
+            o["err"] = str(e)[:100]
+        out[r] = o
+        log(f"{r}: {o.get('pushed_at')} {o.get('license')} dados={o.get('data_files_n')} raw={o.get('raw_test', {}).get('acao')}")
+        time.sleep(0.5)
+    save("github_repos.json", out)
+    # hoopR: tentar ler um ficheiro de calendário recente (para ver se traz odds)
+    for u in ("https://raw.githubusercontent.com/sportsdataverse/hoopR-mbb-data/main/mbb/schedules/csv/mbb_schedule_2026.csv",
+              "https://raw.githubusercontent.com/sportsdataverse/hoopR-mbb-data/main/mbb/schedules/rds/mbb_schedule_2026.rds"):
+        probe("hoopr_" + u.rsplit("/", 1)[1], u, keep=3000)
+    save("probes_github.json", PROBES)
+
+
+# ======================================================================= ESPN NCAAM
+def core_odds(league, eid):
+    u = f"https://sports.core.api.espn.com/v2/sports/basketball/leagues/{league}/events/{eid}/competitions/{eid}/odds?limit=50"
+    try:
+        j = get(u, tries=3)
     except Exception as e:
         return {"err": str(e)[:80]}
     items = []
     for it in j.get("items", []):
         it = strip(it)
-        bo = it.get("bettingOdds")
-        if isinstance(bo, dict):
-            to = bo.get("teamOdds") or {}
-            keys = list(to.keys())
-            it["bettingOdds"] = {"teamOdds": {k: v for k, v in to.items() if any(w in k for w in KEEPKEY) and "Half" not in k and "Score" not in k}, "_keys": keys[:200]}
-        items.append(it)
+        items.append({k: it.get(k) for k in ("provider", "details", "overUnder", "spread", "moneyline", "pointSpread", "homeTeamOdds", "awayTeamOdds", "open", "close", "current")})
     return {"items": items}
 
 
-def espn_part(leagues):
+def predictor(league, eid):
+    u = f"https://sports.core.api.espn.com/v2/sports/basketball/leagues/{league}/events/{eid}/competitions/{eid}/predictor"
+    try:
+        j = get(u, tries=2)
+    except Exception as e:
+        return {"err": str(e)[:60]}
+    out = {}
+    for side in ("homeTeam", "awayTeam"):
+        st = (j.get(side) or {}).get("statistics") or []
+        out[side] = {s.get("name"): s.get("value") for s in st if s.get("name") in ("gameProjection", "teamChanceLoss", "teamChanceTie", "matchupQuality")}
+    out["lastModified"] = j.get("lastModified")
+    return out
+
+
+def compact_event(ev):
+    c = ev["competitions"][0]
+    st = (c.get("status") or ev.get("status") or {}).get("type", {})
+    cs = []
+    for t in c.get("competitors", []):
+        tm = t.get("team") or {}
+        rk = (t.get("curatedRank") or {}).get("current")
+        cs.append({"ha": t.get("homeAway"), "id": t.get("id"), "ab": tm.get("abbreviation"), "name": tm.get("shortDisplayName"),
+                   "conf": tm.get("conferenceId"), "score": t.get("score"), "winner": t.get("winner"), "rank": rk})
+    return {"id": ev["id"], "date": ev.get("date"), "done": st.get("completed"), "st": st.get("name"), "neutral": c.get("neutralSite"),
+            "conf": c.get("conferenceCompetition"), "type": (ev.get("season") or {}).get("type"), "notes": [n.get("headline") for n in c.get("notes", [])][:2],
+            "cs": cs, "odds": strip(c.get("odds")) if c.get("odds") else None}
+
+
+def has_ml(e):
+    for o in e.get("odds") or []:
+        if (o.get("homeTeamOdds") or {}).get("moneyLine") is not None:
+            return True
+        ml = o.get("moneyline") or {}
+        if ml.get("home"):
+            return True
+    return False
+
+
+def ncaam(a, b, future_to=None, n_pred=0, league="mens-college-basketball"):
+    E = f"https://site.api.espn.com/apis/site/v2/sports/basketball/{league}"
     evs = {}
-    for sport, league in leagues:
-        n = 0
-        for a in days():
-            u = f"https://site.api.espn.com/apis/site/v2/sports/{sport}/{league}/scoreboard?dates={a}" + ("&limit=200" if sport != "mma" else "")
+    for d in daterange(a, b):
+        if left() < 600:
+            log("sem tempo nos scoreboards")
+            break
+        try:
+            j = get(f"{E}/scoreboard?dates={d}&groups=50&limit=400")
+        except Exception as e:
+            log(f"sb falhou {d} {e}")
+            continue
+        for ev in j.get("events", []):
+            evs[ev["id"]] = compact_event(ev)
+        time.sleep(0.05)
+    done = [e for e in evs.values() if e["done"]]
+    with_ml = [e for e in done if has_ml(e)]
+    with_any = [e for e in done if e["odds"]]
+    log(f"jogos {len(evs)} acabados {len(done)} com odds {len(with_any)} com moneyline {len(with_ml)}")
+    save("events.json", evs)
+    if future_to:
+        fut = {}
+        for d in daterange((D.datetime.strptime(b, "%Y%m%d") + D.timedelta(days=1)).strftime("%Y%m%d"), future_to):
+            if left() < 400:
+                break
             try:
-                j = get(u)
+                j = get(f"{E}/scoreboard?dates={d}&groups=50&limit=400")
+                fut[d] = [{"id": e["id"], "name": e.get("shortName"), "date": e.get("date"), "odds": bool(e["competitions"][0].get("odds"))} for e in j.get("events", [])]
             except Exception as e:
-                log(f"sb falhou {league} {a} {e}")
-                continue
-            for ev in j.get("events", []):
-                comps = []
-                for c in ev.get("competitions", []):
-                    st = (c.get("status") or ev.get("status") or {}).get("type", {})
-                    cs = []
-                    for t in c.get("competitors", []):
-                        tm = t.get("team") or t.get("athlete") or {}
-                        cs.append({"ha": t.get("homeAway"), "id": t.get("id"), "name": tm.get("displayName") or tm.get("fullName"),
-                                   "short": tm.get("shortDisplayName"), "abbr": tm.get("abbreviation"), "score": t.get("score"), "winner": t.get("winner")})
-                    comps.append({"id": c.get("id"), "date": c.get("date") or ev.get("date"), "done": st.get("completed"), "stname": st.get("name"),
-                                  "cs": cs, "sbodds": strip(c.get("odds")) if c.get("odds") else None})
-                evs[f"{league}:{ev['id']}"] = {"sport": sport, "league": league, "id": ev["id"], "name": ev.get("name"), "date": ev.get("date"), "comps": comps}
-                n += 1
+                fut[d] = {"err": str(e)[:60]}
             time.sleep(0.05)
-        log(f"sb {league} {n}")
-    save("espn_events.json", evs)
-    odds = {}
-    k = 0
-    for key, ev in evs.items():
-        for c in ev["comps"]:
-            if not c.get("done"):
+        save("future.json", fut)
+        log(f"futuro {len(fut)} dias, {sum(len(v) for v in fut.values() if isinstance(v, list))} jogos")
+    if n_pred:
+        pr = {}
+        sample = done[:]
+        random.seed(3)
+        random.shuffle(sample)
+        for e in sample[:n_pred]:
+            if left() < 500:
+                break
+            pr[e["id"]] = predictor(league, e["id"])
+            time.sleep(0.04)
+        save("predictor.json", pr)
+        log(f"predictor {len(pr)}")
+    # odds do core para jogos acabados sem moneyline no scoreboard (amostra aleatória)
+    need = [e for e in done if not has_ml(e)]
+    random.seed(7)
+    random.shuffle(need)
+    co = {}
+    for e in need:
+        if left() < 150:
+            break
+        co[e["id"]] = core_odds(league, e["id"])
+        if len(co) % 300 == 0:
+            log(f"core odds {len(co)} ({int(time.time()-T0)}s)")
+            save("core_odds.json", co)
+        time.sleep(0.04)
+    save("core_odds.json", co)
+    log(f"core odds total {len(co)} de {len(need)}")
+
+
+def bpi():
+    u = "https://sports.core.api.espn.com/v2/sports/basketball/leagues/mens-college-basketball/seasons/2027/powerindex?limit=400"
+    try:
+        save("bpi.json", strip(get(u)))
+        log("bpi ok")
+    except Exception as e:
+        log(f"bpi falhou {e}")
+
+
+# ======================================================================= EUROLIGA + DARDOS (sportradar)
+def euro():
+    out = {}
+    for comp, seasons in (("E", ("E2023", "E2024", "E2025", "E2026")), ("U", ("U2024", "U2025", "U2026"))):
+        for s in seasons:
+            j = None
+            for u in (f"https://feeds.incrowdsports.com/provider/euroleague-feeds/v2/competitions/{comp}/seasons/{s}/games",
+                      f"https://api-live.euroleague.net/v2/competitions/{comp}/seasons/{s}/games"):
+                try:
+                    j = get(u)
+                    break
+                except Exception as e:
+                    log(f"falhou {u} {e}")
+            if j is None:
                 continue
+            data = j.get("data", j) if isinstance(j, dict) else j
+            if s == "E2026":
+                save("euro_raw_sample.json", data[:2] if isinstance(data, list) else data)
+            games = []
+            for g in data if isinstance(data, list) else []:
+                lo, ro = g.get("local") or {}, g.get("road") or {}
+                rd = g.get("round")
+                ph = g.get("phaseType")
+                games.append({"code": g.get("gameCode") or g.get("code"), "date": g.get("utcDate") or g.get("date"),
+                              "round": rd.get("round") if isinstance(rd, dict) else rd, "phase": ph.get("code") if isinstance(ph, dict) else ph,
+                              "played": g.get("played"), "h": (lo.get("club") or {}).get("code"), "a": (ro.get("club") or {}).get("code"),
+                              "hs": lo.get("score"), "as": ro.get("score")})
+            out[s] = games
+            log(f"{s}: {len(games)} jogos, jogados {sum(1 for g in games if g['played'])}")
+            time.sleep(0.5)
+    save("euro_games.json", out)
+    # dardos: sportradar gismo, dias do último Mundial e da época atual
+    dd = {}
+    days = list(daterange("20251211", "20260104")) + list(daterange("20260201", "20260530"))[::3] + list(daterange("20261101", "20261203")) + list(daterange("20261204", "20270105"))
+    for cli in ("pdcsrcardiff", "common"):
+        ok = 0
+        for d in days:
             if left() < 120:
                 break
-            odds[f"{key}:{c['id']}"] = core_odds(ev["sport"], ev["league"], ev["id"], c["id"])
-            k += 1
-            if k % 200 == 0:
-                log(f"odds {k} ({int(time.time()-T0)}s)")
-                save("espn_odds.json", odds)
-            time.sleep(0.05)
-    save("espn_odds.json", odds)
-    log(f"odds total {k}")
+            iso = f"{d[:4]}-{d[4:6]}-{d[6:]}"
+            try:
+                j = get(f"https://widgets.fn.sportradar.com/{cli}/en/Etc:UTC/gismo/sport_matches/22/{iso}", tries=2)
+            except Exception as e:
+                dd[f"{cli}:{d}"] = {"err": str(e)[:60]}
+                if not ok and len([k for k in dd if k.startswith(cli)]) > 4:
+                    break
+                continue
+            ok += 1
+            ms = []
+            try:
+                for rc in j["doc"][0]["data"]["sport"]["realcategories"]:
+                    for t in rc["tournaments"]:
+                        for m in t.get("matches", []):
+                            ms.append({"id": m.get("_id"), "t": t.get("name"), "time": (m.get("_dt") or {}).get("uts"), "status": (m.get("status") or {}).get("name"),
+                                       "home": ((m.get("teams") or {}).get("home") or {}).get("name"), "away": ((m.get("teams") or {}).get("away") or {}).get("name"),
+                                       "result": m.get("result"), "periods": m.get("periods")})
+            except Exception as e:
+                ms = {"parse": str(e)[:60], "keys": list(j.keys())[:10]}
+            dd[f"{cli}:{d}"] = ms
+            time.sleep(0.15)
+        log(f"sportradar {cli}: {ok} dias")
+        if ok > 10:
+            break
+    save("darts_sportradar.json", dd)
 
 
-# ------------------------------------------------------------------ KALSHI
+# ======================================================================= POLYMARKET
+GB = "https://gamma-api.polymarket.com"
+BADQ = ("map ", "game 1", "game 2", "game 3", "o/u", "spread", "handicap", "total", "set ", "1st", "first", "kills", "leg ")
+
+
+def pick_market(ms):
+    ml = [m for m in ms if m.get("sportsMarketType") == "moneyline"]
+    if ml:
+        return ml[0]
+    for m in ms:
+        q = (m.get("question") or "").lower()
+        try:
+            oc = json.loads(m.get("outcomes") or "[]")
+        except Exception:
+            oc = []
+        if len(oc) == 2 and not any(b in q for b in BADQ):
+            return m
+    return None
+
+
+def weeks(a, b):
+    d, e = D.datetime.fromisoformat(a), D.datetime.fromisoformat(b)
+    while d < e:
+        n = min(d + D.timedelta(days=7), e)
+        yield d.strftime("%Y-%m-%dT00:00:00Z"), n.strftime("%Y-%m-%dT00:00:00Z")
+        d = n
+
+
+def poly(cfg, cap_hist):
+    evs = []
+    seen = set()
+    upcoming = {}
+    for code, (ser, windows) in cfg.items():
+        n = 0
+        for (wa, wb) in windows:
+            for a_iso, b_iso in weeks(wa, wb):
+                off = 0
+                while off < 2500:
+                    u = f"{GB}/events?series_id={ser}&closed=true&limit=100&offset={off}&end_date_min={a_iso}&end_date_max={b_iso}"
+                    try:
+                        page = get(u)
+                    except Exception as e:
+                        log(f"p falhou {code} {a_iso} {off} {e}")
+                        break
+                    for e in page:
+                        if e["id"] in seen:
+                            continue
+                        seen.add(e["id"])
+                        allm = e.get("markets", [])
+                        m = pick_market(allm)
+                        if not m:
+                            continue
+                        keep = {k: m.get(k) for k in ("question", "outcomes", "outcomePrices", "volume", "gameStartTime", "clobTokenIds", "sportsMarketType", "closed", "umaResolutionStatus")}
+                        evs.append({"code": code, **{k: e.get(k) for k in ("id", "title", "slug", "startTime", "endDate", "volume", "liquidity", "closed", "score")},
+                                    "nmk": len(allm), "smt": sorted({x.get("sportsMarketType") or "" for x in allm}), "m": keep})
+                        n += 1
+                    if len(page) < 100:
+                        break
+                    off += 100
+                    time.sleep(0.12)
+        try:
+            up = []
+            off = 0
+            while off < 1000:
+                page = get(f"{GB}/events?series_id={ser}&closed=false&active=true&limit=100&offset={off}")
+                for e in page:
+                    m = pick_market(e.get("markets", []))
+                    up.append({"title": e.get("title"), "startTime": e.get("startTime"), "volume": e.get("volume"), "liquidity": e.get("liquidity"),
+                               "price": m.get("outcomePrices") if m else None, "outcomes": m.get("outcomes") if m else None})
+                if len(page) < 100:
+                    break
+                off += 100
+            upcoming[code] = up
+        except Exception as e:
+            upcoming[code] = {"err": str(e)[:80]}
+        log(f"p {code}: fechados {n}, abertos {len(upcoming[code]) if isinstance(upcoming[code], list) else upcoming[code]}")
+    save("poly_events.json", evs)
+    save("poly_upcoming.json", upcoming)
+    hist = {}
+    by = {}
+    for e in evs:
+        by.setdefault(e["code"], []).append(e)
+    order = []
+    random.seed(11)
+    for code, L in by.items():
+        cap = cap_hist.get(code, cap_hist.get("_", 400))
+        if len(L) > cap:
+            L = random.sample(L, cap)
+        order += L
+    random.shuffle(order)
+    k = 0
+    for e in order:
+        if left() < 90:
+            log("p sem tempo")
+            break
+        m = e["m"]
+        try:
+            st = str(m.get("gameStartTime") or e.get("startTime")).replace(" ", "T").replace("Z", "+00:00")
+            if st.endswith("+00"):
+                st += ":00"
+            t0 = int(D.datetime.fromisoformat(st).timestamp())
+            tok = json.loads(m["clobTokenIds"])[0]
+        except Exception:
+            continue
+        try:
+            h = get(f"https://clob.polymarket.com/prices-history?market={tok}&startTs={t0 - 30*3600}&endTs={t0 + 1800}&fidelity=30")
+            hist[tok] = h.get("history", [])
+        except Exception as ex:
+            hist[tok] = {"err": str(ex)[:80]}
+        k += 1
+        time.sleep(0.05)
+        if k % 400 == 0:
+            log(f"hist {k} ({int(time.time()-T0)}s)")
+            save("poly_prices.json", hist)
+    save("poly_prices.json", hist)
+    log(f"hist total {k}")
+
+
+# ======================================================================= KALSHI
 KB = "https://api.elections.kalshi.com/trade-api/v2"
+KW = ("NCAAMB", "NCAAB", "CBB", "EUROLEAGUE", "EUROCUP", "ACB", "DART", "PDC", "CS2", "CSGO", "LOL", "LEAGUEOFLEGENDS", "DOTA", "VALORANT",
+      "ESPORT", "KHL", "SHL", "HANDBALL", "VOLLEY", "CRICKET", "IPL", "T20", "SNOOKER", "NCAAF", "CFB", "GLEAGUE", "AHL", "NCAAH", "BASKETBALL", "BBL")
 
 
 def trim_candle(c):
     o = {"t": c.get("end_period_ts")}
     for sub in ("price", "yes_bid", "yes_ask"):
         s = c.get(sub) or {}
-        for kk in ("close_dollars", "close", "mean_dollars", "previous_dollars"):
+        for kk in ("close_dollars", "close", "previous_dollars"):
             if s.get(kk) is not None:
                 o[sub[:5] + "_" + kk] = s[kk]
-    for kk in ("volume_fp", "volume", "open_interest_fp", "open_interest"):
+    for kk in ("volume_fp", "volume"):
         if c.get(kk) is not None:
             o[kk] = c[kk]
     return o
 
 
-def kalshi_part(series, cap_markets=None):
+def kalshi():
+    allser = []
+    for u in (f"{KB}/series?category=Sports", f"{KB}/series"):
+        try:
+            allser = get(u).get("series", [])
+        except Exception as e:
+            log(f"series falhou {u} {e}")
+        if allser:
+            break
+    log(f"series total {len(allser)}")
+    match = [s for s in allser if any(k in (s.get("ticker") or "").upper() for k in KW)]
+    save("kalshi_series_match.json", [{k: s.get(k) for k in ("ticker", "title", "category", "frequency", "tags")} for s in match])
+    games = [s["ticker"] for s in match if any(w in s["ticker"].upper() for w in ("GAME", "MATCH", "FIGHT"))]
+    log(f"series candidatas {len(match)}; de jogo: {games}")
+    mn = int(D.datetime(2026, 10, 1, tzinfo=D.timezone.utc).timestamp())
+    mx = int(NOW.timestamp())
     mkts = {}
-    mn, mx = int(D0.timestamp()), int(D1.timestamp())
-    for s in series:
+    openc = {}
+    for s in games:
         cur, n = "", 0
         while True:
             u = f"{KB}/markets?series_ticker={s}&status=settled&limit=1000&min_close_ts={mn}&max_close_ts={mx}" + (f"&cursor={cur}" if cur else "")
@@ -167,144 +649,88 @@ def kalshi_part(series, cap_markets=None):
                 log(f"k falhou {s} {e}")
                 break
             for m in j.get("markets", []):
-                mkts[m["ticker"]] = {k: m.get(k) for k in ("ticker", "event_ticker", "title", "yes_sub_title", "no_sub_title", "result", "close_time",
-                                                           "expected_expiration_time", "occurrence_datetime", "open_time", "volume_fp", "volume",
-                                                           "previous_price_dollars", "rules_primary", "settlement_ts", "status")}
+                mkts[m["ticker"]] = {k: m.get(k) for k in ("ticker", "event_ticker", "title", "yes_sub_title", "result", "close_time",
+                                                           "expected_expiration_time", "occurrence_datetime", "volume_fp", "volume", "previous_price_dollars", "status")}
                 mkts[m["ticker"]]["series"] = s
                 n += 1
             cur = j.get("cursor")
             if not cur or not j.get("markets"):
                 break
             time.sleep(0.2)
-        log(f"k {s} {n}")
+        try:
+            ev = get(f"{KB}/events?series_ticker={s}&status=open&limit=200")
+            openc[s] = [{"t": e.get("event_ticker"), "title": e.get("title"), "sub": e.get("sub_title")} for e in ev.get("events", [])]
+        except Exception as e:
+            openc[s] = {"err": str(e)[:60]}
+        log(f"k {s}: liquidados {n}, abertos {len(openc[s]) if isinstance(openc[s], list) else openc[s]}")
     save("kalshi_markets.json", mkts)
+    save("kalshi_open.json", openc)
     by_ev = {}
     for m in mkts.values():
         by_ev.setdefault(m["event_ticker"], []).append(m)
+    per = {}
     cand = {}
-    evlist = sorted(by_ev.items(), key=lambda kv: kv[1][0].get("close_time") or "", reverse=True)
-    k = 0
-    for ev, ms in evlist:
+    evl = list(by_ev.items())
+    random.seed(5)
+    random.shuffle(evl)
+    for ev, ms in evl:
         if left() < 90:
-            log("k sem tempo")
             break
-        ms = sorted(ms, key=lambda m: m["ticker"])
-        two_way = len(ms) == 2
-        for m in (ms[:1] if two_way else ms):
-            if cap_markets and k >= cap_markets:
-                break
-            exp = m.get("expected_expiration_time") or m.get("occurrence_datetime") or m.get("close_time")
-            try:
-                te = int(D.datetime.fromisoformat(exp.replace("Z", "+00:00")).timestamp())
-            except Exception:
-                continue
-            u = f"{KB}/series/{m['series']}/markets/{m['ticker']}/candlesticks?start_ts={te - 66*3600}&end_ts={te}&period_interval=60"
-            try:
-                j = get(u)
-                cand[m["ticker"]] = [trim_candle(c) for c in j.get("candlesticks", [])]
-            except Exception as e:
-                cand[m["ticker"]] = {"err": str(e)[:80]}
-            k += 1
-            time.sleep(0.07)
-            if k % 300 == 0:
-                log(f"cand {k} ({int(time.time()-T0)}s)")
-                save("kalshi_candles.json", cand)
+        s = ms[0]["series"]
+        if per.get(s, 0) >= 350:
+            continue
+        m = sorted(ms, key=lambda m: m["ticker"])[0]
+        exp = m.get("occurrence_datetime") or m.get("expected_expiration_time") or m.get("close_time")
+        try:
+            te = int(D.datetime.fromisoformat(exp.replace("Z", "+00:00")).timestamp())
+        except Exception:
+            continue
+        try:
+            j = get(f"{KB}/series/{s}/markets/{m['ticker']}/candlesticks?start_ts={te - 40*3600}&end_ts={te}&period_interval=60")
+            cand[m["ticker"]] = [trim_candle(c) for c in j.get("candlesticks", [])]
+        except Exception as e:
+            cand[m["ticker"]] = {"err": str(e)[:80]}
+        per[s] = per.get(s, 0) + 1
+        time.sleep(0.07)
     save("kalshi_candles.json", cand)
-    log(f"cand total {k}")
+    log(f"cand {per}")
 
 
-# ------------------------------------------------------------------ POLYMARKET
-GB = "https://gamma-api.polymarket.com"
-
-
-def poly_part(series, three_way):
-    evs = []
-    seen = set()
-    for code, ser in series.items():
-        n = 0
-        for a, b in weeks():
-            a_iso = D.datetime.strptime(a, "%Y%m%d").strftime("%Y-%m-%dT00:00:00Z")
-            b_iso = (D.datetime.strptime(b, "%Y%m%d") + D.timedelta(days=1)).strftime("%Y-%m-%dT00:00:00Z")
-            off = 0
-            while off < 1900:
-                u = f"{GB}/events?series_id={ser}&closed=true&limit=50&offset={off}&end_date_min={a_iso}&end_date_max={b_iso}"
-                try:
-                    page = get(u)
-                except Exception as e:
-                    log(f"p falhou {code} {a} {off} {e}")
-                    break
-                for e in page:
-                    if e["id"] in seen:
-                        continue
-                    seen.add(e["id"])
-                    ms = [{k: m.get(k) for k in ("question", "groupItemTitle", "outcomes", "outcomePrices", "volume", "gameStartTime", "clobTokenIds",
-                                                  "sportsMarketType", "closed", "slug")} for m in e.get("markets", []) if m.get("sportsMarketType") == "moneyline"]
-                    if not ms:
-                        continue
-                    evs.append({"code": code, **{k: e.get(k) for k in ("id", "title", "slug", "startTime", "endDate", "volume", "liquidity", "closed", "score", "seriesSlug")}, "markets": ms})
-                    n += 1
-                if len(page) < 50:
-                    break
-                off += 50
-                time.sleep(0.15)
-        log(f"p {code} {n}")
-    save("poly_events.json", evs)
-    hist = {}
-    k = 0
-    evs.sort(key=lambda e: e.get("startTime") or "", reverse=True)
-    for e in evs:
-        if left() < 90:
-            log("p sem tempo")
-            break
-        ms = e["markets"] if three_way else e["markets"][:1]
-        for m in ms:
-            try:
-                st = str(m.get("gameStartTime") or e.get("startTime")).replace(" ", "T").replace("Z", "+00:00")
-                if st.endswith("+00"):
-                    st += ":00"
-                t0 = int(D.datetime.fromisoformat(st).timestamp())
-                tok = json.loads(m["clobTokenIds"])[0]
-            except Exception:
-                continue
-            if tok in hist:
-                continue
-            try:
-                h = get(f"https://clob.polymarket.com/prices-history?market={tok}&startTs={t0 - 54*3600}&endTs={t0 + 1800}&fidelity=60")
-                hist[tok] = h.get("history", [])
-            except Exception as ex:
-                hist[tok] = {"err": str(ex)[:80]}
-            k += 1
-            time.sleep(0.06)
-            if k % 400 == 0:
-                log(f"hist {k} ({int(time.time()-T0)}s)")
-                save("poly_prices.json", hist)
-    save("poly_prices.json", hist)
-    log(f"hist total {k}")
-
-
-SOC_ESPN = ["eng.1", "eng.2", "esp.1", "esp.2", "ita.1", "ita.2", "ger.1", "ger.2", "fra.1", "fra.2", "ned.1", "por.1",
-            "uefa.champions", "uefa.europa", "uefa.europa.conf", "sco.1", "tur.1", "bel.1"]
-SOC_POLY = {"epl": 10188, "lal": 10193, "sea": 10203, "bun": 10194, "fl1": 10195, "ucl": 10204, "uel": 10209, "col": 10437,
-            "elc": 10355, "es2": 10672, "itsb": 10676, "bl2": 10670, "fr2": 10675, "ere": 10286, "por": 10330, "scop": 10674,
-            "tur": 10292, "bel1": 12351}
-SOC_KAL = ["KXEPLGAME", "KXLALIGAGAME", "KXSERIEAGAME", "KXBUNDESLIGAGAME", "KXLIGUE1GAME", "KXUCLGAME", "KXUELGAME",
-           "KXEFLCHAMPIONSHIPGAME", "KXLALIGA2GAME", "KXSERIEBGAME", "KXBUNDESLIGA2GAME", "KXLIGUE2GAME", "KXEREDIVISIEGAME", "KXLIGAPORTUGALGAME"]
+# ======================================================================= PARTES
+FALL = ("2026-09-01", "2026-12-03")
+POLY_A = {"cbb": ("10470", [("2025-11-01", "2026-04-10"), ("2026-10-25", "2026-12-03")]),
+          "cfb": ("12756", [("2026-09-01", "2026-12-03")]),
+          "ncaahockey": ("12959", [FALL])}
+POLY_B = {"euroleague": ("10371", [("2026-02-14", "2026-06-01"), FALL]), "bkeurocup": ("11884", [FALL]), "bkligend": ("10878", [("2026-01-09", "2026-06-20"), FALL]),
+          "bkcl": ("10879", [FALL]), "bkvtb": ("11465", [FALL]), "bknbl": ("10876", [FALL]),
+          "khl": ("10700", [FALL]), "shl": ("10695", [FALL]), "ahl": ("10699", [FALL]),
+          "hbehfcl": ("12554", [FALL]), "vbcl": ("11929", [FALL]), "vbsuperlega": ("11920", [FALL])}
+POLY_C = {"cs2": ("10310", [FALL]), "lol": ("10311", [FALL]), "dota2": ("10309", [FALL]), "val": ("10369", [FALL]),
+          "pdcdarts": ("12754", [("2026-08-01", "2026-12-03")]), "darts2": ("12755", [("2026-08-01", "2026-12-03")]),
+          "crint": ("10528", [FALL]), "t20": ("10445", [FALL])}
 
 try:
-    if PART == "espn_us":
-        espn_part([("basketball", "nba"), ("hockey", "nhl"), ("football", "nfl"), ("mma", "ufc")])
-    elif PART == "espn_fut":
-        espn_part([("soccer", l) for l in SOC_ESPN])
-    elif PART == "kalshi_us":
-        kalshi_part(["KXNBAGAME", "KXNHLGAME", "KXNFLGAME", "KXUFCFIGHT", "KXATPGAME", "KXWTAGAME"])
-    elif PART == "kalshi_ten":
-        kalshi_part(["KXATPCHALLENGERMATCH", "KXWTACHALLENGERMATCH", "KXATPMATCH", "KXWTAMATCH"], cap_markets=1500)
-    elif PART == "kalshi_fut":
-        kalshi_part(SOC_KAL)
-    elif PART == "poly_us":
-        poly_part({"nba": 10345, "nhl": 10346, "nfl": 12185, "ufc": 38, "atp": 10365, "wta": 10366}, False)
-    elif PART == "poly_fut":
-        poly_part(SOC_POLY, True)
+    if PART == "fontes":
+        fontes()
+    elif PART == "github":
+        github()
+    elif PART == "ncaam_a":
+        ncaam("20241104", "20250407")
+    elif PART == "ncaam_b":
+        ncaam("20251103", "20260406")
+    elif PART == "ncaam_c":
+        bpi()
+        ncaam("20261102", "20261202", future_to="20270316", n_pred=700)
+    elif PART == "euro":
+        euro()
+    elif PART == "poly_a":
+        poly(POLY_A, {"cbb": 1800, "_": 400})
+    elif PART == "poly_b":
+        poly(POLY_B, {"_": 300})
+    elif PART == "poly_c":
+        poly(POLY_C, {"_": 450})
+    elif PART == "kalshi":
+        kalshi()
 finally:
     log(f"fim {PART} {int(time.time()-T0)}s")
     (OUT / "log.txt").write_text("\n".join(LOG))
