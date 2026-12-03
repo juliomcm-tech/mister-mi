@@ -24,8 +24,10 @@ def left():
     return BUDGET - (time.time() - T0)
 
 
-def raw(u, headers=None, method="GET", timeout=30):
+def raw(u, headers=None, method="GET", timeout=30, plain=False):
     h = {"User-Agent": UA, "Accept": "application/json, text/plain, */*", "Origin": ORIGIN, "Referer": ORIGIN + "/"}
+    if plain:
+        h = {"User-Agent": "Mozilla/5.0 (research; MisterMi study)", "Accept": "application/json"}
     if headers:
         h.update(headers)
     req = urllib.request.Request(u, headers=h, method=method)
@@ -46,7 +48,7 @@ def get(u, tries=4, headers=None):
     err = None
     for i in range(tries):
         try:
-            st, hd, body, _ = raw(u, headers)
+            st, hd, body, _ = raw(u, headers, plain=True)
         except Exception as e:
             err = e
             time.sleep(1 + i)
@@ -424,8 +426,7 @@ def euro():
     for comp, seasons in (("E", ("E2023", "E2024", "E2025", "E2026")), ("U", ("U2024", "U2025", "U2026"))):
         for s in seasons:
             j = None
-            for u in (f"https://feeds.incrowdsports.com/provider/euroleague-feeds/v2/competitions/{comp}/seasons/{s}/games",
-                      f"https://api-live.euroleague.net/v2/competitions/{comp}/seasons/{s}/games"):
+            for u in (f"https://api-live.euroleague.net/v2/competitions/{comp}/seasons/{s}/games",):
                 try:
                     j = get(u)
                     break
@@ -522,7 +523,7 @@ def poly(cfg, cap_hist):
             for a_iso, b_iso in weeks(wa, wb):
                 off = 0
                 while off < 2500:
-                    u = f"{GB}/events?series_id={ser}&closed=true&limit=100&offset={off}&end_date_min={a_iso}&end_date_max={b_iso}"
+                    u = f"{GB}/events?series_id={ser}&closed=true&limit=50&offset={off}&end_date_min={a_iso}&end_date_max={b_iso}"
                     try:
                         page = get(u)
                     except Exception as e:
@@ -540,22 +541,22 @@ def poly(cfg, cap_hist):
                         evs.append({"code": code, **{k: e.get(k) for k in ("id", "title", "slug", "startTime", "endDate", "volume", "liquidity", "closed", "score")},
                                     "nmk": len(allm), "smt": sorted({x.get("sportsMarketType") or "" for x in allm}), "m": keep})
                         n += 1
-                    if len(page) < 100:
+                    if len(page) < 50:
                         break
-                    off += 100
+                    off += 50
                     time.sleep(0.12)
         try:
             up = []
             off = 0
             while off < 1000:
-                page = get(f"{GB}/events?series_id={ser}&closed=false&active=true&limit=100&offset={off}")
+                page = get(f"{GB}/events?series_id={ser}&closed=false&active=true&limit=50&offset={off}")
                 for e in page:
                     m = pick_market(e.get("markets", []))
                     up.append({"title": e.get("title"), "startTime": e.get("startTime"), "volume": e.get("volume"), "liquidity": e.get("liquidity"),
                                "price": m.get("outcomePrices") if m else None, "outcomes": m.get("outcomes") if m else None})
-                if len(page) < 100:
+                if len(page) < 50:
                     break
-                off += 100
+                off += 50
             upcoming[code] = up
         except Exception as e:
             upcoming[code] = {"err": str(e)[:80]}
@@ -696,6 +697,49 @@ def kalshi():
     log(f"cand {per}")
 
 
+def extra():
+    TD = "https://www.thesportsdb.com/api/v1/json/123"
+    probe("tsdb_leagues_darts", f"{TD}/search_all_leagues.php?s=Darts", keep=4000)
+    for d in ("2025-12-15", "2025-12-20", "2025-12-29", "2026-01-03", "2026-02-05", "2026-12-11"):
+        probe(f"tsdb_darts_{d}", f"{TD}/eventsday.php?d={d}&s=Darts", keep=3000)
+    probe("tsdb_leagues_esports", f"{TD}/search_all_leagues.php?s=ESports", keep=3000)
+    probe("tsdb_esports_2026-11-20", f"{TD}/eventsday.php?d=2026-11-20&s=ESports", keep=2000)
+    probe("tsdb_euroleague_season", f"{TD}/eventsseason.php?id=4546&s=2025-2026", keep=1500)
+    # iddaa (Turquia): que desportos e competições tem, com odds e CORS
+    I = "https://sportsbookv2.iddaa.com/sportsbook"
+    for path in ("sports", "competitions"):
+        j = probe(f"iddaa_{path}", f"{I}/{path}", keep=3000)
+        if isinstance(j, dict):
+            save(f"iddaa_{path}.json", j)
+    cnt = {}
+    for st in range(1, 40):
+        try:
+            st_, hd, body, _ = raw(f"{I}/events?st={st}&type=0&version=0")
+            j = json.loads(body)
+            evs = (j.get("data") or {}).get("events") or []
+            cnt[st] = {"n": len(evs), "acao": {k.lower(): v for k, v in hd.items()}.get("access-control-allow-origin"),
+                       "sample": [(e.get("hn"), e.get("an"), e.get("ci")) for e in evs[:6]], "ci": sorted({e.get("ci") for e in evs if e.get("ci")})[:80]}
+        except Exception as e:
+            cnt[st] = {"err": str(e)[:60]}
+        time.sleep(0.3)
+    save("iddaa_by_sport.json", cnt)
+    log("iddaa " + str({k: v.get("n") for k, v in cnt.items()}))
+    # Polymarket/Kalshi com cabeçalhos de browser (CORS) vs simples
+    for nm, u in (("gamma_l100", "https://gamma-api.polymarket.com/events?series_id=10470&closed=true&limit=100"),
+                  ("gamma_l50", "https://gamma-api.polymarket.com/events?series_id=10470&closed=true&limit=50"),
+                  ("kalshi_series_browser", "https://api.elections.kalshi.com/trade-api/v2/series?category=Sports"),
+                  ("kalshi_ncaamb_browser", "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXNCAAMBGAME&status=open&limit=5")):
+        probe(nm, u, keep=300)
+    for nm, u in (("kalshi_series_plain", "https://api.elections.kalshi.com/trade-api/v2/series?category=Sports"),):
+        st, hd, body, _ = raw(u, plain=True)
+        PROBES.append({"name": nm, "url": u, "status": st, "bytes": len(body), "acao": {k.lower(): v for k, v in hd.items()}.get("access-control-allow-origin")})
+        log(f"{nm}: {st}")
+    probe("pdc_fixtures", "https://www.pdc.tv/fixtures-results", keep=1500, grep=["world championship", "fixture", "result"])
+    probe("dartsdatabase_results", "https://www.dartsdatabase.co.uk/EventResults.aspx", keep=600)
+    probe("mastercaller_wc", "https://mastercaller.com/tournaments/pdc-world-darts-championship/2026", keep=600)
+    save("probes_extra.json", PROBES)
+
+
 # ======================================================================= PARTES
 FALL = ("2026-09-01", "2026-12-03")
 POLY_A = {"cbb": ("10470", [("2025-11-01", "2026-04-10"), ("2026-10-25", "2026-12-03")]),
@@ -731,6 +775,8 @@ try:
         poly(POLY_C, {"_": 450})
     elif PART == "kalshi":
         kalshi()
+    elif PART == "extra":
+        extra()
 finally:
     log(f"fim {PART} {int(time.time()-T0)}s")
     (OUT / "log.txt").write_text("\n".join(LOG))
