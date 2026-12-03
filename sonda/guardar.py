@@ -513,6 +513,9 @@ def weeks(a, b):
         d = n
 
 
+THREE = set()
+
+
 def poly(cfg, cap_hist):
     evs = []
     seen = set()
@@ -537,9 +540,11 @@ def poly(cfg, cap_hist):
                         m = pick_market(allm)
                         if not m:
                             continue
-                        keep = {k: m.get(k) for k in ("question", "outcomes", "outcomePrices", "volume", "gameStartTime", "clobTokenIds", "sportsMarketType", "closed", "umaResolutionStatus")}
+                        KK = ("question", "groupItemTitle", "outcomes", "outcomePrices", "volume", "gameStartTime", "clobTokenIds", "sportsMarketType", "closed", "umaResolutionStatus")
+                        keep = {k: m.get(k) for k in KK}
+                        extra_m = [{k: x.get(k) for k in KK} for x in allm if x.get("sportsMarketType") == "moneyline"] if code in THREE else []
                         evs.append({"code": code, **{k: e.get(k) for k in ("id", "title", "slug", "startTime", "endDate", "volume", "liquidity", "closed", "score")},
-                                    "nmk": len(allm), "smt": sorted({x.get("sportsMarketType") or "" for x in allm}), "m": keep})
+                                    "nmk": len(allm), "smt": sorted({x.get("sportsMarketType") or "" for x in allm}), "m": keep, "ms": extra_m})
                         n += 1
                     if len(page) < 50:
                         break
@@ -580,20 +585,21 @@ def poly(cfg, cap_hist):
         if left() < 90:
             log("p sem tempo")
             break
-        m = e["m"]
-        try:
-            st = str(m.get("gameStartTime") or e.get("startTime")).replace(" ", "T").replace("Z", "+00:00")
-            if st.endswith("+00"):
-                st += ":00"
-            t0 = int(D.datetime.fromisoformat(st).timestamp())
-            tok = json.loads(m["clobTokenIds"])[0]
-        except Exception:
-            continue
-        try:
-            h = get(f"https://clob.polymarket.com/prices-history?market={tok}&startTs={t0 - 30*3600}&endTs={t0 + 1800}&fidelity=30")
-            hist[tok] = h.get("history", [])
-        except Exception as ex:
-            hist[tok] = {"err": str(ex)[:80]}
+        for m in (e.get("ms") or [e["m"]]):
+            try:
+                st = str(m.get("gameStartTime") or e.get("startTime")).replace(" ", "T").replace("Z", "+00:00")
+                if st.endswith("+00"):
+                    st += ":00"
+                t0 = int(D.datetime.fromisoformat(st).timestamp())
+                tok = json.loads(m["clobTokenIds"])[0]
+            except Exception:
+                continue
+            try:
+                h = get(f"https://clob.polymarket.com/prices-history?market={tok}&startTs={t0 - 30*3600}&endTs={t0 + 1800}&fidelity=30")
+                hist[tok] = h.get("history", [])
+            except Exception as ex:
+                hist[tok] = {"err": str(ex)[:80]}
+            time.sleep(0.04)
         k += 1
         time.sleep(0.05)
         if k % 400 == 0:
@@ -622,7 +628,7 @@ def trim_candle(c):
     return o
 
 
-def kalshi():
+def kalshi(KW=KW):
     allser = []
     for u in (f"{KB}/series?category=Sports", f"{KB}/series"):
         try:
@@ -740,6 +746,195 @@ def extra():
     save("probes_extra.json", PROBES)
 
 
+# ======================================================================= RONDA 2 (o que a Betano tem)
+BE = "https://www.betexplorer.com"
+BE_LEAGUES = {
+    "basketball": [("spain", "acb"), ("germany", "bbl"), ("europe", "euroleague"), ("europe", "eurocup")],
+    "handball": [("spain", "liga-asobal"), ("germany", "bundesliga"), ("france", "starligue"), ("denmark", "herreligaen"),
+                 ("norway", "eliteserien-women"), ("slovenia", "1-nlb-liga"), ("serbia", "superliga"), ("europe", "ehf-champions-league"),
+                 ("europe", "european-championship")],
+    "rugby-union": [("france", "top-14"), ("england", "premiership-rugby"), ("world", "united-rugby-championship"), ("europe", "champions-cup")],
+    "snooker": [],
+}
+
+
+def be_fetch(path, name):
+    import gzip
+    try:
+        st, hd, body, _ = raw(BE + path, headers={"Accept": "text/html", "Accept-Language": "en"})
+    except Exception as e:
+        log(f"be {path} ERRO {e}")
+        return None, ""
+    if st == 200:
+        (OUT / (name + ".html.gz")).write_bytes(gzip.compress(body))
+    txt = body.decode("utf-8", "replace")
+    log(f"be {path}: {st} {len(body)}B odds={txt.count('data-odd')} acao={ {k.lower(): v for k, v in hd.items()}.get('access-control-allow-origin')}")
+    time.sleep(1.5)
+    return st, txt
+
+
+def r2_betexp():
+    import re
+    idx = {}
+    for sport, L in BE_LEAGUES.items():
+        countries = sorted({c for c, _ in L}) + (["world"] if sport == "snooker" else [])
+        for c in countries:
+            st, txt = be_fetch(f"/{sport}/{c}/", f"idx_{sport}_{c}")
+            idx[f"{sport}/{c}"] = sorted(set(re.findall(rf'href="/{sport}/{c}/([a-z0-9-]+)/"', txt)))[:200]
+        for c, lg in L:
+            for suf in ("", "-2025-2026", "-2024-2025"):
+                if left() < 200:
+                    break
+                st, txt = be_fetch(f"/{sport}/{c}/{lg}{suf}/results/", f"res_{sport}_{c}_{lg}{suf}")
+                if st != 200 and suf == "":
+                    # tentar descobrir o slug pelo índice do país
+                    cand = [x for x in idx.get(f"{sport}/{c}", []) if lg.split("-")[0] in x and not re.search(r"\d{4}", x)]
+                    if cand:
+                        lg2 = cand[0]
+                        log(f"slug alternativo {lg} -> {lg2}")
+                        be_fetch(f"/{sport}/{c}/{lg2}/results/", f"res_{sport}_{c}_{lg2}")
+                        for s2 in ("-2025-2026", "-2024-2025"):
+                            be_fetch(f"/{sport}/{c}/{lg2}{s2}/results/", f"res_{sport}_{c}_{lg2}{s2}")
+                        break
+    # snooker: torneios grandes (as páginas de torneio)
+    sn = [x for x in idx.get("snooker/world", []) if any(w in x for w in ("uk-championship", "world-championship", "masters", "german-masters", "welsh-open", "world-grand-prix", "scottish-open", "english-open", "northern-ireland", "players-championship", "shoot-out", "international-championship", "british-open", "wuhan", "saudi", "tour-championship", "world-open", "championship-league"))]
+    log(f"snooker torneios no índice: {sn[:40]}")
+    for t in sn[:24]:
+        if left() < 120:
+            break
+        be_fetch(f"/snooker/world/{t}/results/", f"res_snooker_world_{t}")
+    save("be_index.json", idx)
+    probe("oddsportal_acb", "https://www.oddsportal.com/basketball/spain/acb/results/", keep=400)
+    save("probes_be.json", PROBES)
+
+
+def r2_fontes():
+    TD = "https://www.thesportsdb.com/api/v1/json/123"
+    want = {"Basketball": ("acb", "endesa", "bbl", "german", "eurocup", "euroleague"),
+            "Handball": ("asobal", "bundesliga", "starligue", "lnh", "denmark", "herre", "norw", "slovenia", "serbia", "ehf", "european"),
+            "Rugby": ("top 14", "premiership", "united rugby", "urc", "champions cup", "european rugby"),
+            "Snooker": ("snooker", "world", "uk", "masters")}
+    found = {}
+    for sp, keys in want.items():
+        j = probe(f"tsdb_leagues_{sp}", f"{TD}/search_all_leagues.php?s={sp}", keep=500)
+        L = (j or {}).get("countries") or [] if isinstance(j, dict) else []
+        for lg in L:
+            nm = (lg.get("strLeague") or "") + " " + (lg.get("strLeagueAlternate") or "")
+            if any(k in nm.lower() for k in keys):
+                found[lg["idLeague"]] = {"sport": sp, "name": lg.get("strLeague"), "country": lg.get("strCountry"), "season": lg.get("strCurrentSeason")}
+    save("tsdb_found.json", found)
+    res = {}
+    for lid, info in list(found.items())[:40]:
+        for nm, u in (("past", f"{TD}/eventspastleague.php?id={lid}"), ("next", f"{TD}/eventsnextleague.php?id={lid}"),
+                      ("season", f"{TD}/eventsseason.php?id={lid}&s=2025-2026")):
+            try:
+                st, hd, body, _ = raw(u)
+                j = json.loads(body) if st == 200 else {}
+                ev = (j.get("events") or j.get("results") or []) if isinstance(j, dict) else []
+                res[f"{lid}:{nm}"] = {"st": st, "n": len(ev), "sample": [(e.get("dateEvent"), e.get("strEvent"), e.get("intHomeScore"), e.get("intAwayScore")) for e in ev[:3]]}
+            except Exception as e:
+                res[f"{lid}:{nm}"] = {"err": str(e)[:60]}
+            time.sleep(0.6)
+    save("tsdb_events.json", res)
+    log(f"tsdb ligas: {len(found)}")
+    # snooker.org (pede cabeçalho X-Requested-By)
+    probe("snookerorg_noheader", "https://api.snooker.org/?t=5&s=2026", keep=300)
+    probe("snookerorg_header", "https://api.snooker.org/?t=5&s=2026", headers={"X-Requested-By": "MisterProbe"}, keep=600)
+    probe("snookerorg_preflight", "https://api.snooker.org/?t=5&s=2026", method="OPTIONS",
+          headers={"Access-Control-Request-Method": "GET", "Access-Control-Request-Headers": "x-requested-by"}, keep=200)
+    probe("cuetracker", "https://cuetracker.net/", keep=300)
+    probe("snookerorg_web", "https://www.snooker.org/res/index.asp?template=22&season=2026", keep=300)
+    probe("wst_web", "https://www.wst.tv/", keep=300)
+    # ESPN rugby
+    C = "https://sports.core.api.espn.com/v2/sports/rugby"
+    j = probe("espn_rugby_leagues", f"{C}/leagues?limit=200", keep=200)
+    lids = []
+    for it in (j or {}).get("items", []) if isinstance(j, dict) else []:
+        try:
+            lids.append(it["$ref"].split("/leagues/")[1].split("?")[0])
+        except Exception:
+            pass
+    names = {}
+    for lid in lids[:60]:
+        try:
+            names[lid] = get(f"{C}/leagues/{lid}", tries=2).get("name")
+        except Exception as e:
+            names[lid] = str(e)[:40]
+        time.sleep(0.1)
+    save("espn_rugby_leagues.json", names)
+    log(f"espn rugby: {names}")
+    rug = {}
+    for lid, nm in names.items():
+        if not isinstance(nm, str) or not any(k in nm.lower() for k in ("top 14", "premiership", "united rugby", "champions cup", "challenge cup", "six nations", "pro14")):
+            continue
+        evs = {}
+        for rng in ("20241201-20250331", "20251201-20260331", "20260901-20261203", "20261204-20270331"):
+            try:
+                sb = get(f"https://site.api.espn.com/apis/site/v2/sports/rugby/{lid}/scoreboard?dates={rng}&limit=500")
+                for ev in sb.get("events", []):
+                    c = ev["competitions"][0]
+                    cs = [(t.get("homeAway"), (t.get("team") or {}).get("displayName"), t.get("score"), t.get("winner")) for t in c.get("competitors", [])]
+                    evs[ev["id"]] = {"date": ev.get("date"), "rng": rng, "done": ((c.get("status") or {}).get("type") or {}).get("completed"), "cs": cs, "odds": strip(c.get("odds")) if c.get("odds") else None}
+            except Exception as e:
+                log(f"rugby {lid} {rng} {e}")
+            time.sleep(0.2)
+        done = [k for k, v in evs.items() if v["done"]]
+        co = {}
+        random.seed(1)
+        for k in random.sample(done, min(len(done), 150)):
+            co[k] = core_odds_sport("rugby", lid, k)
+            time.sleep(0.05)
+        rug[lid] = {"name": nm, "events": evs, "core_odds": co}
+        log(f"rugby {nm}: {len(evs)} jogos, {len(done)} acabados, odds {sum(1 for v in co.values() if v.get('items'))}/{len(co)}")
+    save("espn_rugby.json", rug)
+    # andebol: fontes oficiais / outras
+    probe("ehf_cl_web", "https://ehfcl.eurohandball.com/men/2026-27/matches/", keep=300)
+    probe("hbl_web", "https://www.liquimoly-hbl.de/de/s/spielplan/", keep=300)
+    probe("handball_net", "https://www.handball.net/", keep=300)
+    probe("asobal_web", "https://asobal.es/", keep=300)
+    probe("lnh_web", "https://www.lnh.fr/liquimoly-starligue/calendrier", keep=300)
+    # basquetebol: ACB e BBL
+    probe("acb_resultados", "https://www.acb.com/resultados-clasificacion/ver", keep=300)
+    probe("bbl_web", "https://www.easycredit-bbl.de/spielplan", keep=300)
+    probe("bbl_api_guess", "https://api.basketball-bundesliga.de/games?season=2026", keep=300)
+    # iddaa: andebol (6), snooker (19), procura de râguebi
+    I = "https://sportsbookv2.iddaa.com/sportsbook"
+    cnt = {}
+    for st in (6, 19, 12, 13, 14, 15, 17, 18, 20, 21, 22, 24, 25, 26, 27, 28, 29, 30):
+        try:
+            st_, hd, body, _ = raw(f"{I}/events?st={st}&type=0&version=0")
+            evs = ((json.loads(body).get("data") or {}).get("events") or [])
+            cnt[st] = {"n": len(evs), "sample": [(e.get("hn"), e.get("an"), e.get("ci")) for e in evs[:5]],
+                       "odds_sample": [[(m.get("t"), m.get("st"), [o.get("odd") for o in m.get("o", [])]) for m in e.get("m", [])[:3]] for e in evs[:3]]}
+        except Exception as e:
+            cnt[st] = {"err": str(e)[:60]}
+        time.sleep(0.3)
+    save("iddaa_r2.json", cnt)
+    save("probes_r2.json", PROBES)
+
+
+def core_odds_sport(sport, league, eid):
+    u = f"https://sports.core.api.espn.com/v2/sports/{sport}/leagues/{league}/events/{eid}/competitions/{eid}/odds?limit=50"
+    try:
+        j = get(u, tries=2)
+    except Exception as e:
+        return {"err": str(e)[:60]}
+    return {"items": [{k: strip(it).get(k) for k in ("provider", "details", "spread", "overUnder", "homeTeamOdds", "awayTeamOdds", "drawOdds", "moneyline")} for it in j.get("items", [])]}
+
+
+HB = ("12554", "12555", "12556", "12557", "12558", "12559", "12560", "12561", "12562")
+POLY_R2 = {"bkbbl": ("11466", [("2026-04-01", "2026-12-03")]),
+           "hbehfcl": ("12554", [("2026-08-15", "2026-12-03")]), "hbhandbold": ("12555", [("2026-08-15", "2026-12-03")]),
+           "hblnh": ("12556", [("2026-08-15", "2026-12-03")]), "hbbundesliga": ("12557", [("2026-08-15", "2026-12-03")]),
+           "hbnbi": ("12558", [("2026-08-15", "2026-12-03")]), "hbeliteserien": ("12559", [("2026-08-15", "2026-12-03")]),
+           "hbsuperliga": ("12560", [("2026-08-15", "2026-12-03")]), "hbasobal": ("12561", [("2026-08-15", "2026-12-03")]),
+           "hbhandboll": ("12562", [("2026-08-15", "2026-12-03")]),
+           "rutopft": ("10841", [("2026-01-05", "2026-12-03")]), "ruprem": ("10840", [("2026-01-05", "2026-12-03")]),
+           "ruurc": ("10881", [("2026-01-10", "2026-12-03")]), "rueuchamp": ("10882", [("2026-01-10", "2026-12-03")]),
+           "rueuchall": ("12570", [("2026-08-08", "2026-12-03")]), "ruprod2": ("12571", [("2026-08-08", "2026-12-03")])}
+KW2 = ("HANDBALL", "HBL", "EHF", "RUGBY", "TOP14", "PREMIERSHIP", "URC", "SNOOKER", "BBLGAME", "ACBGAME", "SIXNATIONS")
+
+
 # ======================================================================= PARTES
 FALL = ("2026-09-01", "2026-12-03")
 POLY_A = {"cbb": ("10470", [("2025-11-01", "2026-04-10"), ("2026-10-25", "2026-12-03")]),
@@ -777,6 +972,15 @@ try:
         kalshi()
     elif PART == "extra":
         extra()
+    elif PART == "r2_fontes":
+        r2_fontes()
+    elif PART == "r2_betexp":
+        r2_betexp()
+    elif PART == "r2_poly":
+        THREE.update(k for k in POLY_R2 if k.startswith(("hb", "ru")))
+        poly(POLY_R2, {"_": 400})
+    elif PART == "r2_kalshi":
+        kalshi(KW2)
 finally:
     log(f"fim {PART} {int(time.time()-T0)}s")
     (OUT / "log.txt").write_text("\n".join(LOG))
