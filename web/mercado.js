@@ -14,7 +14,7 @@ const fmt = (d, o) => new Intl.DateTimeFormat('pt-PT', { timeZone: 'Europe/Lisbo
 const dayKey = d => fmt(d, { year: 'numeric', month: '2-digit', day: '2-digit' });
 const when = iso => { const d = new Date(iso), t = new Date(), m = new Date(Date.now() + 864e5); const day = dayKey(d) === dayKey(t) ? 'hoje' : dayKey(d) === dayKey(m) ? 'amanhã' : fmt(d, { weekday: 'short', day: '2-digit', month: '2-digit' }); return `${day} · ${fmt(d, { hour: '2-digit', minute: '2-digit' })}`; };
 
-let DATA = null, ERR = '', VIEW = (location.hash || '#hoje').slice(1), DAY = 'hoje', SPORT_F = 'all';
+let DATA = null, ERR = '', VIEW = (location.hash || '#hoje').slice(1), DAY = null, SPORT_F = 'all';
 
 async function load() {
   ERR = '';
@@ -43,6 +43,7 @@ function vHoje() {
   if (!DATA) return '';
   const tomorrow = dayKey(new Date(Date.now() + 864e5)), today = dayKey(new Date());
   const all = DATA.picks || [], days = { hoje: all.filter(p => dayKey(new Date(p.start)) === today), amanha: all.filter(p => dayKey(new Date(p.start)) === tomorrow) };
+  if (!DAY) DAY = !days.hoje.length && days.amanha.length ? 'amanha' : 'hoje';   // à noite, se hoje já não há nada, abre em amanhã
   const L = days[DAY].filter(p => SPORT_F === 'all' || p.sport === SPORT_F);
   const sports = [...new Set(days[DAY].map(p => p.sport))];
   const S = DATA.stats?.all;
@@ -93,7 +94,7 @@ function vSobre() {
 function render() {
   document.querySelectorAll('.tabs button').forEach(b => b.classList.toggle('on', b.dataset.v === VIEW));
   let h = '';
-  if (ERR && !DATA) h = `<div class="empty">${esc(ERR)}</div>`;
+  if (ERR && !DATA) h = VIEW === 'sobre' ? vSobre() : `<div class="empty">${esc(ERR)}</div>`;
   else if (!DATA) h = '<div class="empty">A carregar…</div>';
   else {
     const old = ageH() > MAX_AGE_H;
@@ -111,6 +112,7 @@ document.addEventListener('click', e => {
   else if (t.id === 'reload') load();
 });
 if (!['hoje', 'dinheiro', 'resultados', 'sobre'].includes(VIEW)) VIEW = 'hoje';
+addEventListener('hashchange', () => { const v = location.hash.slice(1); if (['hoje', 'dinheiro', 'resultados', 'sobre'].includes(v) && v !== VIEW) { VIEW = v; render(); } });
 initPWA({ onOffline: off => { if (!off) load(); } });
 load();
 setInterval(() => { if (document.visibilityState === 'visible') load(); }, 10 * 60e3);
