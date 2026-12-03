@@ -991,6 +991,58 @@ def r3_betexp():
     save("be_index2.json", got)
 
 
+def r3_rugby():
+    L = {"267979": "Gallagher Prem", "270557": "URC", "270559": "Top 14", "271937": "Champions Cup", "272073": "Challenge Cup", "180659": "Six Nations"}
+    months = [f"{y}{m:02d}" for y, ms in ((2024, range(9, 13)), (2025, range(1, 13)), (2026, range(1, 13)), (2027, range(1, 4))) for m in ms]
+    rug = {}
+    for lid, nm in L.items():
+        evs = {}
+        for ym in months:
+            try:
+                sb = get(f"https://site.api.espn.com/apis/site/v2/sports/rugby/{lid}/scoreboard?dates={ym}&limit=500")
+                for ev in sb.get("events", []):
+                    c = ev["competitions"][0]
+                    cs = [(t.get("homeAway"), (t.get("team") or {}).get("displayName"), t.get("score"), t.get("winner")) for t in c.get("competitors", [])]
+                    evs[ev["id"]] = {"date": ev.get("date"), "done": ((c.get("status") or {}).get("type") or {}).get("completed"), "cs": cs, "odds": strip(c.get("odds")) if c.get("odds") else None}
+            except Exception as e:
+                log(f"rugby {lid} {ym} {e}")
+            time.sleep(0.15)
+        rug[lid] = {"name": nm, "events": evs}
+        log(f"rugby {nm}: {len(evs)} jogos, acabados {sum(1 for v in evs.values() if v['done'])}, com odds no scoreboard {sum(1 for v in evs.values() if v['odds'])}")
+    save("espn_rugby_events.json", rug)
+    co = {}
+    for lid, R in rug.items():
+        done = [k for k, v in R["events"].items() if v["done"]]
+        for k in done:
+            if left() < 200:
+                break
+            co[f"{lid}:{k}"] = core_odds_sport("rugby", lid, k)
+            time.sleep(0.04)
+        log(f"odds {R['name']}: {sum(1 for kk, v in co.items() if kk.startswith(lid + ':') and v.get('items'))}/{len(done)}")
+        save("espn_rugby_odds.json", co)
+    save("espn_rugby_odds.json", co)
+    # snooker: repositório snooker-elo (dados diários no GitHub)
+    H = {"Accept": "application/vnd.github+json"}
+    if os.environ.get("GH_TOKEN"):
+        H["Authorization"] = "Bearer " + os.environ["GH_TOKEN"]
+    try:
+        t = get("https://api.github.com/repos/Nathan-S2306/snooker-elo/git/trees/main?recursive=1", headers=H)
+        files = [(x["path"], x.get("size")) for x in t.get("tree", []) if x["type"] == "blob"]
+        save("snooker_elo_tree.json", files)
+        log(f"snooker-elo: {len(files)} ficheiros")
+        for pth, sz in files:
+            if pth.endswith((".csv", ".json")) and (sz or 0) < 30_000_000 and any(w in pth for w in ("match", "result", "pred", "eval", "rating", "docs/data")):
+                st, hd, body, _ = raw("https://raw.githubusercontent.com/Nathan-S2306/snooker-elo/main/" + urllib.parse.quote(pth))
+                if st == 200:
+                    (OUT / ("snk_" + pth.replace("/", "__"))).write_bytes(body)
+                    log(f"  guardado {pth} {len(body)}B acao={ {k.lower(): v for k, v in hd.items()}.get('access-control-allow-origin')}")
+    except Exception as e:
+        log(f"snooker-elo falhou {e}")
+    probe("snookerorg_header2", "https://api.snooker.org/?t=5&s=2026", headers={"X-Requested-By": "MisterProbe"}, keep=600)
+    probe("tsdb_snooker_day", "https://www.thesportsdb.com/api/v1/json/123/eventsday.php?d=2026-11-29&s=Snooker", keep=1500)
+    save("probes_r3.json", PROBES)
+
+
 # ======================================================================= PARTES
 FALL = ("2026-09-01", "2026-12-03")
 POLY_A = {"cbb": ("10470", [("2025-11-01", "2026-04-10"), ("2026-10-25", "2026-12-03")]),
@@ -1028,6 +1080,8 @@ try:
         kalshi()
     elif PART == "extra":
         extra()
+    elif PART == "r3_rugby":
+        r3_rugby()
     elif PART == "r3_betexp":
         r3_betexp()
     elif PART == "r2_fontes":
