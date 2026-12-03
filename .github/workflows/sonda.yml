@@ -6,13 +6,24 @@ on:
 permissions:
   contents: write
 jobs:
+  partes:
+    runs-on: ubuntu-latest
+    outputs:
+      lista: ${{ steps.p.outputs.lista }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: sonda
+      - id: p
+        run: echo "lista=$(python3 -c 'import json;print(json.dumps(open("sonda/partes.txt").read().split()))')" >> $GITHUB_OUTPUT
   recolha:
+    needs: partes
     runs-on: ubuntu-latest
     timeout-minutes: 40
     strategy:
       fail-fast: false
       matrix:
-        parte: [espn_us, espn_fut, kalshi_us, kalshi_fut, poly_us, poly_fut]
+        parte: ${{ fromJSON(needs.partes.outputs.lista) }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -31,6 +42,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: sonda-sinal
       - uses: actions/download-artifact@v4
         with:
           path: tmp_art
@@ -40,4 +53,4 @@ jobs:
           cd amostras/sinal && for f in */*.json; do if [ $(stat -c %s "$f") -gt 40000000 ]; then gzip -f "$f"; fi; done; cd ../..
           du -sh amostras/sinal/*
           git config user.name sonda; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add amostras/sinal && git commit -qm "amostras sinal" && git push -q origin HEAD:sonda-sinal
+          git add amostras/sinal && git commit -qm "amostras sinal" && (git push -q origin HEAD:sonda-sinal || (git pull -q --rebase origin sonda-sinal && git push -q origin HEAD:sonda-sinal))

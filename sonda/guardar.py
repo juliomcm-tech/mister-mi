@@ -64,6 +64,13 @@ def weeks():
         d = e + D.timedelta(days=1)
 
 
+def days():
+    d = D0
+    while d < D1:
+        yield d.strftime("%Y%m%d")
+        d += D.timedelta(days=1)
+
+
 KEEPKEY = ("Result", "Money", "Win", "Match", "Draw", "Home", "Away")
 
 
@@ -89,8 +96,8 @@ def espn_part(leagues):
     evs = {}
     for sport, league in leagues:
         n = 0
-        for a, b in weeks():
-            u = f"https://site.api.espn.com/apis/site/v2/sports/{sport}/{league}/scoreboard?dates={a}-{b}&limit=1000"
+        for a in days():
+            u = f"https://site.api.espn.com/apis/site/v2/sports/{sport}/{league}/scoreboard?dates={a}" + ("&limit=200" if sport != "mma" else "")
             try:
                 j = get(u)
             except Exception as e:
@@ -109,7 +116,7 @@ def espn_part(leagues):
                                   "cs": cs, "sbodds": strip(c.get("odds")) if c.get("odds") else None})
                 evs[f"{league}:{ev['id']}"] = {"sport": sport, "league": league, "id": ev["id"], "name": ev.get("name"), "date": ev.get("date"), "comps": comps}
                 n += 1
-            time.sleep(0.15)
+            time.sleep(0.05)
         log(f"sb {league} {n}")
     save("espn_events.json", evs)
     odds = {}
@@ -290,6 +297,8 @@ try:
         espn_part([("soccer", l) for l in SOC_ESPN])
     elif PART == "kalshi_us":
         kalshi_part(["KXNBAGAME", "KXNHLGAME", "KXNFLGAME", "KXUFCFIGHT", "KXATPGAME", "KXWTAGAME"])
+    elif PART == "kalshi_ten":
+        kalshi_part(["KXATPCHALLENGERMATCH", "KXWTACHALLENGERMATCH", "KXATPMATCH", "KXWTAMATCH"], cap_markets=1500)
     elif PART == "kalshi_fut":
         kalshi_part(SOC_KAL)
     elif PART == "poly_us":
