@@ -112,7 +112,8 @@ def normalize_game(main: dict, extra: list[dict], code: str) -> dict | None:
             break
     start = start or (_utc(main["startTime"]) if main.get("startTime") else None)
     game = {"id": str(main.get("id")), "sport": sport, "league": code, "title": main.get("title"), "teams": list(teams),
-            "start": start, "volume": round(_num(main.get("volume")) or 0), "ml": {}, "spreads": [], "totals": [], "btts": None}
+            "start": start, "volume": round(_num(main.get("volume")) or 0), "ml": {}, "spreads": [], "totals": [], "btts": None,
+            "codes": [c for c in str(main.get("slug") or "").split("-")[1:3] if c and not c.isdigit()]}   # «nba-min-lac-…» → min, lac
     ml_yes = {}
     for m in main.get("markets", []) + [x for e in extra for x in e.get("markets", [])]:
         kind = m.get("sportsMarketType") or ""
@@ -228,6 +229,8 @@ def update_log(old: dict, snap: dict, now: datetime, keep_days: int = 45) -> dic
             continue
         cur = games.get(g["id"]) or {"teams": g["teams"], "sport": g["sport"], "league": g["league"], "start": g["start"], "first": None}
         slim = {"ml": g["ml"], "totals": g["totals"], "spreads": g["spreads"][:12], "btts": g["btts"], "volume": g["volume"], "at": stamp}
+        if g.get("kalshi"):
+            slim["kalshi"] = g["kalshi"]
         cur["first"] = cur.get("first") or slim
         cur["last"] = slim
         cur["start"] = g["start"]

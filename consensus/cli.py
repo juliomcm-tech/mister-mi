@@ -27,6 +27,14 @@ def main():
         poly = collect_polymarket(now)
     except Exception as exc:
         poly = {"updated_at": now.isoformat(), "status": "error", "games": [], "log": [type(exc).__name__]}
+    # Kalshi: segunda opinião sobre os mesmos jogos; se falhar, o Polymarket segue sozinho
+    try:
+        from .kalshi import collect_kalshi, attach_kalshi
+        kal = collect_kalshi(now)
+        poly["kalshi"] = {"status": kal["status"], "events": len(kal["events"]), "matched": attach_kalshi(poly, kal),
+                          "series_failed": kal["series_failed"], "log": kal["log"][:10]}
+    except Exception as exc:
+        poly["kalshi"] = {"status": "error", "events": 0, "matched": 0, "log": [type(exc).__name__]}
     try:
         old_log = load_json("web/data/polymarket_log.json", {"games": {}})
         Path("web/data/polymarket_log.json").write_text(json.dumps(update_log(old_log, poly, now), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
