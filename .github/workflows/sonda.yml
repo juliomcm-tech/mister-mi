@@ -1,17 +1,43 @@
-name: sonda de fontes (temporária)
+name: sonda do sinal (temporária)
 on:
   push:
-    branches: [sonda-fontes]
+    branches: [sonda-sinal]
     paths: ['sonda/**', '.github/workflows/sonda.yml']
 permissions:
   contents: write
 jobs:
-  sonda:
+  recolha:
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [espn_us, espn_fut, kalshi_us, kalshi_fut, poly_us, poly_fut]
     steps:
       - uses: actions/checkout@v4
-      - run: python3 sonda/guardar.py
+        with:
+          sparse-checkout: sonda
+      - run: python3 sonda/guardar.py ${{ matrix.parte }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sinal-${{ matrix.parte }}
+          path: amostras/sinal/${{ matrix.parte }}
+          retention-days: 3
+  juntar:
+    needs: recolha
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: tmp_art
       - run: |
+          mkdir -p amostras/sinal
+          for d in tmp_art/sinal-*; do p=${d#tmp_art/sinal-}; rm -rf amostras/sinal/$p; mv "$d" amostras/sinal/$p; done
+          cd amostras/sinal && for f in */*.json; do if [ $(stat -c %s "$f") -gt 40000000 ]; then gzip -f "$f"; fi; done; cd ../..
+          du -sh amostras/sinal/*
           git config user.name sonda; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add amostras && git commit -qm "amostras" && git push -q origin HEAD:sonda-fontes
+          git add amostras/sinal && git commit -qm "amostras sinal" && git push -q origin HEAD:sonda-sinal
