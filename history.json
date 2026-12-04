@@ -12935,6 +12935,84 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "df6fe700d2ef412f",
+      "sport": "football",
+      "home": "Galatasaray U19",
+      "away": "Rizespor U19",
+      "match": "Galatasaray U19 vs Rizespor U19",
+      "competition": "Turkey U19 league",
+      "kickoff": "2026-12-04T10:00:00+00:00",
+      "market": "FT_1X2",
+      "country": "Turkey",
+      "odds": 1.16,
+      "odds_source": "zulubet",
+      "odds_observed_at": "2026-12-04T08:48:30.581491+00:00",
+      "outcome": "HOME",
+      "selection": "Galatasaray U19 vence",
+      "score": 70.6,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Galatasaray U19",
+          "away": "Rizespor U19",
+          "event_date": "2026-12-04",
+          "kickoff": "2026-12-04T10:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.zulubet.com/tips-04-12-2026.html",
+          "fetched_at": "2026-12-04T08:48:30.581491+00:00",
+          "competition": "Turkey U19 league",
+          "metric": 69.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.16,
+          "event_id": "",
+          "segment": "u19",
+          "status": "scheduled",
+          "country": "Turkey"
+        },
+        {
+          "source": "statarea",
+          "sport": "football",
+          "home": "Galatasaray (u19)",
+          "away": "Rizespor U19",
+          "event_date": "2026-12-04",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.statarea.com/olddevices/prediction/2026-12-04/",
+          "fetched_at": "2026-12-04T08:48:31.748456+00:00",
+          "competition": "Turkey U19 Paf Ligi",
+          "metric": 74.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "u19",
+          "status": "scheduled",
+          "country": "Turkey"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-04",
+      "first_seen": "2026-12-04T08:48:36.662005+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
@@ -12953,7 +13031,7 @@
       "resource": "soccer/all/20261203",
       "checked_at": "2026-12-04T08:23:33.463466+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-04T11:23:33.463466+00:00"
     },
     {
@@ -13016,7 +13094,7 @@
       "resource": "soccer/all/20261201",
       "checked_at": "2026-12-04T08:23:33.463466+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-04T11:23:33.463466+00:00"
     },
     {
@@ -13041,10 +13119,10 @@
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/01-12-2026",
-      "checked_at": "2026-12-04T05:46:56.924762+00:00",
+      "checked_at": "2026-12-04T08:48:36.662005+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-04T08:46:56.924762+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-04T11:48:36.662005+00:00"
     },
     {
       "id": "espn",
@@ -13088,17 +13166,17 @@
       "resource": "soccer/ita.1/20261129",
       "checked_at": "2026-12-04T08:23:33.463466+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-04T11:23:33.463466+00:00"
     },
     {
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/29-11-2026",
-      "checked_at": "2026-12-04T05:46:56.924762+00:00",
+      "checked_at": "2026-12-04T08:48:36.662005+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-04T08:46:56.924762+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-04T11:48:36.662005+00:00"
     },
     {
       "id": "espn",
@@ -13132,7 +13210,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-04T08:23:33.463466+00:00",
+    "generated_at": "2026-12-04T08:48:36.662005+00:00",
     "window_from": "2026-12-04",
     "window_through": "2026-12-06",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
