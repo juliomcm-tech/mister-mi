@@ -13492,6 +13492,89 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "b3bdd5de26b34611",
+      "sport": "football",
+      "home": "Arminia Bielefeld",
+      "away": "Dynamo Dresden",
+      "match": "Arminia Bielefeld vs Dynamo Dresden",
+      "competition": "Germany Bundesliga II",
+      "kickoff": "2026-12-04T17:30:00+00:00",
+      "market": "FT_TOTAL_2.5",
+      "country": "Germany",
+      "odds": 1.75,
+      "odds_source": "olbg",
+      "odds_observed_at": "2026-12-04T17:16:33.652418+00:00",
+      "outcome": "OVER",
+      "selection": "Mais de 2.5 golos",
+      "score": 75.2,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "olbg",
+          "sport": "football",
+          "home": "Arminia Bielefeld",
+          "away": "Dynamo Dresden",
+          "event_date": "2026-12-04",
+          "kickoff": "2026-12-04T17:30:00+00:00",
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.olbg.com/betting-tips/Football/European_Competitions/Germany_Bundesliga_II/Arminia_Bielefeld_v_Dynamo_Dresden/1?event_id=2049687",
+          "fetched_at": "2026-12-04T17:16:33.652418+00:00",
+          "competition": "Germany Bundesliga II",
+          "metric": 100.0,
+          "metric_kind": "vote_pct",
+          "votes_for": 18,
+          "votes_total": 18,
+          "odds": 1.75,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Germany"
+        },
+        {
+          "source": "statarea",
+          "sport": "football",
+          "home": "Arminia Bielefeld",
+          "away": "Dynamo Dresden",
+          "event_date": "2026-12-04",
+          "kickoff": null,
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.statarea.com/olddevices/prediction/2026-12-04/",
+          "fetched_at": "2026-12-04T17:16:37.131534+00:00",
+          "competition": "Germany 2. Bundesliga",
+          "metric": 72.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Germany"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "source_event_id": "83741",
+        "source_url": "https://api.openligadb.de/getmatchdata/bl2/2026",
+        "checked_at": "2026-12-04T17:16:44.183039+00:00",
+        "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
+        "license": "ODbL-1.0",
+        "status": "verified"
+      },
+      "date": "2026-12-04",
+      "first_seen": "2026-12-04T17:16:44.183039+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
@@ -13507,6 +13590,24 @@
     {
       "id": "espn",
       "name": "ESPN",
+      "resource": "soccer/all/20261204",
+      "checked_at": "2026-12-04T17:16:44.183039+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-12-04T20:16:44.183039+00:00"
+    },
+    {
+      "id": "zulubet_results",
+      "name": "Zulubet (resultados)",
+      "resource": "zulubet/04-12-2026",
+      "checked_at": "2026-12-04T17:16:44.183039+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-12-04T20:16:44.183039+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
       "resource": "soccer/all/20261203",
       "checked_at": "2026-12-04T14:46:32.444359+00:00",
       "collected": 0,
@@ -13517,10 +13618,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/esp.copa_del_rey/20261203",
-      "checked_at": "2026-12-04T13:56:27.850648+00:00",
+      "checked_at": "2026-12-04T17:16:44.183039+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-04T16:56:27.850648+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-04T20:16:44.183039+00:00"
     },
     {
       "id": "espn",
@@ -13562,10 +13663,10 @@
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/02-12-2026",
-      "checked_at": "2026-12-04T13:56:27.850648+00:00",
+      "checked_at": "2026-12-04T17:16:44.183039+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-04T16:56:27.850648+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-04T20:16:44.183039+00:00"
     },
     {
       "id": "espn",
@@ -13607,10 +13708,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261130",
-      "checked_at": "2026-12-04T13:56:27.850648+00:00",
+      "checked_at": "2026-12-04T17:16:44.183039+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-04T16:56:27.850648+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-04T20:16:44.183039+00:00"
     },
     {
       "id": "espn",
@@ -13625,10 +13726,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/tur.1/20261129",
-      "checked_at": "2026-12-04T13:56:27.850648+00:00",
+      "checked_at": "2026-12-04T17:16:44.183039+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-04T16:56:27.850648+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-04T20:16:44.183039+00:00"
     },
     {
       "id": "espn",
@@ -13688,8 +13789,8 @@
   "fixture_catalog": {
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
-    "status": "cached",
-    "generated_at": "2026-12-04T16:51:32.957588+00:00",
+    "status": "ok",
+    "generated_at": "2026-12-04T17:16:44.183039+00:00",
     "window_from": "2026-12-04",
     "window_through": "2026-12-06",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -13705,13 +13806,13 @@
         "league": "bl1",
         "season": 2026,
         "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-        "checked_at": "2026-12-04T11:01:03.800072+00:00",
+        "checked_at": "2026-12-04T17:16:44.183039+00:00",
         "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "cached",
-        "next_check_at": "2026-12-04T17:01:03.800072+00:00",
+        "status": "ok",
+        "next_check_at": "2026-12-04T23:16:44.183039+00:00",
         "cache_from": "2026-12-04",
         "cache_through": "2026-12-11",
         "fixtures": [
@@ -13924,13 +14025,13 @@
         "league": "bl2",
         "season": 2026,
         "url": "https://api.openligadb.de/getmatchdata/bl2/2026",
-        "checked_at": "2026-12-04T11:01:03.800072+00:00",
+        "checked_at": "2026-12-04T17:16:44.183039+00:00",
         "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "cached",
-        "next_check_at": "2026-12-04T17:01:03.800072+00:00",
+        "status": "ok",
+        "next_check_at": "2026-12-04T23:16:44.183039+00:00",
         "cache_from": "2026-12-04",
         "cache_through": "2026-12-11",
         "fixtures": [
@@ -14179,8 +14280,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-04T11:01:03.800072+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-04T17:16:44.183039+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -14202,8 +14303,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-04T11:01:03.800072+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-04T17:16:44.183039+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -14225,8 +14326,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-04T11:01:03.800072+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-04T17:16:44.183039+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -14248,8 +14349,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-04T11:01:03.800072+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-04T17:16:44.183039+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -14271,8 +14372,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-04T11:01:03.800072+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-04T17:16:44.183039+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -14294,8 +14395,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-04T11:01:03.800072+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-04T17:16:44.183039+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -14317,8 +14418,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-04T11:01:03.800072+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-04T17:16:44.183039+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -14340,8 +14441,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-04T11:01:03.800072+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-04T17:16:44.183039+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -14363,8 +14464,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-04T11:01:03.800072+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-04T17:16:44.183039+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -14386,8 +14487,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-04T11:01:03.800072+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-04T17:16:44.183039+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -14409,8 +14510,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-04T11:01:03.800072+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-04T17:16:44.183039+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -14432,8 +14533,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-04T11:01:03.800072+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-04T17:16:44.183039+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -14455,8 +14556,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-04T11:01:03.800072+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-04T17:16:44.183039+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -14478,8 +14579,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-04T11:01:03.800072+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-04T17:16:44.183039+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -14501,8 +14602,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-04T11:01:03.800072+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-04T17:16:44.183039+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -14524,8 +14625,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-04T11:01:03.800072+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-04T17:16:44.183039+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -14547,8 +14648,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-04T11:01:03.800072+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-04T17:16:44.183039+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -14570,8 +14671,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-04T11:01:03.800072+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-04T17:16:44.183039+00:00",
+        "cache_status": "ok"
       }
     ],
     "counts_by_date": [
@@ -14597,7 +14698,7 @@
     "id": "oddspedia",
     "name": "Oddspedia API",
     "configured": true,
-    "checked_at": "2026-12-04T11:01:03.800072+00:00",
+    "checked_at": "2026-12-04T17:16:44.183039+00:00",
     "url": "https://widgets.oddspedia.com/",
     "counts_as_prediction": false,
     "used_in_analysis": false,
@@ -14606,9 +14707,17 @@
     "status": "error",
     "reason": "provider_challenge",
     "http_status": 403,
-    "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
     "response_type": "html",
-    "next_check_at": "2026-12-04T17:01:03.800072+00:00",
-    "deferred": true
+    "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
+    "catalogue": {
+      "endpoint": "/api/sports",
+      "status": "error",
+      "reason": "provider_challenge",
+      "http_status": 403,
+      "response_type": "html",
+      "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação."
+    },
+    "searches": [],
+    "next_check_at": "2026-12-04T23:16:44.183039+00:00"
   }
 }
