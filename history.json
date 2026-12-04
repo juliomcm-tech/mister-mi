@@ -13132,10 +13132,19 @@
       "date": "2026-12-04",
       "first_seen": "2026-12-04T09:38:49.934575+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-04T20:20:10.441402+00:00",
+      "settlement_source": "zulubet_results",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        1,
+        2
+      ],
+      "settlement_evidence": {
+        "source_url": "https://www.zulubet.com/tips-04-12-2026.html",
+        "source_event_id": "",
+        "verified_at": "2026-12-04T20:20:10.441402+00:00"
+      }
     },
     {
       "id": "d6d2d52717fba989",
@@ -13232,10 +13241,19 @@
       "date": "2026-12-04",
       "first_seen": "2026-12-04T11:26:06.272214+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-04T20:20:10.441402+00:00",
+      "settlement_source": "zulubet_results",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        4,
+        0
+      ],
+      "settlement_evidence": {
+        "source_url": "https://www.zulubet.com/tips-04-12-2026.html",
+        "source_event_id": "",
+        "verified_at": "2026-12-04T20:20:10.441402+00:00"
+      }
     },
     {
       "id": "b80814ae6935b9a1",
@@ -13822,18 +13840,22 @@
   ],
   "result_sources": [
     {
-      "id": "openligadb",
-      "name": "OpenLigaDB",
-      "resource": "bl2/2026",
-      "url": "https://api.openligadb.de/getmatchdata/bl2/2026",
-      "checked_at": "2026-12-04T19:04:54.283319+00:00",
-      "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
-      "license": "ODbL-1.0",
-      "license_url": "https://www.openligadb.de/en/license",
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/nor.1/20261205",
+      "checked_at": "2026-12-04T20:20:10.441402+00:00",
       "collected": 0,
-      "status": "cached",
-      "message": "Intervalo de atualização respeitado",
-      "next_check_at": "2026-12-05T01:04:54.283319+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-04T23:20:10.441402+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/all/20261205",
+      "checked_at": "2026-12-04T20:20:10.441402+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-12-04T23:20:10.441402+00:00"
     },
     {
       "id": "espn",
@@ -13847,11 +13869,20 @@
     {
       "id": "espn",
       "name": "ESPN",
-      "resource": "soccer/all/20261204",
-      "checked_at": "2026-12-04T17:16:44.183039+00:00",
+      "resource": "soccer/nor.1/20261204",
+      "checked_at": "2026-12-04T20:20:10.441402+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-04T20:16:44.183039+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-04T23:20:10.441402+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/all/20261204",
+      "checked_at": "2026-12-04T20:20:10.441402+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-12-04T23:20:10.441402+00:00"
     },
     {
       "id": "espn",
@@ -13863,22 +13894,13 @@
       "next_check_at": "2026-12-04T22:30:04.877986+00:00"
     },
     {
-      "id": "espn",
-      "name": "ESPN",
-      "resource": "soccer/ger.2/20261204",
-      "checked_at": "2026-12-04T19:55:02.740629+00:00",
-      "collected": 1,
-      "status": "ok",
-      "next_check_at": "2026-12-04T22:55:02.740629+00:00"
-    },
-    {
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/04-12-2026",
-      "checked_at": "2026-12-04T17:16:44.183039+00:00",
-      "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-04T20:16:44.183039+00:00"
+      "checked_at": "2026-12-04T20:20:10.441402+00:00",
+      "collected": 2,
+      "status": "ok",
+      "next_check_at": "2026-12-04T23:20:10.441402+00:00"
     },
     {
       "id": "espn",
@@ -13893,10 +13915,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/esp.copa_del_rey/20261203",
-      "checked_at": "2026-12-04T17:16:44.183039+00:00",
+      "checked_at": "2026-12-04T20:20:10.441402+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-04T20:16:44.183039+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-04T23:20:10.441402+00:00"
     },
     {
       "id": "espn",
@@ -13938,10 +13960,10 @@
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/02-12-2026",
-      "checked_at": "2026-12-04T17:16:44.183039+00:00",
+      "checked_at": "2026-12-04T20:20:10.441402+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-04T20:16:44.183039+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-04T23:20:10.441402+00:00"
     },
     {
       "id": "espn",
@@ -13983,10 +14005,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261130",
-      "checked_at": "2026-12-04T17:16:44.183039+00:00",
+      "checked_at": "2026-12-04T20:20:10.441402+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-04T20:16:44.183039+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-04T23:20:10.441402+00:00"
     },
     {
       "id": "espn",
@@ -14001,10 +14023,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/tur.1/20261129",
-      "checked_at": "2026-12-04T17:16:44.183039+00:00",
+      "checked_at": "2026-12-04T20:20:10.441402+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-04T20:16:44.183039+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-04T23:20:10.441402+00:00"
     },
     {
       "id": "espn",
@@ -14065,7 +14087,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-04T19:55:02.740629+00:00",
+    "generated_at": "2026-12-04T20:20:10.441402+00:00",
     "window_from": "2026-12-04",
     "window_through": "2026-12-06",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
