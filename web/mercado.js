@@ -1,6 +1,9 @@
 /* Mister Mi · Mercado — mostra o que o Polymarket/Kalshi dá a 85%+ e presta contas com resultados conferidos. */
 import { initPWA } from './pwa.js';
 import { crest } from './game-card.js';
+import { simLoad, simLogo } from './simbolos.js';
+// símbolo verdadeiro da equipa (ESPN) por cima do escudo desenhado; se a imagem falhar, fica o escudo
+const crestL = (n, sp) => { const u = simLogo(n, sp); return u ? `<span class="crest-w">${crest(n, sp)}<img src="${esc(u)}" alt="" loading="lazy" onerror="this.remove()"></span>` : crest(n, sp); };
 
 const REPO = window.APP_CONFIG?.repository ?? 'juliomcm-tech/mister-mi';
 const URL_DATA = () => `https://raw.githubusercontent.com/${REPO}/data/mercado.json?t=${Date.now()}`;
@@ -16,15 +19,16 @@ const fmt = (d, o) => new Intl.DateTimeFormat('pt-PT', { timeZone: 'Europe/Lisbo
 const dayKey = d => fmt(d, { year: 'numeric', month: '2-digit', day: '2-digit' });
 const when = iso => { const d = new Date(iso), t = new Date(), m = new Date(Date.now() + 864e5); const day = dayKey(d) === dayKey(t) ? 'hoje' : dayKey(d) === dayKey(m) ? 'amanhã' : fmt(d, { weekday: 'short', day: '2-digit', month: '2-digit' }); return `${day} · ${fmt(d, { hour: '2-digit', minute: '2-digit' })}`; };
 
-let DATA = null, ERR = '', VIEW = (location.hash || '#hoje').slice(1), DAY = null, SPORT_F = 'all';
+let DATA = null, CHECKED = 0, ERR = '', VIEW = (location.hash || '#hoje').slice(1), DAY = null, SPORT_F = 'all';
 
 async function load() {
-  ERR = '';
+  ERR = ''; const btn = $('reload'); btn?.classList.add('spin');
   try {
     const r = await fetch(URL_DATA(), { cache: 'no-store' });
     if (!r.ok) throw new Error('HTTP ' + r.status);
-    DATA = await r.json();
+    DATA = await r.json(); CHECKED = Date.now();
   } catch (e) { ERR = navigator.onLine === false ? 'Sem ligação à Internet.' : 'Não consegui ler os dados do robô agora. Tenta daqui a pouco.'; }
+  setTimeout(() => btn?.classList.remove('spin'), 400);
   render();
 }
 const ageH = () => DATA ? (Date.now() - Date.parse(DATA.updated_at)) / 36e5 : Infinity;
@@ -34,7 +38,7 @@ function card(p) {
   const two = p.pm != null && p.k != null ? `Polymarket ${pct(p.pm)} · Kalshi ${pct(p.k)}` : p.src === 'kalshi' ? `Kalshi ${pct(p.p)}` : `Polymarket ${pct(p.p)}`;
   return `<article class="card">
     <div class="meta"><span>${s[0]} ${esc(p.league_name || s[1])}</span><span>${when(p.start)}</span></div>
-    <div class="row"><div class="teams">${crest(p.teams[0], p.sport)}<div><b>${esc(p.teams[0])}</b><b>${esc(p.teams[1])}</b></div>${crest(p.teams[1], p.sport)}</div>
+    <div class="row"><div class="teams">${crestL(p.teams[0], p.sport)}<div><b>${esc(p.teams[0])}</b><b>${esc(p.teams[1])}</b></div>${crestL(p.teams[1], p.sport)}</div>
       <div class="big">${pct(p.p)}</div></div>
     <div class="pick">${p.kind === 'dc' ? '🛡️' : '✅'} ${esc(p.label)}</div>
     <div class="bar"><i style="width:${bar}%"></i></div>
@@ -101,7 +105,7 @@ function render() {
   else if (!DATA) h = '<div class="empty">A carregar…</div>';
   else {
     const old = ageH() > MAX_AGE_H;
-    h = `<div class="fresh ${old ? 'old' : ''}">${old ? `⚠️ Dados de há ${Math.round(ageH())} h: o robô pode estar parado. As seleções ficam escondidas até haver dados novos.` : `Atualizado às ${fmt(new Date(DATA.updated_at), { hour: '2-digit', minute: '2-digit' })}`}</div>`;
+    h = `<div class="fresh ${old ? 'old' : ''}">${old ? `⚠️ Dados de há ${Math.round(ageH())} h: o robô pode estar parado. As seleções ficam escondidas até haver dados novos.` : `Dados do robô das ${fmt(new Date(DATA.updated_at), { hour: '2-digit', minute: '2-digit' })} (o robô passa de meia em meia hora)${CHECKED ? ` · verificado às ${fmt(new Date(CHECKED), { hour: '2-digit', minute: '2-digit', second: '2-digit' })}` : ''}`}</div>`;
     h += old && VIEW !== 'resultados' && VIEW !== 'sobre' ? '' : ({ hoje: vHoje, dinheiro: vDinheiro, resultados: vResultados, sobre: vSobre }[VIEW] || vHoje)();
   }
   $('main').innerHTML = h;
@@ -117,5 +121,6 @@ document.addEventListener('click', e => {
 if (!['hoje', 'dinheiro', 'resultados', 'sobre'].includes(VIEW)) VIEW = 'hoje';
 addEventListener('hashchange', () => { const v = location.hash.slice(1); if (['hoje', 'dinheiro', 'resultados', 'sobre'].includes(v) && v !== VIEW) { VIEW = v; render(); } });
 initPWA({ onOffline: off => { if (!off) load(); } });
+simLoad(() => render());
 load();
 setInterval(() => { if (document.visibilityState === 'visible') load(); }, 10 * 60e3);
