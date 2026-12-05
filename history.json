@@ -15203,10 +15203,19 @@
       "date": "2026-12-05",
       "first_seen": "2026-12-05T15:05:30.308039+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-05T17:49:59.071467+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        0,
+        4
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261205",
+        "source_event_id": "401885379",
+        "verified_at": "2026-12-05T17:49:59.071467+00:00"
+      }
     },
     {
       "id": "8db1dd89ec7da9d0",
@@ -15281,10 +15290,19 @@
       "date": "2026-12-05",
       "first_seen": "2026-12-05T15:05:30.308039+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "loss",
+      "settled_at": "2026-12-05T17:49:59.071467+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        1,
+        0
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261205",
+        "source_event_id": "401875521",
+        "verified_at": "2026-12-05T17:49:59.071467+00:00"
+      }
     },
     {
       "id": "950b53eea35ab8e9",
@@ -15775,6 +15793,184 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "2c22d6a33e604d57",
+      "sport": "football",
+      "home": "Brentford",
+      "away": "Manchester City",
+      "match": "Brentford vs Manchester City",
+      "competition": "England Premier League",
+      "kickoff": "2026-12-05T20:00:00+00:00",
+      "market": "FT_TOTAL_2.5",
+      "country": "England",
+      "odds": null,
+      "odds_source": null,
+      "odds_observed_at": null,
+      "outcome": "OVER",
+      "selection": "Mais de 2.5 golos",
+      "score": 70.3,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Brentford",
+          "away": "Manchester City",
+          "event_date": "2026-12-05",
+          "kickoff": null,
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.betclan.com/predictionsdetails/football/1557499/brentford-v-manchester-city-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-05T17:49:56.859738+00:00",
+          "competition": "England Premier League",
+          "metric": 65.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "England"
+        },
+        {
+          "source": "statarea",
+          "sport": "football",
+          "home": "Brentford",
+          "away": "Manchester City",
+          "event_date": "2026-12-05",
+          "kickoff": null,
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.statarea.com/olddevices/prediction/2026-12-05/",
+          "fetched_at": "2026-12-05T17:49:53.196618+00:00",
+          "competition": "England Premier League",
+          "metric": 73.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "England"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-05",
+      "first_seen": "2026-12-05T17:49:59.071467+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
+    },
+    {
+      "id": "8b8aa4567c0ec9b1",
+      "sport": "football",
+      "home": "Santa Clara",
+      "away": "FC Porto",
+      "match": "Santa Clara vs FC Porto",
+      "competition": "Portugal Primeira Liga",
+      "kickoff": "2026-12-05T18:00:00+00:00",
+      "market": "FT_1X2",
+      "country": "Portugal",
+      "odds": 1.42,
+      "odds_source": "zulubet",
+      "odds_observed_at": "2026-12-05T17:49:51.309732+00:00",
+      "outcome": "AWAY",
+      "selection": "FC Porto vence",
+      "score": 86.0,
+      "tier": "gold",
+      "source_count": 3,
+      "sources": [
+        {
+          "source": "olbg",
+          "sport": "football",
+          "home": "Santa Clara",
+          "away": "FC Porto",
+          "event_date": "2026-12-05",
+          "kickoff": "2026-12-05T18:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.olbg.com/betting-tips/Football/European_Competitions/Portugal_Primeira_Liga/Santa_Clara_v_FC_Porto/1?event_id=2050768",
+          "fetched_at": "2026-12-05T17:49:48.822945+00:00",
+          "competition": "Portugal Primeira Liga",
+          "metric": 94.12,
+          "metric_kind": "vote_pct",
+          "votes_for": 16,
+          "votes_total": 17,
+          "odds": 1.46,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Portugal"
+        },
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Santa Clara",
+          "away": "FC Porto",
+          "event_date": "2026-12-05",
+          "kickoff": "2026-12-05T18:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.zulubet.com/tips-05-12-2026.html",
+          "fetched_at": "2026-12-05T17:49:51.309732+00:00",
+          "competition": "Portugal Primeira Liga",
+          "metric": 69.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.42,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Portugal"
+        },
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Santa Clara",
+          "away": "FC Porto",
+          "event_date": "2026-12-05",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.betclan.com/predictionsdetails/football/1575561/santa-clara-v-fc-porto-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-05T17:49:56.893415+00:00",
+          "competition": "Portugal Primeira Liga",
+          "metric": 68.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Portugal"
+        }
+      ],
+      "reason": "3 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-05",
+      "first_seen": "2026-12-05T17:49:59.071467+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
@@ -15799,29 +15995,29 @@
     {
       "id": "espn",
       "name": "ESPN",
-      "resource": "soccer/eng.1/20261205",
-      "checked_at": "2026-12-05T17:24:37.842920+00:00",
-      "collected": 1,
+      "resource": "tennis/wta/20261205",
+      "checked_at": "2026-12-05T17:49:59.071467+00:00",
+      "collected": 0,
       "status": "ok",
-      "next_check_at": "2026-12-05T20:24:37.842920+00:00"
+      "next_check_at": "2026-12-05T20:49:59.071467+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
-      "resource": "soccer/sco.1/20261205",
-      "checked_at": "2026-12-05T17:24:37.842920+00:00",
+      "resource": "soccer/por.1/20261205",
+      "checked_at": "2026-12-05T17:49:59.071467+00:00",
       "collected": 1,
       "status": "ok",
-      "next_check_at": "2026-12-05T20:24:37.842920+00:00"
+      "next_check_at": "2026-12-05T20:49:59.071467+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
-      "resource": "soccer/nor.1/20261205",
-      "checked_at": "2026-12-05T17:24:37.842920+00:00",
+      "resource": "soccer/ned.1/20261205",
+      "checked_at": "2026-12-05T17:49:59.071467+00:00",
       "collected": 1,
       "status": "ok",
-      "next_check_at": "2026-12-05T20:24:37.842920+00:00"
+      "next_check_at": "2026-12-05T20:49:59.071467+00:00"
     },
     {
       "id": "zulubet_results",
@@ -15890,28 +16086,28 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/ita.coppa_italia/20261202",
-      "checked_at": "2026-12-05T14:40:25.161349+00:00",
+      "checked_at": "2026-12-05T17:49:59.071467+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-05T17:40:25.161349+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-05T20:49:59.071467+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261202",
-      "checked_at": "2026-12-05T14:40:25.161349+00:00",
+      "checked_at": "2026-12-05T17:49:59.071467+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-05T17:40:25.161349+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-05T20:49:59.071467+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/esp.copa_del_rey/20261202",
-      "checked_at": "2026-12-05T14:40:25.161349+00:00",
+      "checked_at": "2026-12-05T17:49:59.071467+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-05T17:40:25.161349+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-05T20:49:59.071467+00:00"
     },
     {
       "id": "zulubet_results",
@@ -15935,19 +16131,19 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/ita.coppa_italia/20261201",
-      "checked_at": "2026-12-05T14:40:25.161349+00:00",
+      "checked_at": "2026-12-05T17:49:59.071467+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-05T17:40:25.161349+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-05T20:49:59.071467+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/esp.copa_del_rey/20261201",
-      "checked_at": "2026-12-05T14:40:25.161349+00:00",
+      "checked_at": "2026-12-05T17:49:59.071467+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-05T17:40:25.161349+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-05T20:49:59.071467+00:00"
     },
     {
       "id": "zulubet_results",
@@ -15955,7 +16151,7 @@
       "resource": "zulubet/01-12-2026",
       "checked_at": "2026-12-05T17:24:37.842920+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-05T20:24:37.842920+00:00"
     },
     {
@@ -16009,42 +16205,42 @@
       "resource": "zulubet/29-11-2026",
       "checked_at": "2026-12-05T17:24:37.842920+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-05T20:24:37.842920+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261128",
-      "checked_at": "2026-12-05T14:40:25.161349+00:00",
+      "checked_at": "2026-12-05T17:49:59.071467+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-05T17:40:25.161349+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-05T20:49:59.071467+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/eng.2/20261128",
-      "checked_at": "2026-12-05T14:40:25.161349+00:00",
+      "checked_at": "2026-12-05T17:49:59.071467+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-05T17:40:25.161349+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-05T20:49:59.071467+00:00"
     },
     {
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/28-11-2026",
-      "checked_at": "2026-12-05T14:40:25.161349+00:00",
+      "checked_at": "2026-12-05T17:49:59.071467+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-05T17:40:25.161349+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-05T20:49:59.071467+00:00"
     }
   ],
   "fixture_catalog": {
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-05T17:24:37.842920+00:00",
+    "generated_at": "2026-12-05T17:49:59.071467+00:00",
     "window_from": "2026-12-05",
     "window_through": "2026-12-07",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -16837,7 +17033,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "scheduled",
+        "status": "started_unconfirmed",
         "checked_at": "2026-12-05T12:10:30.446784+00:00",
         "cache_status": "cached"
       },
@@ -16983,7 +17179,7 @@
     "counts_by_date": [
       {
         "date": "2026-12-05",
-        "scheduled": 2,
+        "scheduled": 1,
         "coverage": "configured_resources_only"
       },
       {
