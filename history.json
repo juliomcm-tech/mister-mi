@@ -14258,10 +14258,19 @@
       "date": "2026-12-05",
       "first_seen": "2026-12-05T00:05:19.155712+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-05T16:59:49.286502+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        3,
+        1
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205",
+        "source_event_id": "401884716",
+        "verified_at": "2026-12-05T16:59:49.286502+00:00"
+      }
     },
     {
       "id": "742319604154922d",
@@ -15583,6 +15592,84 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "ffb008044324fc24",
+      "sport": "football",
+      "home": "Lens",
+      "away": "Le Havre",
+      "match": "Lens vs Le Havre",
+      "competition": "France Ligue 1",
+      "kickoff": "2026-12-05T19:45:00+00:00",
+      "market": "FT_1X2",
+      "country": "France",
+      "odds": null,
+      "odds_source": null,
+      "odds_observed_at": null,
+      "outcome": "HOME",
+      "selection": "Lens vence",
+      "score": 70.6,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Lens",
+          "away": "Le Havre",
+          "event_date": "2026-12-05",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.betclan.com/predictionsdetails/football/1552837/lens-v-le-havre-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-05T16:59:47.867051+00:00",
+          "competition": "France Ligue 1",
+          "metric": 72.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "France"
+        },
+        {
+          "source": "vitibet",
+          "sport": "football",
+          "home": "Lens",
+          "away": "Le Havre",
+          "event_date": "2026-12-05",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1552837&league_id=61",
+          "fetched_at": "2026-12-05T16:59:41.330750+00:00",
+          "competition": "France Ligue 1",
+          "metric": 71.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "France"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-05",
+      "first_seen": "2026-12-05T16:59:49.286502+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
@@ -15621,10 +15708,28 @@
     {
       "id": "espn",
       "name": "ESPN",
+      "resource": "soccer/ger.1/20261205",
+      "checked_at": "2026-12-05T16:59:49.286502+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-12-05T19:59:49.286502+00:00"
+    },
+    {
+      "id": "zulubet_results",
+      "name": "Zulubet (resultados)",
+      "resource": "zulubet/05-12-2026",
+      "checked_at": "2026-12-05T16:59:49.286502+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-12-05T19:59:49.286502+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
       "resource": "basketball/euroleague/20261204",
       "checked_at": "2026-12-05T16:34:43.067812+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-05T19:34:43.067812+00:00"
     },
     {
@@ -15649,10 +15754,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261203",
-      "checked_at": "2026-12-05T13:50:20.490201+00:00",
+      "checked_at": "2026-12-05T16:59:49.286502+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-05T16:50:20.490201+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-05T19:59:49.286502+00:00"
     },
     {
       "id": "espn",
@@ -15712,10 +15817,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261201",
-      "checked_at": "2026-12-05T13:50:20.490201+00:00",
+      "checked_at": "2026-12-05T16:59:49.286502+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-05T16:50:20.490201+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-05T19:59:49.286502+00:00"
     },
     {
       "id": "espn",
@@ -15784,10 +15889,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/ita.1/20261129",
-      "checked_at": "2026-12-05T13:50:20.490201+00:00",
+      "checked_at": "2026-12-05T16:59:49.286502+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-05T16:50:20.490201+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-05T19:59:49.286502+00:00"
     },
     {
       "id": "zulubet_results",
@@ -15830,7 +15935,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-05T16:34:43.067812+00:00",
+    "generated_at": "2026-12-05T16:59:49.286502+00:00",
     "window_from": "2026-12-05",
     "window_through": "2026-12-07",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
