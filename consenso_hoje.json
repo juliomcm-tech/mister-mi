@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "timezone": "Europe/Lisbon",
-  "updated_at": "2026-12-05T19:54:51.725632+00:00",
+  "updated_at": "2026-12-05T20:20:18.756018+00:00",
   "schema_version": 1,
   "score_is_probability": false,
   "settings": {
@@ -24,443 +24,54 @@
     "history_min_sample": 30,
     "history_warning_roi": -10
   },
-  "total_collected": 735,
-  "total_eligible": 200,
-  "total_selected": 2,
+  "total_collected": 734,
+  "total_eligible": 194,
+  "total_selected": 0,
   "discarded": {
-    "other_day": 148,
-    "started_or_soon": 96,
+    "other_day": 160,
+    "started_or_soon": 101,
     "stale": 0,
-    "threshold": 323,
+    "threshold": 314,
     "conflict": 0,
     "excluded": 0
   },
-  "data": [
-    {
-      "id": "e7bfc9ab86da6968",
-      "sport": "football",
-      "home": "Barcelona",
-      "away": "Celta Vigo",
-      "match": "Barcelona vs Celta Vigo",
-      "competition": "Spain Primera Liga",
-      "kickoff": "2026-12-05T20:00:00+00:00",
-      "market": "FT_1X2",
-      "country": "Spain",
-      "odds": 1.16,
-      "odds_source": "zulubet",
-      "odds_observed_at": "2026-12-05T19:54:45.024797+00:00",
-      "outcome": "HOME",
-      "selection": "Barcelona vence",
-      "score": 98,
-      "tier": "gold",
-      "source_count": 5,
-      "sources": [
-        {
-          "source": "olbg",
-          "sport": "football",
-          "home": "Barcelona",
-          "away": "Celta Vigo",
-          "event_date": "2026-12-05",
-          "kickoff": "2026-12-05T20:00:00+00:00",
-          "market": "FT_1X2",
-          "outcome": "HOME",
-          "url": "https://www.olbg.com/betting-tips/Football/European_Competitions/Spain_Primera_Liga/Barcelona_v_Celta_Vigo/1?event_id=2049599",
-          "fetched_at": "2026-12-05T19:54:43.182808+00:00",
-          "competition": "Spain Primera Liga",
-          "metric": 90.48,
-          "metric_kind": "vote_pct",
-          "votes_for": 38,
-          "votes_total": 42,
-          "odds": 1.18,
-          "event_id": "",
-          "segment": "open",
-          "status": "scheduled",
-          "country": "Spain"
-        },
-        {
-          "source": "zulubet",
-          "sport": "football",
-          "home": "Barcelona",
-          "away": "Celta Vigo",
-          "event_date": "2026-12-05",
-          "kickoff": "2026-12-05T20:00:00+00:00",
-          "market": "FT_1X2",
-          "outcome": "HOME",
-          "url": "https://www.zulubet.com/tips-05-12-2026.html",
-          "fetched_at": "2026-12-05T19:54:45.024797+00:00",
-          "competition": "Spain La Liga",
-          "metric": 78.0,
-          "metric_kind": "model_pct",
-          "votes_for": 0,
-          "votes_total": 0,
-          "odds": 1.16,
-          "event_id": "",
-          "segment": "open",
-          "status": "scheduled",
-          "country": "Spain"
-        },
-        {
-          "source": "betclan",
-          "sport": "football",
-          "home": "Barcelona",
-          "away": "Celta Vigo",
-          "event_date": "2026-12-05",
-          "kickoff": null,
-          "market": "FT_1X2",
-          "outcome": "HOME",
-          "url": "https://www.betclan.com/predictionsdetails/football/1570476/barcelona-v-celta-vigo-prediction-h2h-tip-and-match-preview/",
-          "fetched_at": "2026-12-05T19:54:50.109786+00:00",
-          "competition": "Spain La Liga",
-          "metric": 85.0,
-          "metric_kind": "model_pct",
-          "votes_for": 0,
-          "votes_total": 0,
-          "odds": null,
-          "event_id": "",
-          "segment": "open",
-          "status": "scheduled",
-          "country": "Spain"
-        },
-        {
-          "source": "statarea",
-          "sport": "football",
-          "home": "Barcelona",
-          "away": "Celta Vigo",
-          "event_date": "2026-12-05",
-          "kickoff": null,
-          "market": "FT_1X2",
-          "outcome": "HOME",
-          "url": "https://www.statarea.com/olddevices/prediction/2026-12-05/",
-          "fetched_at": "2026-12-05T19:54:46.703543+00:00",
-          "competition": "Spain Laliga",
-          "metric": 75.0,
-          "metric_kind": "model_pct",
-          "votes_for": 0,
-          "votes_total": 0,
-          "odds": null,
-          "event_id": "",
-          "segment": "open",
-          "status": "scheduled",
-          "country": "Spain"
-        },
-        {
-          "source": "vitibet",
-          "sport": "football",
-          "home": "Barcelona",
-          "away": "Celta Vigo",
-          "event_date": "2026-12-05",
-          "kickoff": null,
-          "market": "FT_1X2",
-          "outcome": "HOME",
-          "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1570476&league_id=140",
-          "fetched_at": "2026-12-05T19:54:46.047815+00:00",
-          "competition": "Spain LaLiga",
-          "metric": 88.0,
-          "metric_kind": "model_pct",
-          "votes_for": 0,
-          "votes_total": 0,
-          "odds": null,
-          "event_id": "",
-          "segment": "open",
-          "status": "scheduled",
-          "country": "Spain"
-        }
-      ],
-      "reason": "5 fontes concordam na mesma seleção e no mesmo mercado.",
-      "fixture_verification": {
-        "source": "openligadb_calendar",
-        "counts_as_prediction": false,
-        "status": "out_of_scope"
-      }
-    },
-    {
-      "id": "2c22d6a33e604d57",
-      "sport": "football",
-      "home": "Brentford",
-      "away": "Manchester City",
-      "match": "Brentford vs Manchester City",
-      "competition": "England Premier League",
-      "kickoff": "2026-12-05T20:00:00+00:00",
-      "market": "FT_TOTAL_2.5",
-      "country": "England",
-      "odds": null,
-      "odds_source": null,
-      "odds_observed_at": null,
-      "outcome": "OVER",
-      "selection": "Mais de 2.5 golos",
-      "score": 70.3,
-      "tier": "silver",
-      "source_count": 2,
-      "sources": [
-        {
-          "source": "betclan",
-          "sport": "football",
-          "home": "Brentford",
-          "away": "Manchester City",
-          "event_date": "2026-12-05",
-          "kickoff": null,
-          "market": "FT_TOTAL_2.5",
-          "outcome": "OVER",
-          "url": "https://www.betclan.com/predictionsdetails/football/1557499/brentford-v-manchester-city-prediction-h2h-tip-and-match-preview/",
-          "fetched_at": "2026-12-05T19:54:50.195299+00:00",
-          "competition": "England Premier League",
-          "metric": 65.0,
-          "metric_kind": "model_pct",
-          "votes_for": 0,
-          "votes_total": 0,
-          "odds": null,
-          "event_id": "",
-          "segment": "open",
-          "status": "scheduled",
-          "country": "England"
-        },
-        {
-          "source": "statarea",
-          "sport": "football",
-          "home": "Brentford",
-          "away": "Manchester City",
-          "event_date": "2026-12-05",
-          "kickoff": null,
-          "market": "FT_TOTAL_2.5",
-          "outcome": "OVER",
-          "url": "https://www.statarea.com/olddevices/prediction/2026-12-05/",
-          "fetched_at": "2026-12-05T19:54:46.703543+00:00",
-          "competition": "England Premier League",
-          "metric": 73.0,
-          "metric_kind": "model_pct",
-          "votes_for": 0,
-          "votes_total": 0,
-          "odds": null,
-          "event_id": "",
-          "segment": "open",
-          "status": "scheduled",
-          "country": "England"
-        }
-      ],
-      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
-      "fixture_verification": {
-        "source": "openligadb_calendar",
-        "counts_as_prediction": false,
-        "status": "out_of_scope"
-      }
-    }
-  ],
+  "data": [],
   "watchlist": [
     {
       "sport": "football",
-      "home": "Barcelona",
-      "away": "Celta Vigo",
-      "match": "Barcelona vs Celta Vigo",
-      "kickoff": "2026-12-05T20:00:00+00:00",
-      "country": "Spain",
-      "competition": "Spain Laliga",
-      "market": "FT_TOTAL_1.5",
-      "outcome": "OVER",
-      "selection": "Mais de 1.5 golos",
-      "odds": null,
+      "home": "D. La Serena",
+      "away": "A. Italiano",
+      "match": "D. La Serena vs A. Italiano",
+      "kickoff": "2026-12-05T21:00:00+00:00",
+      "country": "Chile",
+      "competition": "Chile Primera División",
+      "market": "FT_1X2",
+      "outcome": "HOME",
+      "selection": "D. La Serena vence",
+      "odds": 1.68,
       "source_count": 1,
       "sources": [
         {
-          "source": "statarea",
+          "source": "zulubet",
           "sport": "football",
-          "home": "Barcelona",
-          "away": "Celta Vigo",
+          "home": "D. La Serena",
+          "away": "A. Italiano",
           "event_date": "2026-12-05",
-          "kickoff": null,
-          "market": "FT_TOTAL_1.5",
-          "outcome": "OVER",
-          "url": "https://www.statarea.com/olddevices/prediction/2026-12-05/",
-          "fetched_at": "2026-12-05T19:54:46.703543+00:00",
-          "competition": "Spain Laliga",
-          "metric": 95.0,
-          "metric_kind": "model_pct",
-          "votes_for": 0,
-          "votes_total": 0,
-          "odds": null,
-          "event_id": "",
-          "segment": "open",
-          "status": "scheduled",
-          "country": "Spain"
-        }
-      ],
-      "status": "awaiting_independent_source",
-      "is_recommendation": false,
-      "fixture_verification": {
-        "source": "openligadb_calendar",
-        "counts_as_prediction": false,
-        "status": "out_of_scope"
-      }
-    },
-    {
-      "sport": "football",
-      "home": "Barrow",
-      "away": "Kidderminster",
-      "match": "Barrow vs Kidderminster",
-      "kickoff": "2026-12-05T20:00:00+00:00",
-      "country": "England",
-      "competition": "England Fa Cup",
-      "market": "FT_TOTAL_1.5",
-      "outcome": "OVER",
-      "selection": "Mais de 1.5 golos",
-      "odds": null,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "statarea",
-          "sport": "football",
-          "home": "Barrow",
-          "away": "Kidderminster",
-          "event_date": "2026-12-05",
-          "kickoff": null,
-          "market": "FT_TOTAL_1.5",
-          "outcome": "OVER",
-          "url": "https://www.statarea.com/olddevices/prediction/2026-12-05/",
-          "fetched_at": "2026-12-05T19:54:46.703543+00:00",
-          "competition": "England Fa Cup",
-          "metric": 79.0,
-          "metric_kind": "model_pct",
-          "votes_for": 0,
-          "votes_total": 0,
-          "odds": null,
-          "event_id": "",
-          "segment": "open",
-          "status": "scheduled",
-          "country": "England"
-        }
-      ],
-      "status": "awaiting_independent_source",
-      "is_recommendation": false,
-      "fixture_verification": {
-        "source": "openligadb_calendar",
-        "counts_as_prediction": false,
-        "status": "out_of_scope"
-      }
-    },
-    {
-      "sport": "football",
-      "home": "Barrow",
-      "away": "Kidderminster",
-      "match": "Barrow vs Kidderminster",
-      "kickoff": "2026-12-05T20:00:00+00:00",
-      "country": "England",
-      "competition": "England Fa Cup",
-      "market": "FT_TOTAL_3.5",
-      "outcome": "UNDER",
-      "selection": "Menos de 3.5 golos",
-      "odds": null,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "statarea",
-          "sport": "football",
-          "home": "Barrow",
-          "away": "Kidderminster",
-          "event_date": "2026-12-05",
-          "kickoff": null,
-          "market": "FT_TOTAL_3.5",
-          "outcome": "UNDER",
-          "url": "https://www.statarea.com/olddevices/prediction/2026-12-05/",
-          "fetched_at": "2026-12-05T19:54:46.703543+00:00",
-          "competition": "England Fa Cup",
+          "kickoff": "2026-12-05T21:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.zulubet.com/tips-05-12-2026.html",
+          "fetched_at": "2026-12-05T20:20:11.752153+00:00",
+          "competition": "Chile Primera División",
           "metric": 70.0,
           "metric_kind": "model_pct",
           "votes_for": 0,
           "votes_total": 0,
-          "odds": null,
+          "odds": 1.68,
           "event_id": "",
           "segment": "open",
           "status": "scheduled",
-          "country": "England"
-        }
-      ],
-      "status": "awaiting_independent_source",
-      "is_recommendation": false,
-      "fixture_verification": {
-        "source": "openligadb_calendar",
-        "counts_as_prediction": false,
-        "status": "out_of_scope"
-      }
-    },
-    {
-      "sport": "football",
-      "home": "Brentford",
-      "away": "Manchester City",
-      "match": "Brentford vs Manchester City",
-      "kickoff": "2026-12-05T20:00:00+00:00",
-      "country": "England",
-      "competition": "England Premier League",
-      "market": "FT_TOTAL_1.5",
-      "outcome": "OVER",
-      "selection": "Mais de 1.5 golos",
-      "odds": null,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "statarea",
-          "sport": "football",
-          "home": "Brentford",
-          "away": "Manchester City",
-          "event_date": "2026-12-05",
-          "kickoff": null,
-          "market": "FT_TOTAL_1.5",
-          "outcome": "OVER",
-          "url": "https://www.statarea.com/olddevices/prediction/2026-12-05/",
-          "fetched_at": "2026-12-05T19:54:46.703543+00:00",
-          "competition": "England Premier League",
-          "metric": 90.0,
-          "metric_kind": "model_pct",
-          "votes_for": 0,
-          "votes_total": 0,
-          "odds": null,
-          "event_id": "",
-          "segment": "open",
-          "status": "scheduled",
-          "country": "England"
-        }
-      ],
-      "status": "awaiting_independent_source",
-      "is_recommendation": false,
-      "fixture_verification": {
-        "source": "openligadb_calendar",
-        "counts_as_prediction": false,
-        "status": "out_of_scope"
-      }
-    },
-    {
-      "sport": "football",
-      "home": "France W",
-      "away": "Morocco W",
-      "match": "France W vs Morocco W",
-      "kickoff": "2026-12-05T20:10:00+00:00",
-      "country": "Desconhecido",
-      "competition": "World Friendlies Women",
-      "market": "FT_1X2",
-      "outcome": "HOME",
-      "selection": "France W vence",
-      "odds": 1.11,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "zulubet",
-          "sport": "football",
-          "home": "France W",
-          "away": "Morocco W",
-          "event_date": "2026-12-05",
-          "kickoff": "2026-12-05T20:10:00+00:00",
-          "market": "FT_1X2",
-          "outcome": "HOME",
-          "url": "https://www.zulubet.com/tips-05-12-2026.html",
-          "fetched_at": "2026-12-05T19:54:45.024797+00:00",
-          "competition": "World Friendlies Women",
-          "metric": 78.0,
-          "metric_kind": "model_pct",
-          "votes_for": 0,
-          "votes_total": 0,
-          "odds": 1.11,
-          "event_id": "",
-          "segment": "w",
-          "status": "scheduled",
-          "country": "Desconhecido"
+          "country": "Chile"
         }
       ],
       "status": "awaiting_independent_source",
@@ -495,7 +106,7 @@
           "market": "MATCH_WINNER",
           "outcome": "HOME",
           "url": "https://www.betclan.com/basketball/predictionsdetails/205369461/Minas-vs-Sao-Jose-prediction-h2h-tip-and-match-preview/",
-          "fetched_at": "2026-12-05T19:54:50.351632+00:00",
+          "fetched_at": "2026-12-05T20:20:17.011075+00:00",
           "competition": "Brazil NBB",
           "metric": 89.0,
           "metric_kind": "model_pct",
@@ -540,7 +151,7 @@
           "market": "MATCH_WINNER",
           "outcome": "AWAY",
           "url": "https://www.betclan.com/basketball/predictionsdetails/205369455/Pato-Basquete-vs-Franca-prediction-h2h-tip-and-match-preview/",
-          "fetched_at": "2026-12-05T19:54:50.387937+00:00",
+          "fetched_at": "2026-12-05T20:20:16.957880+00:00",
           "competition": "Brazil NBB",
           "metric": 89.0,
           "metric_kind": "model_pct",
@@ -585,13 +196,103 @@
           "market": "FT_TOTAL_1.5",
           "outcome": "OVER",
           "url": "https://www.statarea.com/olddevices/prediction/2026-12-05/",
-          "fetched_at": "2026-12-05T19:54:46.703543+00:00",
+          "fetched_at": "2026-12-05T20:20:13.704073+00:00",
           "competition": "Guatemala Liga Nacional Apertura Playoffs",
           "metric": 78.0,
           "metric_kind": "model_pct",
           "votes_for": 0,
           "votes_total": 0,
           "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "status": "awaiting_independent_source",
+      "is_recommendation": false,
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    },
+    {
+      "sport": "football",
+      "home": "Xelaju",
+      "away": "Guastatoya",
+      "match": "Xelaju vs Guastatoya",
+      "kickoff": "2026-12-05T21:00:00+00:00",
+      "country": "Desconhecido",
+      "competition": "Guatemala Liga Nacional Apertura Playoffs",
+      "market": "FT_TOTAL_3.5",
+      "outcome": "UNDER",
+      "selection": "Menos de 3.5 golos",
+      "odds": null,
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "statarea",
+          "sport": "football",
+          "home": "Xelaju",
+          "away": "Guastatoya",
+          "event_date": "2026-12-05",
+          "kickoff": null,
+          "market": "FT_TOTAL_3.5",
+          "outcome": "UNDER",
+          "url": "https://www.statarea.com/olddevices/prediction/2026-12-05/",
+          "fetched_at": "2026-12-05T20:20:13.704073+00:00",
+          "competition": "Guatemala Liga Nacional Apertura Playoffs",
+          "metric": 69.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "status": "awaiting_independent_source",
+      "is_recommendation": false,
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    },
+    {
+      "sport": "football",
+      "home": "Xelajú",
+      "away": "Guastatoya",
+      "match": "Xelajú vs Guastatoya",
+      "kickoff": "2026-12-05T21:00:00+00:00",
+      "country": "Desconhecido",
+      "competition": "Guatemala Liga Nacional",
+      "market": "FT_1X2",
+      "outcome": "HOME",
+      "selection": "Xelajú vence",
+      "odds": 1.36,
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Xelajú",
+          "away": "Guastatoya",
+          "event_date": "2026-12-05",
+          "kickoff": "2026-12-05T21:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.zulubet.com/tips-05-12-2026.html",
+          "fetched_at": "2026-12-05T20:20:11.752153+00:00",
+          "competition": "Guatemala Liga Nacional",
+          "metric": 77.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.36,
           "event_id": "",
           "segment": "open",
           "status": "scheduled",
@@ -612,39 +313,39 @@
   "diagnostics": {
     "coverage": "partial",
     "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
-    "today_forecasts": 587,
-    "today_events": 249,
-    "eligible_forecasts": 200,
-    "eligible_events": 111,
+    "today_forecasts": 574,
+    "today_events": 247,
+    "eligible_forecasts": 194,
+    "eligible_events": 110,
     "threshold_reasons": {
-      "insufficient_votes": 9,
-      "below_source_threshold": 309,
-      "missing_metric": 5
+      "insufficient_votes": 4,
+      "below_source_threshold": 307,
+      "missing_metric": 3
     },
     "comparison_rejections": {
-      "insufficient_sources": 10,
-      "missing_kickoff": 148,
+      "insufficient_sources": 6,
+      "missing_kickoff": 151,
       "odds_filter": 0,
       "below_consensus_score": 0
     },
-    "watchlist_total": 10,
+    "watchlist_total": 6,
     "by_source": [
       {
         "id": "betclan",
         "collected": 39,
-        "today": 15,
-        "eligible": 5
+        "today": 9,
+        "eligible": 2
       },
       {
         "id": "olbg",
-        "collected": 135,
-        "today": 11,
-        "eligible": 1
+        "collected": 132,
+        "today": 5,
+        "eligible": 0
       },
       {
         "id": "protipster",
-        "collected": 5,
-        "today": 5,
+        "collected": 6,
+        "today": 3,
         "eligible": 0
       },
       {
@@ -657,22 +358,22 @@
         "id": "vitibet",
         "collected": 145,
         "today": 145,
-        "eligible": 43
+        "eligible": 42
       },
       {
         "id": "zulubet",
-        "collected": 67,
-        "today": 67,
-        "eligible": 3
+        "collected": 68,
+        "today": 68,
+        "eligible": 2
       }
     ],
     "by_sport": [
       {
         "id": "football",
-        "forecasts": 579,
-        "eligible": 198,
-        "events": 244,
-        "confirmed": 2,
+        "forecasts": 567,
+        "eligible": 192,
+        "events": 243,
+        "confirmed": 0,
         "sources": [
           "betclan",
           "olbg",
@@ -703,9 +404,9 @@
       },
       {
         "id": "hockey",
-        "forecasts": 2,
+        "forecasts": 1,
         "eligible": 0,
-        "events": 2,
+        "events": 1,
         "confirmed": 0,
         "sources": [
           "olbg"
@@ -725,7 +426,7 @@
     {
       "date": "2026-12-06",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-12-05T19:54:51.725632+00:00",
+      "updated_at": "2026-12-05T20:20:18.756018+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -748,18 +449,63 @@
         "history_min_sample": 30,
         "history_warning_roi": -10
       },
-      "total_collected": 735,
-      "total_eligible": 7,
+      "total_collected": 734,
+      "total_eligible": 8,
       "total_selected": 0,
       "discarded": {
-        "other_day": 622,
+        "other_day": 606,
         "started_or_soon": 0,
         "stale": 0,
-        "threshold": 106,
+        "threshold": 120,
         "conflict": 0,
         "excluded": 0
       },
       "watchlist": [
+        {
+          "sport": "football",
+          "home": "Arda Kardzhali",
+          "away": "Dunav Ruse",
+          "match": "Arda Kardzhali vs Dunav Ruse",
+          "kickoff": "2026-12-06T10:45:00+00:00",
+          "country": "Bulgaria",
+          "competition": "Bulgaria First League",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "selection": "Arda Kardzhali vence",
+          "odds": null,
+          "source_count": 1,
+          "sources": [
+            {
+              "source": "betclan",
+              "sport": "football",
+              "home": "Arda Kardzhali",
+              "away": "Dunav Ruse",
+              "event_date": "2026-12-06",
+              "kickoff": null,
+              "market": "FT_1X2",
+              "outcome": "HOME",
+              "url": "https://www.betclan.com/predictionsdetails/football/1551159/arda-kardzhali-v-dunav-ruse-prediction-h2h-tip-and-match-preview/",
+              "fetched_at": "2026-12-05T20:20:18.647093+00:00",
+              "competition": "Bulgaria First League",
+              "metric": 67.0,
+              "metric_kind": "model_pct",
+              "votes_for": 0,
+              "votes_total": 0,
+              "odds": null,
+              "event_id": "",
+              "segment": "open",
+              "status": "scheduled",
+              "country": "Bulgaria"
+            }
+          ],
+          "status": "awaiting_independent_source",
+          "is_recommendation": false,
+          "fixture_verification": {
+            "source": "openligadb_calendar",
+            "counts_as_prediction": false,
+            "status": "out_of_scope"
+          }
+        },
         {
           "sport": "football",
           "home": "Beşiktaş",
@@ -784,7 +530,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.betclan.com/predictionsdetails/football/1584486/be%C5%9Fikta%C5%9F-v-samsunspor-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-05T19:54:51.051703+00:00",
+              "fetched_at": "2026-12-05T20:20:17.848549+00:00",
               "competition": "Türkiye Süper Lig",
               "metric": 81.0,
               "metric_kind": "model_pct",
@@ -829,7 +575,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1584486/be%C5%9Fikta%C5%9F-v-samsunspor-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-05T19:54:51.051703+00:00",
+              "fetched_at": "2026-12-05T20:20:17.848549+00:00",
               "competition": "Türkiye Süper Lig",
               "metric": 70.0,
               "metric_kind": "model_pct",
@@ -874,7 +620,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.betclan.com/predictionsdetails/football/1584492/trabzonspor-v-%C3%87orum-fk-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-05T19:54:51.547402+00:00",
+              "fetched_at": "2026-12-05T20:20:18.309311+00:00",
               "competition": "Türkiye Süper Lig",
               "metric": 68.0,
               "metric_kind": "model_pct",
@@ -919,7 +665,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1584492/trabzonspor-v-%C3%87orum-fk-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-05T19:54:51.547402+00:00",
+              "fetched_at": "2026-12-05T20:20:18.309311+00:00",
               "competition": "Türkiye Süper Lig",
               "metric": 69.0,
               "metric_kind": "model_pct",
@@ -964,7 +710,7 @@
               "market": "FT_1X2",
               "outcome": "AWAY",
               "url": "https://www.betclan.com/predictionsdetails/football/1649681/plymouth-parkway-v-barnet-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-05T19:54:51.456721+00:00",
+              "fetched_at": "2026-12-05T20:20:18.349381+00:00",
               "competition": "England FA Cup",
               "metric": 72.0,
               "metric_kind": "model_pct",
@@ -1009,7 +755,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1649681/plymouth-parkway-v-barnet-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-05T19:54:51.456721+00:00",
+              "fetched_at": "2026-12-05T20:20:18.349381+00:00",
               "competition": "England FA Cup",
               "metric": 71.0,
               "metric_kind": "model_pct",
@@ -1054,7 +800,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.betclan.com/predictionsdetails/football/1550217/ac-milan-v-parma-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-05T19:54:51.092766+00:00",
+              "fetched_at": "2026-12-05T20:20:17.806968+00:00",
               "competition": "Italy Serie A",
               "metric": 81.0,
               "metric_kind": "model_pct",
@@ -1081,38 +827,39 @@
       "diagnostics": {
         "coverage": "partial",
         "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
-        "today_forecasts": 113,
-        "today_events": 89,
-        "eligible_forecasts": 7,
-        "eligible_events": 4,
+        "today_forecasts": 128,
+        "today_events": 97,
+        "eligible_forecasts": 8,
+        "eligible_events": 5,
         "threshold_reasons": {
-          "insufficient_votes": 86,
-          "below_source_threshold": 20
+          "insufficient_votes": 92,
+          "below_source_threshold": 25,
+          "missing_metric": 3
         },
         "comparison_rejections": {
-          "insufficient_sources": 7,
+          "insufficient_sources": 8,
           "missing_kickoff": 0,
           "odds_filter": 0,
           "below_consensus_score": 0
         },
-        "watchlist_total": 7,
+        "watchlist_total": 8,
         "by_source": [
           {
             "id": "betclan",
             "collected": 39,
-            "today": 24,
-            "eligible": 7
+            "today": 30,
+            "eligible": 8
           },
           {
             "id": "olbg",
-            "collected": 135,
-            "today": 89,
+            "collected": 132,
+            "today": 95,
             "eligible": 0
           },
           {
             "id": "protipster",
-            "collected": 5,
-            "today": 0,
+            "collected": 6,
+            "today": 3,
             "eligible": 0
           },
           {
@@ -1129,7 +876,7 @@
           },
           {
             "id": "zulubet",
-            "collected": 67,
+            "collected": 68,
             "today": 0,
             "eligible": 0
           }
@@ -1137,13 +884,14 @@
         "by_sport": [
           {
             "id": "football",
-            "forecasts": 81,
-            "eligible": 7,
-            "events": 57,
+            "forecasts": 95,
+            "eligible": 8,
+            "events": 64,
             "confirmed": 0,
             "sources": [
               "betclan",
-              "olbg"
+              "olbg",
+              "protipster"
             ]
           },
           {
@@ -1158,9 +906,9 @@
           },
           {
             "id": "basketball",
-            "forecasts": 8,
+            "forecasts": 7,
             "eligible": 0,
-            "events": 8,
+            "events": 7,
             "confirmed": 0,
             "sources": [
               "olbg"
@@ -1168,9 +916,9 @@
           },
           {
             "id": "hockey",
-            "forecasts": 9,
+            "forecasts": 11,
             "eligible": 0,
-            "events": 9,
+            "events": 11,
             "confirmed": 0,
             "sources": [
               "olbg"
@@ -1198,7 +946,7 @@
     {
       "date": "2026-12-07",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-12-05T19:54:51.725632+00:00",
+      "updated_at": "2026-12-05T20:20:18.756018+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -1221,11 +969,11 @@
         "history_min_sample": 30,
         "history_warning_roi": -10
       },
-      "total_collected": 735,
+      "total_collected": 734,
       "total_eligible": 0,
       "total_selected": 0,
       "discarded": {
-        "other_day": 725,
+        "other_day": 724,
         "started_or_soon": 0,
         "stale": 0,
         "threshold": 10,
@@ -1261,13 +1009,13 @@
           },
           {
             "id": "olbg",
-            "collected": 135,
+            "collected": 132,
             "today": 10,
             "eligible": 0
           },
           {
             "id": "protipster",
-            "collected": 5,
+            "collected": 6,
             "today": 0,
             "eligible": 0
           },
@@ -1285,7 +1033,7 @@
           },
           {
             "id": "zulubet",
-            "collected": 67,
+            "collected": 68,
             "today": 0,
             "eligible": 0
           }
@@ -1371,7 +1119,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-05T19:54:51.725632+00:00",
+    "generated_at": "2026-12-05T20:20:18.756018+00:00",
     "window_from": "2026-12-05",
     "window_through": "2026-12-07",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -2329,21 +2077,21 @@
   "performance": {
     "overall": {
       "total": 174,
-      "settled": 134,
-      "wins": 90,
-      "losses": 44,
-      "pending": 37,
+      "settled": 138,
+      "wins": 92,
+      "losses": 46,
+      "pending": 33,
       "void": 3,
-      "hit_rate": 67.2,
+      "hit_rate": 66.7,
       "hit_rate_interval_95": [
-        58.8,
-        74.5
+        58.4,
+        74.0
       ],
-      "priced_settled": 95,
-      "odds_coverage": 70.9,
-      "paper_profit_units": -11.42,
-      "paper_roi_pct": -12.02,
-      "paper_max_drawdown_units": 12.46,
+      "priced_settled": 97,
+      "odds_coverage": 70.3,
+      "paper_profit_units": -12.3,
+      "paper_roi_pct": -12.68,
+      "paper_max_drawdown_units": 12.7,
       "sufficient_sample": true
     },
     "by_sport": [
@@ -2370,21 +2118,21 @@
       {
         "key": "football",
         "total": 157,
-        "settled": 125,
-        "wins": 83,
-        "losses": 42,
-        "pending": 32,
+        "settled": 129,
+        "wins": 85,
+        "losses": 44,
+        "pending": 28,
         "void": 0,
-        "hit_rate": 66.4,
+        "hit_rate": 65.9,
         "hit_rate_interval_95": [
-          57.7,
-          74.1
+          57.4,
+          73.5
         ],
-        "priced_settled": 86,
-        "odds_coverage": 68.8,
-        "paper_profit_units": -10.56,
-        "paper_roi_pct": -12.28,
-        "paper_max_drawdown_units": 11.2,
+        "priced_settled": 88,
+        "odds_coverage": 68.2,
+        "paper_profit_units": -11.44,
+        "paper_roi_pct": -13.0,
+        "paper_max_drawdown_units": 11.44,
         "sufficient_sample": true
       },
       {
@@ -2452,20 +2200,20 @@
       {
         "key": "Bulgaria",
         "total": 3,
-        "settled": 0,
-        "wins": 0,
+        "settled": 1,
+        "wins": 1,
         "losses": 0,
-        "pending": 3,
+        "pending": 2,
         "void": 0,
-        "hit_rate": null,
+        "hit_rate": 100.0,
         "hit_rate_interval_95": [
-          null,
-          null
+          20.7,
+          100
         ],
-        "priced_settled": 0,
-        "odds_coverage": 0,
-        "paper_profit_units": 0,
-        "paper_roi_pct": null,
+        "priced_settled": 1,
+        "odds_coverage": 100.0,
+        "paper_profit_units": 0.12,
+        "paper_roi_pct": 12.0,
         "paper_max_drawdown_units": 0,
         "sufficient_sample": false
       },
@@ -2652,18 +2400,18 @@
       {
         "key": "Italy",
         "total": 12,
-        "settled": 8,
-        "wins": 6,
+        "settled": 9,
+        "wins": 7,
         "losses": 2,
-        "pending": 4,
+        "pending": 3,
         "void": 0,
-        "hit_rate": 75.0,
+        "hit_rate": 77.8,
         "hit_rate_interval_95": [
-          40.9,
-          92.9
+          45.3,
+          93.7
         ],
         "priced_settled": 6,
-        "odds_coverage": 75.0,
+        "odds_coverage": 66.7,
         "paper_profit_units": 1.27,
         "paper_roi_pct": 21.17,
         "paper_max_drawdown_units": 1.0,
@@ -2772,21 +2520,21 @@
       {
         "key": "Portugal",
         "total": 4,
-        "settled": 3,
+        "settled": 4,
         "wins": 3,
-        "losses": 0,
-        "pending": 1,
+        "losses": 1,
+        "pending": 0,
         "void": 0,
-        "hit_rate": 100.0,
+        "hit_rate": 75.0,
         "hit_rate_interval_95": [
-          43.8,
-          100
+          30.1,
+          95.4
         ],
-        "priced_settled": 1,
-        "odds_coverage": 33.3,
-        "paper_profit_units": 0.14,
-        "paper_roi_pct": 14.0,
-        "paper_max_drawdown_units": 0,
+        "priced_settled": 2,
+        "odds_coverage": 50.0,
+        "paper_profit_units": -0.86,
+        "paper_roi_pct": -43.0,
+        "paper_max_drawdown_units": 1.0,
         "sufficient_sample": false
       },
       {
@@ -2872,18 +2620,18 @@
       {
         "key": "Switzerland",
         "total": 2,
-        "settled": 0,
+        "settled": 1,
         "wins": 0,
-        "losses": 0,
-        "pending": 2,
+        "losses": 1,
+        "pending": 1,
         "void": 0,
-        "hit_rate": null,
+        "hit_rate": 0.0,
         "hit_rate_interval_95": [
-          null,
-          null
+          0,
+          79.3
         ],
         "priced_settled": 0,
-        "odds_coverage": 0,
+        "odds_coverage": 0.0,
         "paper_profit_units": 0,
         "paper_roi_pct": null,
         "paper_max_drawdown_units": 0,
@@ -2934,20 +2682,20 @@
       {
         "key": "FT_1X2",
         "total": 126,
-        "settled": 104,
-        "wins": 74,
-        "losses": 30,
-        "pending": 22,
+        "settled": 106,
+        "wins": 75,
+        "losses": 31,
+        "pending": 20,
         "void": 0,
-        "hit_rate": 71.2,
+        "hit_rate": 70.8,
         "hit_rate_interval_95": [
-          61.8,
-          79.0
+          61.5,
+          78.6
         ],
-        "priced_settled": 84,
-        "odds_coverage": 80.8,
-        "paper_profit_units": -8.56,
-        "paper_roi_pct": -10.19,
+        "priced_settled": 86,
+        "odds_coverage": 81.1,
+        "paper_profit_units": -9.44,
+        "paper_roi_pct": -10.98,
         "paper_max_drawdown_units": 10.18,
         "sufficient_sample": true
       },
@@ -2974,18 +2722,18 @@
       {
         "key": "FT_TOTAL_2.5",
         "total": 30,
-        "settled": 20,
-        "wins": 9,
-        "losses": 11,
-        "pending": 10,
+        "settled": 22,
+        "wins": 10,
+        "losses": 12,
+        "pending": 8,
         "void": 0,
-        "hit_rate": 45.0,
+        "hit_rate": 45.5,
         "hit_rate_interval_95": [
-          25.8,
-          65.8
+          26.9,
+          65.3
         ],
         "priced_settled": 1,
-        "odds_coverage": 5.0,
+        "odds_coverage": 4.5,
         "paper_profit_units": -1,
         "paper_roi_pct": -100.0,
         "paper_max_drawdown_units": 1,
@@ -3083,20 +2831,20 @@
         "sport": "football",
         "country": "Bulgaria",
         "total": 3,
-        "settled": 0,
-        "wins": 0,
+        "settled": 1,
+        "wins": 1,
         "losses": 0,
-        "pending": 3,
+        "pending": 2,
         "void": 0,
-        "hit_rate": null,
+        "hit_rate": 100.0,
         "hit_rate_interval_95": [
-          null,
-          null
+          20.7,
+          100
         ],
-        "priced_settled": 0,
-        "odds_coverage": 0,
-        "paper_profit_units": 0,
-        "paper_roi_pct": null,
+        "priced_settled": 1,
+        "odds_coverage": 100.0,
+        "paper_profit_units": 0.12,
+        "paper_roi_pct": 12.0,
         "paper_max_drawdown_units": 0,
         "sufficient_sample": false,
         "review_suggested": false
@@ -3303,18 +3051,18 @@
         "sport": "football",
         "country": "Italy",
         "total": 12,
-        "settled": 8,
-        "wins": 6,
+        "settled": 9,
+        "wins": 7,
         "losses": 2,
-        "pending": 4,
+        "pending": 3,
         "void": 0,
-        "hit_rate": 75.0,
+        "hit_rate": 77.8,
         "hit_rate_interval_95": [
-          40.9,
-          92.9
+          45.3,
+          93.7
         ],
         "priced_settled": 6,
-        "odds_coverage": 75.0,
+        "odds_coverage": 66.7,
         "paper_profit_units": 1.27,
         "paper_roi_pct": 21.17,
         "paper_max_drawdown_units": 1.0,
@@ -3435,21 +3183,21 @@
         "sport": "football",
         "country": "Portugal",
         "total": 4,
-        "settled": 3,
+        "settled": 4,
         "wins": 3,
-        "losses": 0,
-        "pending": 1,
+        "losses": 1,
+        "pending": 0,
         "void": 0,
-        "hit_rate": 100.0,
+        "hit_rate": 75.0,
         "hit_rate_interval_95": [
-          43.8,
-          100
+          30.1,
+          95.4
         ],
-        "priced_settled": 1,
-        "odds_coverage": 33.3,
-        "paper_profit_units": 0.14,
-        "paper_roi_pct": 14.0,
-        "paper_max_drawdown_units": 0,
+        "priced_settled": 2,
+        "odds_coverage": 50.0,
+        "paper_profit_units": -0.86,
+        "paper_roi_pct": -43.0,
+        "paper_max_drawdown_units": 1.0,
         "sufficient_sample": false,
         "review_suggested": false
       },
@@ -3545,18 +3293,18 @@
         "sport": "football",
         "country": "Switzerland",
         "total": 2,
-        "settled": 0,
+        "settled": 1,
         "wins": 0,
-        "losses": 0,
-        "pending": 2,
+        "losses": 1,
+        "pending": 1,
         "void": 0,
-        "hit_rate": null,
+        "hit_rate": 0.0,
         "hit_rate_interval_95": [
-          null,
-          null
+          0,
+          79.3
         ],
         "priced_settled": 0,
-        "odds_coverage": 0,
+        "odds_coverage": 0.0,
         "paper_profit_units": 0,
         "paper_roi_pct": null,
         "paper_max_drawdown_units": 0,
@@ -3656,6 +3404,26 @@
         "sufficient_sample": false
       },
       {
+        "key": "Italy Serie A",
+        "total": 8,
+        "settled": 6,
+        "wins": 5,
+        "losses": 1,
+        "pending": 2,
+        "void": 0,
+        "hit_rate": 83.3,
+        "hit_rate_interval_95": [
+          43.6,
+          97.0
+        ],
+        "priced_settled": 5,
+        "odds_coverage": 83.3,
+        "paper_profit_units": 0.97,
+        "paper_roi_pct": 19.4,
+        "paper_max_drawdown_units": 1.0,
+        "sufficient_sample": false
+      },
+      {
         "key": "England Championship",
         "total": 7,
         "settled": 6,
@@ -3693,26 +3461,6 @@
         "paper_profit_units": -0.83,
         "paper_roi_pct": -41.5,
         "paper_max_drawdown_units": 1,
-        "sufficient_sample": false
-      },
-      {
-        "key": "Italy Serie A",
-        "total": 8,
-        "settled": 5,
-        "wins": 4,
-        "losses": 1,
-        "pending": 3,
-        "void": 0,
-        "hit_rate": 80.0,
-        "hit_rate_interval_95": [
-          37.6,
-          96.4
-        ],
-        "priced_settled": 5,
-        "odds_coverage": 100.0,
-        "paper_profit_units": 0.97,
-        "paper_roi_pct": 19.4,
-        "paper_max_drawdown_units": 1.0,
         "sufficient_sample": false
       },
       {
@@ -3836,6 +3584,26 @@
         "sufficient_sample": false
       },
       {
+        "key": "Portugal Primeira Liga",
+        "total": 4,
+        "settled": 4,
+        "wins": 3,
+        "losses": 1,
+        "pending": 0,
+        "void": 0,
+        "hit_rate": 75.0,
+        "hit_rate_interval_95": [
+          30.1,
+          95.4
+        ],
+        "priced_settled": 2,
+        "odds_coverage": 50.0,
+        "paper_profit_units": -0.86,
+        "paper_roi_pct": -43.0,
+        "paper_max_drawdown_units": 1.0,
+        "sufficient_sample": false
+      },
+      {
         "key": "Scotland Premiership",
         "total": 4,
         "settled": 4,
@@ -3872,26 +3640,6 @@
         "odds_coverage": 100.0,
         "paper_profit_units": 1.35,
         "paper_roi_pct": 33.75,
-        "paper_max_drawdown_units": 0,
-        "sufficient_sample": false
-      },
-      {
-        "key": "Portugal Primeira Liga",
-        "total": 4,
-        "settled": 3,
-        "wins": 3,
-        "losses": 0,
-        "pending": 1,
-        "void": 0,
-        "hit_rate": 100.0,
-        "hit_rate_interval_95": [
-          43.8,
-          100
-        ],
-        "priced_settled": 1,
-        "odds_coverage": 33.3,
-        "paper_profit_units": 0.14,
-        "paper_roi_pct": 14.0,
         "paper_max_drawdown_units": 0,
         "sufficient_sample": false
       },
@@ -4196,6 +3944,26 @@
         "sufficient_sample": false
       },
       {
+        "key": "Bulgaria First League",
+        "total": 3,
+        "settled": 1,
+        "wins": 1,
+        "losses": 0,
+        "pending": 2,
+        "void": 0,
+        "hit_rate": 100.0,
+        "hit_rate_interval_95": [
+          20.7,
+          100
+        ],
+        "priced_settled": 1,
+        "odds_coverage": 100.0,
+        "paper_profit_units": 0.12,
+        "paper_roi_pct": 12.0,
+        "paper_max_drawdown_units": 0,
+        "sufficient_sample": false
+      },
+      {
         "key": "Poland Ekstraklasa",
         "total": 3,
         "settled": 1,
@@ -4212,6 +3980,26 @@
         "odds_coverage": 100.0,
         "paper_profit_units": 0.45,
         "paper_roi_pct": 45.0,
+        "paper_max_drawdown_units": 0,
+        "sufficient_sample": false
+      },
+      {
+        "key": "Switzerland Super League",
+        "total": 2,
+        "settled": 1,
+        "wins": 0,
+        "losses": 1,
+        "pending": 1,
+        "void": 0,
+        "hit_rate": 0.0,
+        "hit_rate_interval_95": [
+          0,
+          79.3
+        ],
+        "priced_settled": 0,
+        "odds_coverage": 0.0,
+        "paper_profit_units": 0,
+        "paper_roi_pct": null,
         "paper_max_drawdown_units": 0,
         "sufficient_sample": false
       },
@@ -4976,47 +4764,7 @@
         "sufficient_sample": false
       },
       {
-        "key": "Bulgaria First League",
-        "total": 3,
-        "settled": 0,
-        "wins": 0,
-        "losses": 0,
-        "pending": 3,
-        "void": 0,
-        "hit_rate": null,
-        "hit_rate_interval_95": [
-          null,
-          null
-        ],
-        "priced_settled": 0,
-        "odds_coverage": 0,
-        "paper_profit_units": 0,
-        "paper_roi_pct": null,
-        "paper_max_drawdown_units": 0,
-        "sufficient_sample": false
-      },
-      {
         "key": "Israel Ligat Haal",
-        "total": 2,
-        "settled": 0,
-        "wins": 0,
-        "losses": 0,
-        "pending": 2,
-        "void": 0,
-        "hit_rate": null,
-        "hit_rate_interval_95": [
-          null,
-          null
-        ],
-        "priced_settled": 0,
-        "odds_coverage": 0,
-        "paper_profit_units": 0,
-        "paper_roi_pct": null,
-        "paper_max_drawdown_units": 0,
-        "sufficient_sample": false
-      },
-      {
-        "key": "Switzerland Super League",
         "total": 2,
         "settled": 0,
         "wins": 0,
@@ -5180,15 +4928,15 @@
       {
         "key": "betclan + statarea",
         "total": 31,
-        "settled": 20,
-        "wins": 9,
-        "losses": 11,
-        "pending": 11,
+        "settled": 22,
+        "wins": 10,
+        "losses": 12,
+        "pending": 9,
         "void": 0,
-        "hit_rate": 45.0,
+        "hit_rate": 45.5,
         "hit_rate_interval_95": [
-          25.8,
-          65.8
+          26.9,
+          65.3
         ],
         "priced_settled": 0,
         "odds_coverage": 0.0,
@@ -5200,20 +4948,20 @@
       {
         "key": "betclan + vitibet + zulubet",
         "total": 18,
-        "settled": 15,
-        "wins": 7,
+        "settled": 16,
+        "wins": 8,
         "losses": 8,
-        "pending": 3,
+        "pending": 2,
         "void": 0,
-        "hit_rate": 46.7,
+        "hit_rate": 50.0,
         "hit_rate_interval_95": [
-          24.8,
-          69.9
+          28.0,
+          72.0
         ],
-        "priced_settled": 15,
+        "priced_settled": 16,
         "odds_coverage": 100.0,
-        "paper_profit_units": -6.7,
-        "paper_roi_pct": -44.67,
+        "paper_profit_units": -6.58,
+        "paper_roi_pct": -41.12,
         "paper_max_drawdown_units": 7.23,
         "sufficient_sample": false
       },
@@ -5320,21 +5068,21 @@
       {
         "key": "betclan + olbg + zulubet",
         "total": 4,
-        "settled": 3,
+        "settled": 4,
         "wins": 3,
-        "losses": 0,
-        "pending": 1,
+        "losses": 1,
+        "pending": 0,
         "void": 0,
-        "hit_rate": 100.0,
+        "hit_rate": 75.0,
         "hit_rate_interval_95": [
-          43.8,
-          100
+          30.1,
+          95.4
         ],
-        "priced_settled": 3,
+        "priced_settled": 4,
         "odds_coverage": 100.0,
-        "paper_profit_units": 1.32,
-        "paper_roi_pct": 44.0,
-        "paper_max_drawdown_units": 0,
+        "paper_profit_units": 0.32,
+        "paper_roi_pct": 8.0,
+        "paper_max_drawdown_units": 1.0,
         "sufficient_sample": false
       },
       {
@@ -5482,18 +5230,18 @@
       {
         "key": "silver",
         "total": 123,
-        "settled": 93,
-        "wins": 60,
-        "losses": 33,
-        "pending": 27,
+        "settled": 95,
+        "wins": 61,
+        "losses": 34,
+        "pending": 25,
         "void": 3,
-        "hit_rate": 64.5,
+        "hit_rate": 64.2,
         "hit_rate_interval_95": [
-          54.4,
-          73.5
+          54.2,
+          73.1
         ],
         "priced_settled": 62,
-        "odds_coverage": 66.7,
+        "odds_coverage": 65.3,
         "paper_profit_units": -5.98,
         "paper_roi_pct": -9.65,
         "paper_max_drawdown_units": 7.52,
@@ -5502,20 +5250,20 @@
       {
         "key": "gold",
         "total": 51,
-        "settled": 41,
-        "wins": 30,
-        "losses": 11,
-        "pending": 10,
+        "settled": 43,
+        "wins": 31,
+        "losses": 12,
+        "pending": 8,
         "void": 0,
-        "hit_rate": 73.2,
+        "hit_rate": 72.1,
         "hit_rate_interval_95": [
-          58.1,
-          84.3
+          57.3,
+          83.3
         ],
-        "priced_settled": 33,
-        "odds_coverage": 80.5,
-        "paper_profit_units": -5.44,
-        "paper_roi_pct": -16.48,
+        "priced_settled": 35,
+        "odds_coverage": 81.4,
+        "paper_profit_units": -6.32,
+        "paper_roi_pct": -18.06,
         "paper_max_drawdown_units": 7.31,
         "sufficient_sample": true
       }
@@ -5524,18 +5272,18 @@
       {
         "key": "70–74",
         "total": 102,
-        "settled": 72,
-        "wins": 45,
-        "losses": 27,
-        "pending": 27,
+        "settled": 74,
+        "wins": 46,
+        "losses": 28,
+        "pending": 25,
         "void": 3,
-        "hit_rate": 62.5,
+        "hit_rate": 62.2,
         "hit_rate_interval_95": [
-          51.0,
-          72.8
+          50.8,
+          72.4
         ],
         "priced_settled": 41,
-        "odds_coverage": 56.9,
+        "odds_coverage": 55.4,
         "paper_profit_units": -4.42,
         "paper_roi_pct": -10.78,
         "paper_max_drawdown_units": 6.56,
@@ -5544,20 +5292,20 @@
       {
         "key": "80–89",
         "total": 42,
-        "settled": 33,
-        "wins": 23,
-        "losses": 10,
-        "pending": 9,
+        "settled": 35,
+        "wins": 24,
+        "losses": 11,
+        "pending": 7,
         "void": 0,
-        "hit_rate": 69.7,
+        "hit_rate": 68.6,
         "hit_rate_interval_95": [
-          52.7,
-          82.6
+          52.0,
+          81.4
         ],
-        "priced_settled": 25,
-        "odds_coverage": 75.8,
-        "paper_profit_units": -5.73,
-        "paper_roi_pct": -22.92,
+        "priced_settled": 27,
+        "odds_coverage": 77.1,
+        "paper_profit_units": -6.61,
+        "paper_roi_pct": -24.48,
         "paper_max_drawdown_units": 7.59,
         "sufficient_sample": true
       },
@@ -5607,9 +5355,9 @@
         {
           "date": "2026-12-05",
           "picks": 11,
-          "wins": 5,
+          "wins": 7,
           "losses": 1,
-          "pending": 5,
+          "pending": 3,
           "void": 0,
           "status": "lost",
           "late": 12,
@@ -6207,8 +5955,11 @@
               "competition": "Bulgaria First League",
               "kickoff": "2026-12-05T15:30:00+00:00",
               "odds": 1.12,
-              "result": "pending",
-              "final_score": null,
+              "result": "win",
+              "final_score": [
+                1,
+                0
+              ],
               "sources": [
                 {
                   "source": "zulubet",
@@ -6285,8 +6036,11 @@
               "competition": "Italy Serie A",
               "kickoff": "2026-12-05T17:00:00+00:00",
               "odds": null,
-              "result": "pending",
-              "final_score": null,
+              "result": "win",
+              "final_score": [
+                4,
+                4
+              ],
               "sources": [
                 {
                   "source": "betclan",
@@ -12078,6 +11832,24 @@
     {
       "id": "espn",
       "name": "ESPN",
+      "resource": "soccer/por.1/20261206",
+      "checked_at": "2026-12-05T20:20:18.756018+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-12-05T23:20:18.756018+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/all/20261206",
+      "checked_at": "2026-12-05T20:20:18.756018+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-12-05T23:20:18.756018+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
       "resource": "soccer/all/20261205",
       "checked_at": "2026-12-05T19:29:45.270227+00:00",
       "collected": 1,
@@ -12123,20 +11895,20 @@
     {
       "id": "espn",
       "name": "ESPN",
-      "resource": "soccer/esp.1/20261205",
-      "checked_at": "2026-12-05T19:54:51.725632+00:00",
+      "resource": "soccer/por.1/20261205",
+      "checked_at": "2026-12-05T20:20:18.756018+00:00",
       "collected": 1,
       "status": "ok",
-      "next_check_at": "2026-12-05T22:54:51.725632+00:00"
+      "next_check_at": "2026-12-05T23:20:18.756018+00:00"
     },
     {
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/05-12-2026",
-      "checked_at": "2026-12-05T16:59:49.286502+00:00",
-      "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-05T19:59:49.286502+00:00"
+      "checked_at": "2026-12-05T20:20:18.756018+00:00",
+      "collected": 3,
+      "status": "ok",
+      "next_check_at": "2026-12-05T23:20:18.756018+00:00"
     },
     {
       "id": "espn",
@@ -12144,7 +11916,7 @@
       "resource": "basketball/euroleague/20261204",
       "checked_at": "2026-12-05T19:54:51.725632+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-05T22:54:51.725632+00:00"
     },
     {
@@ -12169,10 +11941,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261203",
-      "checked_at": "2026-12-05T16:59:49.286502+00:00",
+      "checked_at": "2026-12-05T20:20:18.756018+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-05T19:59:49.286502+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-05T23:20:18.756018+00:00"
     },
     {
       "id": "espn",
@@ -12232,10 +12004,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261201",
-      "checked_at": "2026-12-05T16:59:49.286502+00:00",
+      "checked_at": "2026-12-05T20:20:18.756018+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-05T19:59:49.286502+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-05T23:20:18.756018+00:00"
     },
     {
       "id": "espn",
@@ -12304,10 +12076,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/ita.1/20261129",
-      "checked_at": "2026-12-05T16:59:49.286502+00:00",
+      "checked_at": "2026-12-05T20:20:18.756018+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-05T19:59:49.286502+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-05T23:20:18.756018+00:00"
     },
     {
       "id": "zulubet_results",
@@ -12352,7 +12124,7 @@
       "id": "olbg",
       "name": "OLBG",
       "status": "ok",
-      "collected": 135,
+      "collected": 132,
       "raw_rows": 201,
       "message": "Recolha concluída",
       "pages": [
@@ -12370,7 +12142,7 @@
           "url": "https://www.olbg.com/betting-tips/Basketball/4",
           "status": "ok",
           "raw_rows": 21,
-          "collected": 12,
+          "collected": 11,
           "missing_scores": 0,
           "message": "Recolha concluída"
         },
@@ -12379,7 +12151,7 @@
           "url": "https://www.olbg.com/betting-tips/Football/1",
           "status": "ok",
           "raw_rows": 100,
-          "collected": 88,
+          "collected": 85,
           "missing_scores": 0,
           "message": "Recolha concluída"
         },
@@ -12388,7 +12160,7 @@
           "url": "https://www.olbg.com/betting-tips/Ice_Hockey/13",
           "status": "ok",
           "raw_rows": 54,
-          "collected": 13,
+          "collected": 14,
           "missing_scores": 0,
           "message": "Recolha concluída"
         },
@@ -12402,8 +12174,8 @@
           "message": "Recolha concluída"
         }
       ],
-      "today": 11,
-      "eligible": 1
+      "today": 5,
+      "eligible": 0
     },
     {
       "id": "forebet",
@@ -12461,21 +12233,21 @@
       "id": "protipster",
       "name": "ProTipster",
       "status": "partial",
-      "collected": 5,
+      "collected": 6,
       "raw_rows": 6,
-      "message": "5 tips sem Tip Score público; excluídas do consenso",
+      "message": "6 tips sem Tip Score público; excluídas do consenso",
       "pages": [
         {
           "id": "protipster",
           "url": "https://www.protipster.com/betting-tips/today",
           "status": "partial",
           "raw_rows": 6,
-          "collected": 5,
-          "missing_scores": 5,
-          "message": "5 tips sem Tip Score público; excluídas do consenso"
+          "collected": 6,
+          "missing_scores": 6,
+          "message": "6 tips sem Tip Score público; excluídas do consenso"
         }
       ],
-      "today": 5,
+      "today": 3,
       "eligible": 0
     },
     {
@@ -12502,22 +12274,22 @@
       "id": "zulubet",
       "name": "Zulubet",
       "status": "ok",
-      "collected": 67,
-      "raw_rows": 123,
+      "collected": 68,
+      "raw_rows": 124,
       "message": "Recolha concluída",
       "pages": [
         {
           "id": "zulubet",
           "url": "https://www.zulubet.com/tips-05-12-2026.html",
           "status": "ok",
-          "raw_rows": 123,
-          "collected": 67,
+          "raw_rows": 124,
+          "collected": 68,
           "missing_scores": 0,
           "message": "Recolha concluída"
         }
       ],
-      "today": 67,
-      "eligible": 3
+      "today": 68,
+      "eligible": 2
     },
     {
       "id": "vitibet",
@@ -12538,7 +12310,7 @@
         }
       ],
       "today": 145,
-      "eligible": 43
+      "eligible": 42
     },
     {
       "id": "statarea",
@@ -12582,7 +12354,7 @@
       "indexed_by_date": [
         {
           "date": "2026-12-05",
-          "fixtures": 98
+          "fixtures": 72
         },
         {
           "date": "2026-12-06",
@@ -12597,7 +12369,7 @@
         {
           "date": "2026-12-05",
           "sport": "football",
-          "fixtures": 25
+          "fixtures": 15
         },
         {
           "date": "2026-12-05",
@@ -12607,12 +12379,12 @@
         {
           "date": "2026-12-05",
           "sport": "basketball",
-          "fixtures": 69
+          "fixtures": 55
         },
         {
           "date": "2026-12-05",
           "sport": "hockey",
-          "fixtures": 4
+          "fixtures": 2
         },
         {
           "date": "2026-12-05",
@@ -12728,7 +12500,7 @@
           "indexed_fixtures": 2
         },
         {
-          "url": "https://www.betclan.com/predictionsdetails/football/1570476/barcelona-v-celta-vigo-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/predictionsdetails/football/1505581/d.-la-serena-v-a.-italiano-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
         },
@@ -12738,24 +12510,9 @@
           "collected": 2
         },
         {
-          "url": "https://www.betclan.com/predictionsdetails/football/1557499/brentford-v-manchester-city-prediction-h2h-tip-and-match-preview/",
-          "status": "ok",
-          "collected": 2
-        },
-        {
-          "url": "https://www.betclan.com/predictionsdetails/football/1570057/tenerife-v-eldense-prediction-h2h-tip-and-match-preview/",
-          "status": "ok",
-          "collected": 2
-        },
-        {
           "url": "https://www.betclan.com/basketball/predictionsdetails/205369461/Minas-vs-Sao-Jose-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 1
-        },
-        {
-          "url": "https://www.betclan.com/predictionsdetails/football/1552248/fortuna-sittard-v-pec-zwolle-prediction-h2h-tip-and-match-preview/",
-          "status": "ok",
-          "collected": 2
         },
         {
           "url": "https://www.betclan.com/basketball/predictionsdetails/205369455/Pato-Basquete-vs-Franca-prediction-h2h-tip-and-match-preview/",
@@ -12808,17 +12565,17 @@
           "collected": 2
         },
         {
+          "url": "https://www.betclan.com/predictionsdetails/football/1556175/kashiwa-reysol-v-avispa-fukuoka-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
+        },
+        {
           "url": "https://www.betclan.com/predictionsdetails/football/1563301/burnley-v-preston-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
         },
         {
           "url": "https://www.betclan.com/predictionsdetails/football/1593711/wellington-phoenix-v-adelaide-united-prediction-h2h-tip-and-match-preview/",
-          "status": "ok",
-          "collected": 2
-        },
-        {
-          "url": "https://www.betclan.com/predictionsdetails/football/1556175/kashiwa-reysol-v-avispa-fukuoka-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
         },
@@ -12843,20 +12600,35 @@
           "collected": 0
         },
         {
+          "url": "https://www.betclan.com/predictionsdetails/football/1556176/machida-zelvia-v-fagiano-okayama-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
+        },
+        {
+          "url": "https://www.betclan.com/predictionsdetails/football/1584487/erzurumspor-fk-v-kocaelispor-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
+        },
+        {
+          "url": "https://www.betclan.com/predictionsdetails/football/1551159/arda-kardzhali-v-dunav-ruse-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
+        },
+        {
           "url": "https://www.betclan.com/predictionsdetails/football/1570478/osasuna-v-elche-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
         }
       ],
-      "today": 15,
-      "eligible": 5
+      "today": 9,
+      "eligible": 2
     }
   ],
   "request_id": "",
-  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/47562226822",
+  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/47564681162",
   "status": "partial",
   "pipeline_health": {
-    "checked_at": "2026-12-05T19:54:51.725632+00:00",
+    "checked_at": "2026-12-05T20:20:18.756018+00:00",
     "schedule": "13,43 * * * *",
     "timezone": "UTC",
     "workflow_state": "active",
