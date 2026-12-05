@@ -14153,10 +14153,19 @@
       "date": "2026-12-05",
       "first_seen": "2026-12-05T00:05:19.155712+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-05T17:24:37.842920+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        2,
+        1
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205",
+        "source_event_id": "401879211",
+        "verified_at": "2026-12-05T17:24:37.842920+00:00"
+      }
     },
     {
       "id": "64910c5fa49d7494",
@@ -14476,10 +14485,19 @@
       "date": "2026-12-05",
       "first_seen": "2026-12-05T00:05:19.155712+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-05T17:24:37.842920+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        5,
+        1
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.1/scoreboard?dates=20261205",
+        "source_event_id": "401878319",
+        "verified_at": "2026-12-05T17:24:37.842920+00:00"
+      }
     },
     {
       "id": "e7bfc9ab86da6968",
@@ -14976,10 +14994,19 @@
       "date": "2026-12-05",
       "first_seen": "2026-12-05T09:40:11.592553+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-05T17:24:37.842920+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        1,
+        4
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/nor.1/scoreboard?dates=20261205",
+        "source_event_id": "401843506",
+        "verified_at": "2026-12-05T17:24:37.842920+00:00"
+      }
     },
     {
       "id": "ff60af1a78aa4aa7",
@@ -15670,23 +15697,87 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "b57928fb4df64078",
+      "sport": "football",
+      "home": "Villarreal",
+      "away": "Real Sociedad",
+      "match": "Villarreal vs Real Sociedad",
+      "competition": "Spain La Liga",
+      "kickoff": "2026-12-05T17:30:00+00:00",
+      "market": "FT_TOTAL_2.5",
+      "country": "Spain",
+      "odds": null,
+      "odds_source": null,
+      "odds_observed_at": null,
+      "outcome": "OVER",
+      "selection": "Mais de 2.5 golos",
+      "score": 70.3,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Villarreal",
+          "away": "Real Sociedad",
+          "event_date": "2026-12-05",
+          "kickoff": null,
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.betclan.com/predictionsdetails/football/1570482/villarreal-v-real-sociedad-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-05T17:24:35.539213+00:00",
+          "competition": "Spain La Liga",
+          "metric": 70.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Spain"
+        },
+        {
+          "source": "statarea",
+          "sport": "football",
+          "home": "Villarreal",
+          "away": "Real Sociedad",
+          "event_date": "2026-12-05",
+          "kickoff": null,
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.statarea.com/olddevices/prediction/2026-12-05/",
+          "fetched_at": "2026-12-05T17:24:31.704169+00:00",
+          "competition": "Spain Laliga",
+          "metric": 68.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Spain"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-05",
+      "first_seen": "2026-12-05T17:24:37.842920+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
-    {
-      "id": "openligadb",
-      "name": "OpenLigaDB",
-      "resource": "bl1/2026",
-      "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "checked_at": "2026-12-05T16:20:45.320329+00:00",
-      "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
-      "license": "ODbL-1.0",
-      "license_url": "https://www.openligadb.de/en/license",
-      "collected": 0,
-      "status": "cached",
-      "message": "Intervalo de atualização respeitado",
-      "next_check_at": "2026-12-05T22:20:45.320329+00:00"
-    },
     {
       "id": "espn",
       "name": "ESPN",
@@ -15708,11 +15799,29 @@
     {
       "id": "espn",
       "name": "ESPN",
-      "resource": "soccer/ger.1/20261205",
-      "checked_at": "2026-12-05T16:59:49.286502+00:00",
+      "resource": "soccer/eng.1/20261205",
+      "checked_at": "2026-12-05T17:24:37.842920+00:00",
       "collected": 1,
       "status": "ok",
-      "next_check_at": "2026-12-05T19:59:49.286502+00:00"
+      "next_check_at": "2026-12-05T20:24:37.842920+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/sco.1/20261205",
+      "checked_at": "2026-12-05T17:24:37.842920+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-12-05T20:24:37.842920+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/nor.1/20261205",
+      "checked_at": "2026-12-05T17:24:37.842920+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-12-05T20:24:37.842920+00:00"
     },
     {
       "id": "zulubet_results",
@@ -15720,7 +15829,7 @@
       "resource": "zulubet/05-12-2026",
       "checked_at": "2026-12-05T16:59:49.286502+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-05T19:59:49.286502+00:00"
     },
     {
@@ -15756,7 +15865,7 @@
       "resource": "soccer/all/20261203",
       "checked_at": "2026-12-05T16:59:49.286502+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-05T19:59:49.286502+00:00"
     },
     {
@@ -15819,7 +15928,7 @@
       "resource": "soccer/all/20261201",
       "checked_at": "2026-12-05T16:59:49.286502+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-05T19:59:49.286502+00:00"
     },
     {
@@ -15844,10 +15953,10 @@
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/01-12-2026",
-      "checked_at": "2026-12-05T14:15:24.290215+00:00",
+      "checked_at": "2026-12-05T17:24:37.842920+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-05T17:15:24.290215+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-05T20:24:37.842920+00:00"
     },
     {
       "id": "espn",
@@ -15891,17 +16000,17 @@
       "resource": "soccer/ita.1/20261129",
       "checked_at": "2026-12-05T16:59:49.286502+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-05T19:59:49.286502+00:00"
     },
     {
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/29-11-2026",
-      "checked_at": "2026-12-05T14:15:24.290215+00:00",
+      "checked_at": "2026-12-05T17:24:37.842920+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-05T17:15:24.290215+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-05T20:24:37.842920+00:00"
     },
     {
       "id": "espn",
@@ -15935,7 +16044,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-05T16:59:49.286502+00:00",
+    "generated_at": "2026-12-05T17:24:37.842920+00:00",
     "window_from": "2026-12-05",
     "window_through": "2026-12-07",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
