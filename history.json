@@ -16331,10 +16331,19 @@
       "date": "2026-12-06",
       "first_seen": "2026-12-06T00:04:27.002260+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-06T15:24:35.326085+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        6,
+        2
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261206",
+        "source_event_id": "401888230",
+        "verified_at": "2026-12-06T15:24:35.326085+00:00"
+      }
     },
     {
       "id": "56904444990cfb4f",
@@ -17633,6 +17642,84 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "d10aa82e0e325841",
+      "sport": "football",
+      "home": "Atletico Madrid",
+      "away": "Real Betis",
+      "match": "Atletico Madrid vs Real Betis",
+      "competition": "Spain Primera Liga",
+      "kickoff": "2026-12-06T20:00:00+00:00",
+      "market": "FT_1X2",
+      "country": "Spain",
+      "odds": 1.53,
+      "odds_source": "olbg",
+      "odds_observed_at": "2026-12-06T15:24:23.417332+00:00",
+      "outcome": "HOME",
+      "selection": "Atletico Madrid vence",
+      "score": 73.4,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "olbg",
+          "sport": "football",
+          "home": "Atletico Madrid",
+          "away": "Real Betis",
+          "event_date": "2026-12-06",
+          "kickoff": "2026-12-06T20:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.olbg.com/betting-tips/Football/European_Competitions/Spain_Primera_Liga/Atletico_Madrid_v_Real_Betis/1?event_id=2049602",
+          "fetched_at": "2026-12-06T15:24:23.417332+00:00",
+          "competition": "Spain Primera Liga",
+          "metric": 75.0,
+          "metric_kind": "vote_pct",
+          "votes_for": 12,
+          "votes_total": 16,
+          "odds": 1.53,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Spain"
+        },
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Atletico Madrid",
+          "away": "Real Betis",
+          "event_date": "2026-12-06",
+          "kickoff": "2026-12-06T20:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.zulubet.com/tips-06-12-2026.html",
+          "fetched_at": "2026-12-06T15:24:25.647169+00:00",
+          "competition": "Spain La Liga",
+          "metric": 73.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.59,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Spain"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-06",
+      "first_seen": "2026-12-06T15:24:35.326085+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
@@ -17655,22 +17742,31 @@
       "next_check_at": "2026-12-06T17:34:25.321949+00:00"
     },
     {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/tur.1/20261206",
+      "checked_at": "2026-12-06T15:24:35.326085+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-12-06T18:24:35.326085+00:00"
+    },
+    {
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/06-12-2026",
-      "checked_at": "2026-12-06T12:14:42.775437+00:00",
+      "checked_at": "2026-12-06T15:24:35.326085+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-06T15:14:42.775437+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-06T18:24:35.326085+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261205",
-      "checked_at": "2026-12-06T12:14:42.775437+00:00",
+      "checked_at": "2026-12-06T15:24:35.326085+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-06T15:14:42.775437+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-06T18:24:35.326085+00:00"
     },
     {
       "id": "espn",
@@ -17721,19 +17817,19 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261204",
-      "checked_at": "2026-12-06T12:14:42.775437+00:00",
+      "checked_at": "2026-12-06T15:24:35.326085+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-06T15:14:42.775437+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-06T18:24:35.326085+00:00"
     },
     {
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/04-12-2026",
-      "checked_at": "2026-12-06T12:14:42.775437+00:00",
+      "checked_at": "2026-12-06T15:24:35.326085+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-06T15:14:42.775437+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-06T18:24:35.326085+00:00"
     },
     {
       "id": "espn",
@@ -17748,10 +17844,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/esp.copa_del_rey/20261203",
-      "checked_at": "2026-12-06T12:14:42.775437+00:00",
+      "checked_at": "2026-12-06T15:24:35.326085+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-06T15:14:42.775437+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-06T18:24:35.326085+00:00"
     },
     {
       "id": "espn",
@@ -17793,10 +17889,10 @@
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/02-12-2026",
-      "checked_at": "2026-12-06T12:14:42.775437+00:00",
+      "checked_at": "2026-12-06T15:24:35.326085+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-06T15:14:42.775437+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-06T18:24:35.326085+00:00"
     },
     {
       "id": "espn",
@@ -17838,10 +17934,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261130",
-      "checked_at": "2026-12-06T12:14:42.775437+00:00",
+      "checked_at": "2026-12-06T15:24:35.326085+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-06T15:14:42.775437+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-06T18:24:35.326085+00:00"
     },
     {
       "id": "espn",
@@ -17856,10 +17952,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/tur.1/20261129",
-      "checked_at": "2026-12-06T12:14:42.775437+00:00",
+      "checked_at": "2026-12-06T15:24:35.326085+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-06T15:14:42.775437+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-06T18:24:35.326085+00:00"
     },
     {
       "id": "espn",
@@ -17920,7 +18016,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-06T14:59:26.021256+00:00",
+    "generated_at": "2026-12-06T15:24:35.326085+00:00",
     "window_from": "2026-12-06",
     "window_through": "2026-12-08",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
