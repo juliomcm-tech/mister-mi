@@ -18766,7 +18766,7 @@
       "resource": "soccer/fra.1/20261206",
       "checked_at": "2026-12-07T07:03:27.125258+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-07T10:03:27.125258+00:00"
     },
     {
@@ -18775,7 +18775,7 @@
       "resource": "soccer/all/20261206",
       "checked_at": "2026-12-07T07:03:27.125258+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-07T10:03:27.125258+00:00"
     },
     {
@@ -18829,7 +18829,7 @@
       "resource": "soccer/fra.1/20261205",
       "checked_at": "2026-12-07T07:03:27.125258+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-07T10:03:27.125258+00:00"
     },
     {
@@ -18838,7 +18838,7 @@
       "resource": "zulubet/05-12-2026",
       "checked_at": "2026-12-07T07:03:27.125258+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-07T10:03:27.125258+00:00"
     },
     {
@@ -19052,8 +19052,8 @@
   "fixture_catalog": {
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
-    "status": "cached",
-    "generated_at": "2026-12-07T07:03:27.125258+00:00",
+    "status": "ok",
+    "generated_at": "2026-12-07T07:28:42.176524+00:00",
     "window_from": "2026-12-07",
     "window_through": "2026-12-09",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -19069,13 +19069,13 @@
         "league": "bl1",
         "season": 2026,
         "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-        "checked_at": "2026-12-07T01:14:19.534745+00:00",
+        "checked_at": "2026-12-07T07:28:42.176524+00:00",
         "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "cached",
-        "next_check_at": "2026-12-07T07:14:19.534745+00:00",
+        "status": "ok",
+        "next_check_at": "2026-12-07T13:28:42.176524+00:00",
         "cache_from": "2026-12-07",
         "cache_through": "2026-12-14",
         "fixtures": [
@@ -19268,13 +19268,13 @@
         "league": "bl2",
         "season": 2026,
         "url": "https://api.openligadb.de/getmatchdata/bl2/2026",
-        "checked_at": "2026-12-07T01:14:19.534745+00:00",
+        "checked_at": "2026-12-07T07:28:42.176524+00:00",
         "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "cached",
-        "next_check_at": "2026-12-07T07:14:19.534745+00:00",
+        "status": "ok",
+        "next_check_at": "2026-12-07T13:28:42.176524+00:00",
         "cache_from": "2026-12-07",
         "cache_through": "2026-12-14",
         "fixtures": [
@@ -19486,7 +19486,7 @@
     "id": "oddspedia",
     "name": "Oddspedia API",
     "configured": true,
-    "checked_at": "2026-12-07T01:14:19.534745+00:00",
+    "checked_at": "2026-12-07T07:28:42.176524+00:00",
     "url": "https://widgets.oddspedia.com/",
     "counts_as_prediction": false,
     "used_in_analysis": false,
@@ -19495,9 +19495,17 @@
     "status": "error",
     "reason": "provider_challenge",
     "http_status": 403,
-    "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
     "response_type": "html",
-    "next_check_at": "2026-12-07T07:14:19.534745+00:00",
-    "deferred": true
+    "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
+    "catalogue": {
+      "endpoint": "/api/sports",
+      "status": "error",
+      "reason": "provider_challenge",
+      "http_status": 403,
+      "response_type": "html",
+      "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação."
+    },
+    "searches": [],
+    "next_check_at": "2026-12-07T13:28:42.176524+00:00"
   }
 }
