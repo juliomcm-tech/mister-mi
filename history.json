@@ -20363,10 +20363,19 @@
       "date": "2026-12-08",
       "first_seen": "2026-12-08T07:07:08.183909+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "loss",
+      "settled_at": "2026-12-08T22:10:26.640242+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        1,
+        1
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261208",
+        "source_event_id": "401880107",
+        "verified_at": "2026-12-08T22:10:26.640242+00:00"
+      }
     },
     {
       "id": "52d6362bae6a42d0",
@@ -21078,6 +21087,15 @@
     {
       "id": "espn",
       "name": "ESPN",
+      "resource": "soccer/eng.2/20261209",
+      "checked_at": "2026-12-08T22:10:26.640242+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-12-09T01:10:26.640242+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
       "resource": "soccer/all/20261208",
       "checked_at": "2026-12-08T19:15:16.372773+00:00",
       "collected": 0,
@@ -21092,6 +21110,15 @@
       "collected": 0,
       "status": "cached",
       "next_check_at": "2026-12-08T23:05:09.869134+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/eng.2/20261208",
+      "checked_at": "2026-12-08T22:10:26.640242+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-12-09T01:10:26.640242+00:00"
     },
     {
       "id": "zulubet_results",
@@ -21376,8 +21403,8 @@
   "fixture_catalog": {
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
-    "status": "ok",
-    "generated_at": "2026-12-08T21:45:35.250733+00:00",
+    "status": "cached",
+    "generated_at": "2026-12-08T22:10:26.640242+00:00",
     "window_from": "2026-12-08",
     "window_through": "2026-12-10",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -21398,7 +21425,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "ok",
+        "status": "cached",
         "next_check_at": "2026-12-09T03:45:35.250733+00:00",
         "cache_from": "2026-12-08",
         "cache_through": "2026-12-15",
@@ -21597,7 +21624,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "ok",
+        "status": "cached",
         "next_check_at": "2026-12-09T03:45:35.250733+00:00",
         "cache_from": "2026-12-08",
         "cache_through": "2026-12-15",
@@ -21819,17 +21846,9 @@
     "status": "error",
     "reason": "provider_challenge",
     "http_status": 403,
-    "response_type": "html",
     "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
-    "catalogue": {
-      "endpoint": "/api/sports",
-      "status": "error",
-      "reason": "provider_challenge",
-      "http_status": 403,
-      "response_type": "html",
-      "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação."
-    },
-    "searches": [],
-    "next_check_at": "2026-12-09T03:45:35.250733+00:00"
+    "response_type": "html",
+    "next_check_at": "2026-12-09T03:45:35.250733+00:00",
+    "deferred": true
   }
 }
