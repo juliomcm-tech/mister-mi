@@ -150,14 +150,17 @@ def stats(hist: dict) -> dict:
     done = [p for p in hist.get("picks", {}).values() if p.get("result") in ("won", "lost")]
     bands = {"85–90%": (0.85, 0.90), "90–95%": (0.90, 0.95), "95%+": (0.95, 1.01)}
     vols = {"menos de 50 mil $": (0, 5e4), "50–500 mil $": (5e4, 5e5), "500 mil $ ou mais": (5e5, 1e15)}
-    by_sport = {}
+    by_sport, by_league = {}, {}
     for p in done:
         by_sport.setdefault(p["sport"], []).append(p)
+        by_league.setdefault(p.get("league_name") or p.get("league") or p["sport"], []).append(p)
     recent = sorted(done, key=lambda p: p.get("start") or "", reverse=True)[:40]
     return {"all": _agg(done),
             "bands": {k: _agg([p for p in done if lo <= p["p"] < hi]) for k, (lo, hi) in bands.items()},
             "volume": {k: _agg([p for p in done if lo <= (p.get("volume") or 0) < hi]) for k, (lo, hi) in vols.items()},
             "sports": {k: _agg(v) for k, v in by_sport.items()},
+            # por liga (as com mais jogos primeiro), com o desporto para o ícone
+            "leagues": {k: {**_agg(v), "sport": v[0]["sport"]} for k, v in sorted(by_league.items(), key=lambda kv: -len(kv[1]))},
             "recent": [{k: p.get(k) for k in ("title", "label", "p", "sport", "league_name", "start", "volume", "result")} for p in recent]}
 
 

@@ -75,13 +75,20 @@ function aggRow(lab, a) {
   const d = a.hit - a.promised;
   return `<tr><td>${esc(lab)}</td><td>${a.n}</td><td>${pct(a.promised)}</td><td class="${d >= -0.02 ? 'ok' : 'bad'}"><b>${pct(a.hit)}</b></td></tr>`;
 }
+// por liga: as 8 com mais jogos à vista, o resto escondido em «ver mais» para não ficar extenso
+function ligas(L) {
+  const E = Object.entries(L || {}); if (!E.length) return '';
+  const row = ([k, v]) => aggRow(`${(SPORT[v.sport] || ['•'])[0]} ${k}`, v);
+  const head = '<tr><th></th><th>Jogos</th><th>Prometia</th><th>Acertou</th></tr>';
+  return `<h3>Por liga</h3><table>${head}${E.slice(0, 8).map(row).join('')}</table>${E.length > 8 ? `<details class="more"><summary>Ver mais ${E.length - 8} ligas</summary><table>${head}${E.slice(8).map(row).join('')}</table></details>` : ''}`;
+}
 function vResultados() {
   if (!DATA) return '';
   const S = DATA.stats || {}, A = S.all || {};
   const tbl = (title, O, lab = k => k) => `<h3>${title}</h3><table><tr><th></th><th>Jogos</th><th>Prometia</th><th>Acertou</th></tr>${Object.entries(O || {}).map(([k, v]) => aggRow(lab(k), v)).join('')}</table>`;
   return `<h2>Resultados, conferidos</h2><p class="lead">Cada seleção é guardada antes do jogo e conferida depois com o resultado oficial do Polymarket. Verde = acertou o que prometia (ou mais).</p>
     <div class="kpis"><div><small>Jogos</small><b>${A.n || 0}</b></div><div><small>Prometia</small><b>${pct(A.promised)}</b></div><div><small>Acertou</small><b class="${A.n && A.hit >= A.promised - 0.02 ? 'ok' : A.n ? 'bad' : ''}">${pct(A.hit)}</b></div></div>
-    ${tbl('Por confiança', S.bands)}${tbl('Por dinheiro apostado', S.volume)}${tbl('Por desporto', S.sports, k => (SPORT[k] || ['', k]).join(' '))}
+    ${tbl('Por confiança', S.bands)}${tbl('Por dinheiro apostado', S.volume)}${tbl('Por desporto', S.sports, k => (SPORT[k] || ['', k]).join(' '))}${ligas(S.leagues)}
     <h3>Últimos jogos</h3>${(S.recent || []).map(r => `<div class="res"><span>${r.result === 'won' ? '<b class="ok">✓</b>' : '<b class="bad">✗</b>'} ${esc(r.label)} <small class="muted">${esc(r.title)} · ${when(r.start)}</small></span><b>${pct(r.p)}</b></div>`).join('') || '<div class="empty">Ainda nenhum jogo conferido: começa a contar a partir de agora.</div>'}
     <p class="note">Com 30+ jogos numa linha já dá para confiar no número; com menos, é sorte ou azar.</p>`;
 }

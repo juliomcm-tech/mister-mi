@@ -42,6 +42,9 @@ class MercadoTests(unittest.TestCase):
         s = stats(hist)
         self.assertEqual((s["all"]["n"], s["all"]["hit"]), (10, 0.9))
         self.assertEqual(s["bands"]["90–95%"]["n"], 10)
+        self.assertEqual(s["leagues"]["hockey"]["n"], 10)            # sem nome de liga: fica o desporto
+        hist["picks"]["0"]["league_name"] = "NHL"
+        self.assertEqual((stats(hist)["leagues"]["NHL"]["n"], stats(hist)["leagues"]["NHL"]["sport"]), (1, "hockey"))
         out = build({"games": [game("1", ["A", "B"], {"A": 0.88, "draw": 0.08, "B": 0.04, "q": 1})]}, hist, NOW)
         self.assertEqual(len(out["picks"]), 1)
         self.assertEqual(out["top"][0]["fav"], "A")
