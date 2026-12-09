@@ -21245,10 +21245,19 @@
       "date": "2026-12-09",
       "first_seen": "2026-12-09T00:06:18.625945+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-09T16:51:16.718960+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        1,
+        0
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/tennis/atp/scoreboard?dates=20261209",
+        "source_event_id": "187758",
+        "verified_at": "2026-12-09T16:51:16.718960+00:00"
+      }
     },
     {
       "id": "1e5a40cfc05dbcf8",
@@ -22044,11 +22053,20 @@
     {
       "id": "espn",
       "name": "ESPN",
+      "resource": "tennis/atp/20261209",
+      "checked_at": "2026-12-09T16:51:16.718960+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-12-09T19:51:16.718960+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
       "resource": "soccer/all/20261209",
-      "checked_at": "2026-12-09T13:30:58.072924+00:00",
+      "checked_at": "2026-12-09T16:51:16.718960+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-09T16:30:58.072924+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-09T19:51:16.718960+00:00"
     },
     {
       "id": "espn",
@@ -22191,7 +22209,7 @@
       "resource": "soccer/esp.copa_del_rey/20261203",
       "checked_at": "2026-12-09T16:26:20.456044+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-09T19:26:20.456044+00:00"
     },
     {
@@ -22200,7 +22218,7 @@
       "resource": "basketball/euroleague/20261203",
       "checked_at": "2026-12-09T16:26:20.456044+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-09T19:26:20.456044+00:00"
     },
     {
@@ -22209,7 +22227,7 @@
       "resource": "soccer/ita.coppa_italia/20261202",
       "checked_at": "2026-12-09T16:26:20.456044+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-09T19:26:20.456044+00:00"
     },
     {
@@ -22218,7 +22236,7 @@
       "resource": "soccer/all/20261202",
       "checked_at": "2026-12-09T16:26:20.456044+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-09T19:26:20.456044+00:00"
     },
     {
@@ -22227,7 +22245,7 @@
       "resource": "soccer/esp.copa_del_rey/20261202",
       "checked_at": "2026-12-09T16:26:20.456044+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-09T19:26:20.456044+00:00"
     },
     {
@@ -22236,7 +22254,7 @@
       "resource": "zulubet/02-12-2026",
       "checked_at": "2026-12-09T16:26:20.456044+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-09T19:26:20.456044+00:00"
     },
     {
@@ -22245,7 +22263,7 @@
       "resource": "soccer/all/20261201",
       "checked_at": "2026-12-09T16:26:20.456044+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-09T19:26:20.456044+00:00"
     },
     {
@@ -22254,7 +22272,7 @@
       "resource": "soccer/ita.coppa_italia/20261201",
       "checked_at": "2026-12-09T16:26:20.456044+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-09T19:26:20.456044+00:00"
     },
     {
@@ -22263,7 +22281,7 @@
       "resource": "soccer/esp.copa_del_rey/20261201",
       "checked_at": "2026-12-09T16:26:20.456044+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-09T19:26:20.456044+00:00"
     },
     {
@@ -22272,7 +22290,7 @@
       "resource": "zulubet/01-12-2026",
       "checked_at": "2026-12-09T16:26:20.456044+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-09T19:26:20.456044+00:00"
     },
     {
@@ -22281,17 +22299,17 @@
       "resource": "soccer/all/20261130",
       "checked_at": "2026-12-09T16:26:20.456044+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-09T19:26:20.456044+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/ita.1/20261129",
-      "checked_at": "2026-12-09T13:30:58.072924+00:00",
+      "checked_at": "2026-12-09T16:51:16.718960+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-09T16:30:58.072924+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-09T19:51:16.718960+00:00"
     },
     {
       "id": "espn",
@@ -22299,24 +22317,24 @@
       "resource": "soccer/all/20261129",
       "checked_at": "2026-12-09T16:26:20.456044+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-09T19:26:20.456044+00:00"
     },
     {
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/29-11-2026",
-      "checked_at": "2026-12-09T13:30:58.072924+00:00",
+      "checked_at": "2026-12-09T16:51:16.718960+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-09T16:30:58.072924+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-09T19:51:16.718960+00:00"
     }
   ],
   "fixture_catalog": {
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
-    "status": "ok",
-    "generated_at": "2026-12-09T16:26:20.456044+00:00",
+    "status": "cached",
+    "generated_at": "2026-12-09T16:51:16.718960+00:00",
     "window_from": "2026-12-09",
     "window_through": "2026-12-11",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -22337,7 +22355,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "ok",
+        "status": "cached",
         "next_check_at": "2026-12-09T22:26:20.456044+00:00",
         "cache_from": "2026-12-09",
         "cache_through": "2026-12-16",
@@ -22536,7 +22554,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "ok",
+        "status": "cached",
         "next_check_at": "2026-12-09T22:26:20.456044+00:00",
         "cache_from": "2026-12-09",
         "cache_through": "2026-12-16",
@@ -22747,7 +22765,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-09T16:26:20.456044+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -22770,7 +22788,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-09T16:26:20.456044+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -22793,7 +22811,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-09T16:26:20.456044+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       }
     ],
     "counts_by_date": [
@@ -22828,17 +22846,9 @@
     "status": "error",
     "reason": "provider_challenge",
     "http_status": 403,
-    "response_type": "html",
     "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
-    "catalogue": {
-      "endpoint": "/api/sports",
-      "status": "error",
-      "reason": "provider_challenge",
-      "http_status": 403,
-      "response_type": "html",
-      "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação."
-    },
-    "searches": [],
-    "next_check_at": "2026-12-09T22:26:20.456044+00:00"
+    "response_type": "html",
+    "next_check_at": "2026-12-09T22:26:20.456044+00:00",
+    "deferred": true
   }
 }
