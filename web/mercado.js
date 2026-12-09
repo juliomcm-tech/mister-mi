@@ -42,7 +42,7 @@ function card(p) {
       <div class="big">${pct(p.p)}</div></div>
     <div class="pick">${p.kind === 'dc' ? '🛡️' : '✅'} ${esc(p.label)}</div>
     <div class="bar"><i style="width:${bar}%"></i></div>
-    <div class="foot">${two} · ${money(p.volume)} apostados</div></article>`;
+    <div class="foot">${two} · ${money(p.volume)} apostados</div>${typeof betBtn === 'function' ? `<div style="margin-top:8px">${betBtn(p.teams[0], p.teams[1], p.start)}</div>` : ''}</article>`;
 }
 
 function vHoje() {
