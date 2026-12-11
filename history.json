@@ -24461,6 +24461,84 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "f5d5f63c29a60858",
+      "sport": "football",
+      "home": "FC Viktoria Köln",
+      "away": "Fortuna Düsseldorf",
+      "match": "FC Viktoria Köln vs Fortuna Düsseldorf",
+      "competition": "Germany 3. Liga",
+      "kickoff": "2026-12-11T18:00:00+00:00",
+      "market": "FT_1X2",
+      "country": "Germany",
+      "odds": 1.63,
+      "odds_source": "zulubet",
+      "odds_observed_at": "2026-12-11T13:03:04.039346+00:00",
+      "outcome": "HOME",
+      "selection": "FC Viktoria Köln vence",
+      "score": 70.2,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "FC Viktoria Köln",
+          "away": "Fortuna Düsseldorf",
+          "event_date": "2026-12-11",
+          "kickoff": "2026-12-11T18:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.zulubet.com/tips-11-12-2026.html",
+          "fetched_at": "2026-12-11T13:03:04.039346+00:00",
+          "competition": "Germany 3. Liga",
+          "metric": 71.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.63,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Germany"
+        },
+        {
+          "source": "vitibet",
+          "sport": "football",
+          "home": "FC Viktoria Köln",
+          "away": "Fortuna Düsseldorf",
+          "event_date": "2026-12-11",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1584112&league_id=80",
+          "fetched_at": "2026-12-11T13:03:04.716852+00:00",
+          "competition": "Germany 3. Bundesliga",
+          "metric": 65.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Germany"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-11",
+      "first_seen": "2026-12-11T13:03:10.706892+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
@@ -24476,10 +24554,28 @@
     {
       "id": "espn",
       "name": "ESPN",
+      "resource": "soccer/all/20261211",
+      "checked_at": "2026-12-11T13:03:10.706892+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-12-11T16:03:10.706892+00:00"
+    },
+    {
+      "id": "zulubet_results",
+      "name": "Zulubet (resultados)",
+      "resource": "zulubet/11-12-2026",
+      "checked_at": "2026-12-11T13:03:10.706892+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-12-11T16:03:10.706892+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
       "resource": "soccer/uefa.europa.conf/20261210",
       "checked_at": "2026-12-11T12:38:02.969445+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-11T15:38:02.969445+00:00"
     },
     {
@@ -24495,10 +24591,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "basketball/euroleague/20261210",
-      "checked_at": "2026-12-11T09:42:47.328367+00:00",
+      "checked_at": "2026-12-11T13:03:10.706892+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-11T12:42:47.328367+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-11T16:03:10.706892+00:00"
     },
     {
       "id": "espn",
@@ -24757,7 +24853,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-11T12:38:02.969445+00:00",
+    "generated_at": "2026-12-11T13:03:10.706892+00:00",
     "window_from": "2026-12-11",
     "window_through": "2026-12-13",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
