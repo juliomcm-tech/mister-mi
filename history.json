@@ -25795,10 +25795,19 @@
       "date": "2026-12-12",
       "first_seen": "2026-12-12T04:32:14.512901+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-12T18:24:49.942946+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        0,
+        4
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261212",
+        "source_event_id": "401888227",
+        "verified_at": "2026-12-12T18:24:49.942946+00:00"
+      }
     },
     {
       "id": "694f8f9a52749d06",
@@ -27444,10 +27453,19 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "basketball/euroleague/20261212",
-      "checked_at": "2026-12-12T15:23:33.121160+00:00",
+      "checked_at": "2026-12-12T18:24:49.942946+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-12T18:23:33.121160+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-12T21:24:49.942946+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/tur.1/20261212",
+      "checked_at": "2026-12-12T18:24:49.942946+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-12-12T21:24:49.942946+00:00"
     },
     {
       "id": "espn",
@@ -27457,6 +27475,15 @@
       "collected": 2,
       "status": "cached",
       "next_check_at": "2026-12-12T20:03:30.447987+00:00"
+    },
+    {
+      "id": "zulubet_results",
+      "name": "Zulubet (resultados)",
+      "resource": "zulubet/12-12-2026",
+      "checked_at": "2026-12-12T18:24:49.942946+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-12-12T21:24:49.942946+00:00"
     },
     {
       "id": "espn",
@@ -27471,19 +27498,19 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "basketball/euroleague/20261211",
-      "checked_at": "2026-12-12T15:23:33.121160+00:00",
+      "checked_at": "2026-12-12T18:24:49.942946+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-12T18:23:33.121160+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-12T21:24:49.942946+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/uefa.europa.conf/20261210",
-      "checked_at": "2026-12-12T15:23:33.121160+00:00",
+      "checked_at": "2026-12-12T18:24:49.942946+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-12T18:23:33.121160+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-12T21:24:49.942946+00:00"
     },
     {
       "id": "espn",
@@ -27491,7 +27518,7 @@
       "resource": "soccer/all/20261210",
       "checked_at": "2026-12-12T17:59:59.450831+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-12T20:59:59.450831+00:00"
     },
     {
@@ -27518,7 +27545,7 @@
       "resource": "zulubet/10-12-2026",
       "checked_at": "2026-12-12T17:59:59.450831+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-12T20:59:59.450831+00:00"
     },
     {
@@ -27715,7 +27742,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-12T17:59:59.450831+00:00",
+    "generated_at": "2026-12-12T18:24:49.942946+00:00",
     "window_from": "2026-12-12",
     "window_through": "2026-12-14",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
