@@ -25681,10 +25681,19 @@
       "date": "2026-12-12",
       "first_seen": "2026-12-12T00:44:15.195821+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-12T14:58:15.389645+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        1,
+        3
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261212",
+        "source_event_id": "401880094",
+        "verified_at": "2026-12-12T14:58:15.389645+00:00"
+      }
     },
     {
       "id": "0b99da6f87555813",
@@ -25998,10 +26007,19 @@
       "date": "2026-12-12",
       "first_seen": "2026-12-12T08:42:52.967839+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-12T14:58:15.389645+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        1,
+        3
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261212",
+        "source_event_id": "401880094",
+        "verified_at": "2026-12-12T14:58:15.389645+00:00"
+      }
     },
     {
       "id": "30d4659ec5918d6b",
@@ -26276,10 +26294,19 @@
       "date": "2026-12-12",
       "first_seen": "2026-12-12T09:57:42.925768+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-12T14:58:15.389645+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        3,
+        2
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261212",
+        "source_event_id": "401880093",
+        "verified_at": "2026-12-12T14:58:15.389645+00:00"
+      }
     },
     {
       "id": "7537c43d8d985a65",
@@ -26834,6 +26861,89 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "9186e103f457b126",
+      "sport": "football",
+      "home": "Borussia Mönchengladbach",
+      "away": "Eintracht Frankfurt",
+      "match": "Borussia Mönchengladbach vs Eintracht Frankfurt",
+      "competition": "Germany Bundesliga",
+      "kickoff": "2026-12-12T17:30:00+00:00",
+      "market": "FT_TOTAL_2.5",
+      "country": "Germany",
+      "odds": null,
+      "odds_source": null,
+      "odds_observed_at": null,
+      "outcome": "OVER",
+      "selection": "Mais de 2.5 golos",
+      "score": 70.4,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Borussia Mönchengladbach",
+          "away": "Eintracht Frankfurt",
+          "event_date": "2026-12-12",
+          "kickoff": null,
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.betclan.com/predictionsdetails/football/1575249/borussia-m%C3%B6nchengladbach-v-eintracht-frankfurt-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-12T14:58:14.464234+00:00",
+          "competition": "Germany Bundesliga",
+          "metric": 70.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Germany"
+        },
+        {
+          "source": "statarea",
+          "sport": "football",
+          "home": "Borussia Monchengladbach",
+          "away": "Eintracht Frankfurt",
+          "event_date": "2026-12-12",
+          "kickoff": null,
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.statarea.com/olddevices/prediction/2026-12-12/",
+          "fetched_at": "2026-12-12T14:58:10.123945+00:00",
+          "competition": "Germany Bundesliga",
+          "metric": 70.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Germany"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "source_event_id": "83268",
+        "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+        "checked_at": "2026-12-12T12:53:14.734641+00:00",
+        "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
+        "license": "ODbL-1.0",
+        "status": "verified"
+      },
+      "date": "2026-12-12",
+      "first_seen": "2026-12-12T14:58:15.389645+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
@@ -26872,19 +26982,19 @@
     {
       "id": "espn",
       "name": "ESPN",
-      "resource": "soccer/ger.1/20261212",
-      "checked_at": "2026-12-12T14:33:32.187700+00:00",
-      "collected": 0,
+      "resource": "soccer/eng.2/20261212",
+      "checked_at": "2026-12-12T14:58:15.389645+00:00",
+      "collected": 3,
       "status": "ok",
-      "next_check_at": "2026-12-12T17:33:32.187700+00:00"
+      "next_check_at": "2026-12-12T17:58:15.389645+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
-      "resource": "soccer/ger.2/20261212",
+      "resource": "soccer/ger.1/20261212",
       "checked_at": "2026-12-12T14:33:32.187700+00:00",
-      "collected": 1,
-      "status": "ok",
+      "collected": 0,
+      "status": "cached",
       "next_check_at": "2026-12-12T17:33:32.187700+00:00"
     },
     {
@@ -26927,10 +27037,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261210",
-      "checked_at": "2026-12-12T11:37:54.298119+00:00",
+      "checked_at": "2026-12-12T14:58:15.389645+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-12T14:37:54.298119+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-12T17:58:15.389645+00:00"
     },
     {
       "id": "espn",
@@ -26954,10 +27064,10 @@
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/10-12-2026",
-      "checked_at": "2026-12-12T11:37:54.298119+00:00",
+      "checked_at": "2026-12-12T14:58:15.389645+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-12T14:37:54.298119+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-12T17:58:15.389645+00:00"
     },
     {
       "id": "espn",
@@ -26965,7 +27075,7 @@
       "resource": "soccer/all/20261209",
       "checked_at": "2026-12-12T14:33:32.187700+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-12T17:33:32.187700+00:00"
     },
     {
@@ -27153,7 +27263,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-12T14:33:32.187700+00:00",
+    "generated_at": "2026-12-12T14:58:15.389645+00:00",
     "window_from": "2026-12-12",
     "window_through": "2026-12-14",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
