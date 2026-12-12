@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "timezone": "Europe/Lisbon",
-  "updated_at": "2026-12-11T23:54:02.792164+00:00",
+  "updated_at": "2026-12-12T00:18:59.075092+00:00",
   "schema_version": 1,
   "score_is_probability": false,
   "settings": {
@@ -24,78 +24,951 @@
     "history_min_sample": 30,
     "history_warning_roi": -10
   },
-  "total_collected": 402,
-  "total_eligible": 29,
-  "total_selected": 0,
+  "total_collected": 1738,
+  "total_eligible": 676,
+  "total_selected": 6,
   "discarded": {
-    "other_day": 256,
-    "started_or_soon": 61,
+    "other_day": 32,
+    "started_or_soon": 0,
     "stale": 0,
-    "threshold": 63,
+    "threshold": 1030,
     "conflict": 0,
     "excluded": 0
   },
-  "data": [],
-  "watchlist": [],
+  "data": [
+    {
+      "id": "d93d124a6bbc7b97",
+      "sport": "football",
+      "home": "Malaga",
+      "away": "Barcelona",
+      "match": "Malaga vs Barcelona",
+      "competition": "Spain La Liga",
+      "kickoff": "2026-12-12T17:30:00+00:00",
+      "market": "FT_1X2",
+      "country": "Spain",
+      "odds": 1.11,
+      "odds_source": "zulubet",
+      "odds_observed_at": "2026-12-12T00:18:50.995813+00:00",
+      "outcome": "AWAY",
+      "selection": "Barcelona vence",
+      "score": 96.0,
+      "tier": "gold",
+      "source_count": 4,
+      "sources": [
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Malaga",
+          "away": "Barcelona",
+          "event_date": "2026-12-12",
+          "kickoff": "2026-12-12T17:30:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.zulubet.com/tips-12-12-2026.html",
+          "fetched_at": "2026-12-12T00:18:50.995813+00:00",
+          "competition": "Spain La Liga",
+          "metric": 90.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.11,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Spain"
+        },
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Malaga",
+          "away": "Barcelona",
+          "event_date": "2026-12-12",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.betclan.com/predictionsdetails/football/1570489/malaga-v-barcelona-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-12T00:18:56.853591+00:00",
+          "competition": "Spain La Liga",
+          "metric": 86.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Spain"
+        },
+        {
+          "source": "statarea",
+          "sport": "football",
+          "home": "Malaga",
+          "away": "Barcelona",
+          "event_date": "2026-12-12",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.statarea.com/olddevices/prediction/2026-12-12/",
+          "fetched_at": "2026-12-12T00:18:52.351895+00:00",
+          "competition": "Spain Laliga",
+          "metric": 69.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Spain"
+        },
+        {
+          "source": "vitibet",
+          "sport": "football",
+          "home": "Malaga",
+          "away": "Barcelona",
+          "event_date": "2026-12-12",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1570489&league_id=140",
+          "fetched_at": "2026-12-12T00:18:51.832359+00:00",
+          "competition": "Spain LaLiga",
+          "metric": 88.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Spain"
+        }
+      ],
+      "reason": "4 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    },
+    {
+      "id": "3bfaeccf037e2261",
+      "sport": "football",
+      "home": "Penang",
+      "away": "Johor Darul Takzim FC",
+      "match": "Penang vs Johor Darul Takzim FC",
+      "competition": "Malaysia Super League",
+      "kickoff": "2026-12-12T08:45:00+00:00",
+      "market": "FT_1X2",
+      "country": "Desconhecido",
+      "odds": 1.03,
+      "odds_source": "zulubet",
+      "odds_observed_at": "2026-12-12T00:18:50.995813+00:00",
+      "outcome": "AWAY",
+      "selection": "Johor Darul Takzim FC vence",
+      "score": 84.0,
+      "tier": "gold",
+      "source_count": 3,
+      "sources": [
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Penang",
+          "away": "Johor Darul Takzim FC",
+          "event_date": "2026-12-12",
+          "kickoff": "2026-12-12T08:45:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.zulubet.com/tips-12-12-2026.html",
+          "fetched_at": "2026-12-12T00:18:50.995813+00:00",
+          "competition": "Malaysia Super League",
+          "metric": 67.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.03,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        },
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Penang",
+          "away": "Johor Darul Takzim FC",
+          "event_date": "2026-12-12",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.betclan.com/predictionsdetails/football/1601174/penang-v-johor-darul-takzim-fc-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-12T00:18:57.017810+00:00",
+          "competition": "Malaysia Super League",
+          "metric": 89.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        },
+        {
+          "source": "vitibet",
+          "sport": "football",
+          "home": "Penang",
+          "away": "Johor Darul Takzim FC",
+          "event_date": "2026-12-12",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1601174&league_id=278",
+          "fetched_at": "2026-12-12T00:18:51.832359+00:00",
+          "competition": "Malaysia Super League",
+          "metric": 95.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "reason": "3 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    },
+    {
+      "id": "daeec6172fe38482",
+      "sport": "football",
+      "home": "Kastamonuspor",
+      "away": "Güzide Gebzespor",
+      "match": "Kastamonuspor vs Güzide Gebzespor",
+      "competition": "Turkey 2. Lig",
+      "kickoff": "2026-12-12T10:00:00+00:00",
+      "market": "FT_1X2",
+      "country": "Turkey",
+      "odds": 1.06,
+      "odds_source": "zulubet",
+      "odds_observed_at": "2026-12-12T00:18:50.995813+00:00",
+      "outcome": "AWAY",
+      "selection": "Güzide Gebzespor vence",
+      "score": 71.5,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Kastamonuspor",
+          "away": "Güzide Gebzespor",
+          "event_date": "2026-12-12",
+          "kickoff": "2026-12-12T10:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.zulubet.com/tips-12-12-2026.html",
+          "fetched_at": "2026-12-12T00:18:50.995813+00:00",
+          "competition": "Turkey 2. Lig",
+          "metric": 74.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.06,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Turkey"
+        },
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Kastamonuspor",
+          "away": "Güzide Gebzespor",
+          "event_date": "2026-12-12",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.betclan.com/predictionsdetails/football/1591428/kastamonuspor-v-g%C3%BCzide-gebzespor-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-12T00:18:56.710585+00:00",
+          "competition": "Türkiye 2. Lig",
+          "metric": 85.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    },
+    {
+      "id": "52fc77a9e1b3d558",
+      "sport": "football",
+      "home": "Oriente Petrolero",
+      "away": "Real Oruro",
+      "match": "Oriente Petrolero vs Real Oruro",
+      "competition": "Bolivia Primera División",
+      "kickoff": "2026-12-12T00:30:00+00:00",
+      "market": "FT_1X2",
+      "country": "Desconhecido",
+      "odds": 1.24,
+      "odds_source": "zulubet",
+      "odds_observed_at": "2026-12-12T00:18:50.995813+00:00",
+      "outcome": "HOME",
+      "selection": "Oriente Petrolero vence",
+      "score": 71.0,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Oriente Petrolero",
+          "away": "Real Oruro",
+          "event_date": "2026-12-12",
+          "kickoff": "2026-12-12T00:30:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.zulubet.com/tips-12-12-2026.html",
+          "fetched_at": "2026-12-12T00:18:50.995813+00:00",
+          "competition": "Bolivia Primera División",
+          "metric": 83.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.24,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        },
+        {
+          "source": "vitibet",
+          "sport": "football",
+          "home": "Oriente Petrolero",
+          "away": "Real Oruro",
+          "event_date": "2026-12-12",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1654202&league_id=344",
+          "fetched_at": "2026-12-12T00:18:51.832359+00:00",
+          "competition": "Bolivia Division Profesional",
+          "metric": 67.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    },
+    {
+      "id": "fd8639184360d031",
+      "sport": "football",
+      "home": "Cardiff",
+      "away": "Southampton",
+      "match": "Cardiff vs Southampton",
+      "competition": "England Championship",
+      "kickoff": "2026-12-12T15:00:00+00:00",
+      "market": "FT_TOTAL_2.5",
+      "country": "England",
+      "odds": null,
+      "odds_source": null,
+      "odds_observed_at": null,
+      "outcome": "OVER",
+      "selection": "Mais de 2.5 golos",
+      "score": 70.6,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Cardiff",
+          "away": "Southampton",
+          "event_date": "2026-12-12",
+          "kickoff": null,
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.betclan.com/predictionsdetails/football/1563325/cardiff-v-southampton-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-12T00:18:58.741794+00:00",
+          "competition": "England Championship",
+          "metric": 76.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "England"
+        },
+        {
+          "source": "statarea",
+          "sport": "football",
+          "home": "Cardiff",
+          "away": "Southampton",
+          "event_date": "2026-12-12",
+          "kickoff": null,
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.statarea.com/olddevices/prediction/2026-12-12/",
+          "fetched_at": "2026-12-12T00:18:52.351895+00:00",
+          "competition": "England Championship",
+          "metric": 68.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "England"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    },
+    {
+      "id": "4f677a570a04d071",
+      "sport": "football",
+      "home": "West Ham",
+      "away": "Bristol City",
+      "match": "West Ham vs Bristol City",
+      "competition": "England Championship",
+      "kickoff": "2026-12-12T15:00:00+00:00",
+      "market": "FT_TOTAL_2.5",
+      "country": "England",
+      "odds": null,
+      "odds_source": null,
+      "odds_observed_at": null,
+      "outcome": "OVER",
+      "selection": "Mais de 2.5 golos",
+      "score": 70.2,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "West Ham",
+          "away": "Bristol City",
+          "event_date": "2026-12-12",
+          "kickoff": null,
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.betclan.com/predictionsdetails/football/1563333/west-ham-v-bristol-city-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-12T00:18:57.895712+00:00",
+          "competition": "England Championship",
+          "metric": 67.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "England"
+        },
+        {
+          "source": "statarea",
+          "sport": "football",
+          "home": "West Ham",
+          "away": "Bristol City",
+          "event_date": "2026-12-12",
+          "kickoff": null,
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.statarea.com/olddevices/prediction/2026-12-12/",
+          "fetched_at": "2026-12-12T00:18:52.351895+00:00",
+          "competition": "England Championship",
+          "metric": 70.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "England"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    }
+  ],
+  "watchlist": [
+    {
+      "sport": "football",
+      "home": "La Fama",
+      "away": "Caiquetio",
+      "match": "La Fama vs Caiquetio",
+      "kickoff": "2026-12-12T00:30:00+00:00",
+      "country": "Desconhecido",
+      "competition": "Aruba Division di Honor",
+      "market": "FT_1X2",
+      "outcome": "HOME",
+      "selection": "La Fama vence",
+      "odds": 1.61,
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "La Fama",
+          "away": "Caiquetio",
+          "event_date": "2026-12-12",
+          "kickoff": "2026-12-12T00:30:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.zulubet.com/tips-12-12-2026.html",
+          "fetched_at": "2026-12-12T00:18:50.995813+00:00",
+          "competition": "Aruba Division di Honor",
+          "metric": 71.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.61,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "status": "awaiting_independent_source",
+      "is_recommendation": false,
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    },
+    {
+      "sport": "basketball",
+      "home": "Anyang Red Boosters",
+      "away": "Goyang Sky Gunners",
+      "match": "Anyang Red Boosters vs Goyang Sky Gunners",
+      "kickoff": "2026-12-12T05:00:00+00:00",
+      "country": "Desconhecido",
+      "competition": "Korea KBL",
+      "market": "MATCH_WINNER",
+      "outcome": "HOME",
+      "selection": "Anyang Red Boosters vence",
+      "odds": null,
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "betclan",
+          "sport": "basketball",
+          "home": "Anyang Red Boosters",
+          "away": "Goyang Sky Gunners",
+          "event_date": "2026-12-12",
+          "kickoff": "2026-12-12T05:00:00+00:00",
+          "market": "MATCH_WINNER",
+          "outcome": "HOME",
+          "url": "https://www.betclan.com/basketball/predictionsdetails/205753182/Anyang-Red-Boosters-vs-Goyang-Sky-Gunners-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-12T00:18:58.919267+00:00",
+          "competition": "Korea KBL",
+          "metric": 70.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "status": "awaiting_independent_source",
+      "is_recommendation": false,
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    },
+    {
+      "sport": "football",
+      "home": "Penang",
+      "away": "Johor Darul Takzim FC",
+      "match": "Penang vs Johor Darul Takzim FC",
+      "kickoff": "2026-12-12T08:45:00+00:00",
+      "country": "Desconhecido",
+      "competition": "Malaysia Super League",
+      "market": "FT_TOTAL_2.5",
+      "outcome": "OVER",
+      "selection": "Mais de 2.5 golos",
+      "odds": null,
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Penang",
+          "away": "Johor Darul Takzim FC",
+          "event_date": "2026-12-12",
+          "kickoff": null,
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.betclan.com/predictionsdetails/football/1601174/penang-v-johor-darul-takzim-fc-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-12T00:18:57.017810+00:00",
+          "competition": "Malaysia Super League",
+          "metric": 86.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "status": "awaiting_independent_source",
+      "is_recommendation": false,
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    },
+    {
+      "sport": "football",
+      "home": "Kastamonuspor",
+      "away": "Güzide Gebzespor",
+      "match": "Kastamonuspor vs Güzide Gebzespor",
+      "kickoff": "2026-12-12T10:00:00+00:00",
+      "country": "Desconhecido",
+      "competition": "Türkiye 2. Lig",
+      "market": "FT_TOTAL_2.5",
+      "outcome": "OVER",
+      "selection": "Mais de 2.5 golos",
+      "odds": null,
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Kastamonuspor",
+          "away": "Güzide Gebzespor",
+          "event_date": "2026-12-12",
+          "kickoff": null,
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.betclan.com/predictionsdetails/football/1591428/kastamonuspor-v-g%C3%BCzide-gebzespor-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-12T00:18:56.710585+00:00",
+          "competition": "Türkiye 2. Lig",
+          "metric": 76.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "status": "awaiting_independent_source",
+      "is_recommendation": false,
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    },
+    {
+      "sport": "football",
+      "home": "Eintracht Braunschweig",
+      "away": "Karlsruher SC",
+      "match": "Eintracht Braunschweig vs Karlsruher SC",
+      "kickoff": "2026-12-12T12:00:00+00:00",
+      "country": "Germany",
+      "competition": "Germany 2. Bundesliga",
+      "market": "FT_TOTAL_1.5",
+      "outcome": "OVER",
+      "selection": "Mais de 1.5 golos",
+      "odds": null,
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "statarea",
+          "sport": "football",
+          "home": "Eintracht Braunschweig",
+          "away": "Karlsruher SC",
+          "event_date": "2026-12-12",
+          "kickoff": null,
+          "market": "FT_TOTAL_1.5",
+          "outcome": "OVER",
+          "url": "https://www.statarea.com/olddevices/prediction/2026-12-12/",
+          "fetched_at": "2026-12-12T00:18:52.351895+00:00",
+          "competition": "Germany 2. Bundesliga",
+          "metric": 90.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Germany"
+        }
+      ],
+      "status": "awaiting_independent_source",
+      "is_recommendation": false,
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "source_event_id": "83749",
+        "source_url": "https://api.openligadb.de/getmatchdata/bl2/2026",
+        "checked_at": "2026-12-12T00:18:59.075092+00:00",
+        "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
+        "license": "ODbL-1.0",
+        "status": "verified"
+      }
+    },
+    {
+      "sport": "football",
+      "home": "Hertha Berlin",
+      "away": "Darmstadt",
+      "match": "Hertha Berlin vs Darmstadt",
+      "kickoff": "2026-12-12T12:00:00+00:00",
+      "country": "Germany",
+      "competition": "Germany 2. Bundesliga",
+      "market": "FT_1X2",
+      "outcome": "HOME",
+      "selection": "Hertha Berlin vence",
+      "odds": null,
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "statarea",
+          "sport": "football",
+          "home": "Hertha Berlin",
+          "away": "Darmstadt",
+          "event_date": "2026-12-12",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.statarea.com/olddevices/prediction/2026-12-12/",
+          "fetched_at": "2026-12-12T00:18:52.351895+00:00",
+          "competition": "Germany 2. Bundesliga",
+          "metric": 68.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Germany"
+        }
+      ],
+      "status": "awaiting_independent_source",
+      "is_recommendation": false,
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "not_found",
+        "reason": "no_unique_fixture"
+      }
+    },
+    {
+      "sport": "football",
+      "home": "Hertha Berlin",
+      "away": "Darmstadt",
+      "match": "Hertha Berlin vs Darmstadt",
+      "kickoff": "2026-12-12T12:00:00+00:00",
+      "country": "Germany",
+      "competition": "Germany 2. Bundesliga",
+      "market": "FT_TOTAL_1.5",
+      "outcome": "OVER",
+      "selection": "Mais de 1.5 golos",
+      "odds": null,
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "statarea",
+          "sport": "football",
+          "home": "Hertha Berlin",
+          "away": "Darmstadt",
+          "event_date": "2026-12-12",
+          "kickoff": null,
+          "market": "FT_TOTAL_1.5",
+          "outcome": "OVER",
+          "url": "https://www.statarea.com/olddevices/prediction/2026-12-12/",
+          "fetched_at": "2026-12-12T00:18:52.351895+00:00",
+          "competition": "Germany 2. Bundesliga",
+          "metric": 93.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Germany"
+        }
+      ],
+      "status": "awaiting_independent_source",
+      "is_recommendation": false,
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "not_found",
+        "reason": "no_unique_fixture"
+      }
+    },
+    {
+      "sport": "football",
+      "home": "Hertha Berlin",
+      "away": "Darmstadt",
+      "match": "Hertha Berlin vs Darmstadt",
+      "kickoff": "2026-12-12T12:00:00+00:00",
+      "country": "Germany",
+      "competition": "Germany 2. Bundesliga",
+      "market": "FT_TOTAL_2.5",
+      "outcome": "OVER",
+      "selection": "Mais de 2.5 golos",
+      "odds": null,
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "statarea",
+          "sport": "football",
+          "home": "Hertha Berlin",
+          "away": "Darmstadt",
+          "event_date": "2026-12-12",
+          "kickoff": null,
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.statarea.com/olddevices/prediction/2026-12-12/",
+          "fetched_at": "2026-12-12T00:18:52.351895+00:00",
+          "competition": "Germany 2. Bundesliga",
+          "metric": 71.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Germany"
+        }
+      ],
+      "status": "awaiting_independent_source",
+      "is_recommendation": false,
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "not_found",
+        "reason": "no_unique_fixture"
+      }
+    }
+  ],
   "zebras": [],
   "total_zebras": 0,
   "diagnostics": {
     "coverage": "partial",
     "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
-    "today_forecasts": 146,
-    "today_events": 120,
-    "eligible_forecasts": 29,
-    "eligible_events": 26,
+    "today_forecasts": 1706,
+    "today_events": 446,
+    "eligible_forecasts": 676,
+    "eligible_events": 325,
     "threshold_reasons": {
-      "below_source_threshold": 63
+      "below_source_threshold": 936,
+      "insufficient_votes": 90,
+      "missing_metric": 4
     },
     "comparison_rejections": {
-      "insufficient_sources": 0,
-      "missing_kickoff": 22,
+      "insufficient_sources": 112,
+      "missing_kickoff": 536,
       "odds_filter": 0,
-      "below_consensus_score": 0
+      "below_consensus_score": 2
     },
-    "watchlist_total": 0,
+    "watchlist_total": 112,
     "by_source": [
       {
         "id": "betclan",
-        "collected": 42,
-        "today": 0,
-        "eligible": 0
+        "collected": 45,
+        "today": 45,
+        "eligible": 16
       },
       {
         "id": "olbg",
-        "collected": 132,
-        "today": 0,
+        "collected": 130,
+        "today": 98,
+        "eligible": 1
+      },
+      {
+        "id": "protipster",
+        "collected": 4,
+        "today": 4,
         "eligible": 0
       },
       {
         "id": "statarea",
-        "collected": 9,
-        "today": 9,
-        "eligible": 5
+        "collected": 1382,
+        "today": 1382,
+        "eligible": 613
       },
       {
         "id": "vitibet",
-        "collected": 165,
-        "today": 83,
-        "eligible": 24
+        "collected": 163,
+        "today": 163,
+        "eligible": 40
       },
       {
         "id": "zulubet",
-        "collected": 54,
-        "today": 54,
-        "eligible": 0
+        "collected": 14,
+        "today": 14,
+        "eligible": 6
       }
     ],
     "by_sport": [
       {
         "id": "football",
-        "forecasts": 146,
-        "eligible": 29,
-        "events": 120,
-        "confirmed": 0,
+        "forecasts": 1686,
+        "eligible": 675,
+        "events": 427,
+        "confirmed": 6,
         "sources": [
+          "betclan",
+          "olbg",
+          "protipster",
           "statarea",
           "vitibet",
           "zulubet"
@@ -111,19 +984,24 @@
       },
       {
         "id": "basketball",
-        "forecasts": 0,
-        "eligible": 0,
-        "events": 0,
+        "forecasts": 12,
+        "eligible": 1,
+        "events": 11,
         "confirmed": 0,
-        "sources": []
+        "sources": [
+          "betclan",
+          "olbg"
+        ]
       },
       {
         "id": "hockey",
-        "forecasts": 0,
+        "forecasts": 8,
         "eligible": 0,
-        "events": 0,
+        "events": 8,
         "confirmed": 0,
-        "sources": []
+        "sources": [
+          "olbg"
+        ]
       },
       {
         "id": "american_football",
@@ -137,671 +1015,9 @@
   },
   "previews": [
     {
-      "date": "2026-12-12",
-      "timezone": "Europe/Lisbon",
-      "updated_at": "2026-12-11T23:54:02.792164+00:00",
-      "schema_version": 1,
-      "score_is_probability": false,
-      "settings": {
-        "min_votes": 15,
-        "min_olbg": 75,
-        "min_protipster": 8,
-        "min_model": 65,
-        "min_sources": 2,
-        "min_score": 70,
-        "max_picks": 6,
-        "max_age_minutes": 45,
-        "kickoff_tolerance_minutes": 20,
-        "lead_minutes": 5,
-        "excluded_sports": [],
-        "excluded_countries": [],
-        "excluded_combinations": [],
-        "min_odds": null,
-        "max_odds": null,
-        "zebra_min_odds": 2.2,
-        "history_min_sample": 30,
-        "history_warning_roi": -10
-      },
-      "total_collected": 402,
-      "total_eligible": 32,
-      "total_selected": 0,
-      "discarded": {
-        "other_day": 178,
-        "started_or_soon": 0,
-        "stale": 0,
-        "threshold": 192,
-        "conflict": 0,
-        "excluded": 0
-      },
-      "watchlist": [
-        {
-          "sport": "hockey",
-          "home": "CAR Hurricanes",
-          "away": "NY Islanders",
-          "match": "CAR Hurricanes vs NY Islanders",
-          "kickoff": "2026-12-12T00:07:00+00:00",
-          "country": "Desconhecido",
-          "competition": "NHL",
-          "market": "MATCH_WINNER",
-          "outcome": "HOME",
-          "selection": "CAR Hurricanes vence",
-          "odds": 1.22,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "olbg",
-              "sport": "hockey",
-              "home": "CAR Hurricanes",
-              "away": "NY Islanders",
-              "event_date": "2026-12-12",
-              "kickoff": "2026-12-12T00:07:00+00:00",
-              "market": "MATCH_WINNER",
-              "outcome": "HOME",
-              "url": "https://www.olbg.com/betting-tips/Ice_Hockey/NHL/NHL/NY_Islanders_@_CAR_Hurricanes/13?event_id=201885",
-              "fetched_at": "2026-12-11T23:53:54.213342+00:00",
-              "competition": "NHL",
-              "metric": 80.0,
-              "metric_kind": "vote_pct",
-              "votes_for": 16,
-              "votes_total": 20,
-              "odds": 1.22,
-              "event_id": "",
-              "segment": "open",
-              "status": "scheduled",
-              "country": "Desconhecido"
-            }
-          ],
-          "status": "awaiting_independent_source",
-          "is_recommendation": false,
-          "fixture_verification": {
-            "source": "openligadb_calendar",
-            "counts_as_prediction": false,
-            "status": "out_of_scope"
-          }
-        },
-        {
-          "sport": "basketball",
-          "home": "Anyang Red Boosters",
-          "away": "Goyang Sky Gunners",
-          "match": "Anyang Red Boosters vs Goyang Sky Gunners",
-          "kickoff": "2026-12-12T05:00:00+00:00",
-          "country": "Desconhecido",
-          "competition": "Korea KBL",
-          "market": "MATCH_WINNER",
-          "outcome": "HOME",
-          "selection": "Anyang Red Boosters vence",
-          "odds": null,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "betclan",
-              "sport": "basketball",
-              "home": "Anyang Red Boosters",
-              "away": "Goyang Sky Gunners",
-              "event_date": "2026-12-12",
-              "kickoff": "2026-12-12T05:00:00+00:00",
-              "market": "MATCH_WINNER",
-              "outcome": "HOME",
-              "url": "https://www.betclan.com/basketball/predictionsdetails/205753182/Anyang-Red-Boosters-vs-Goyang-Sky-Gunners-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-11T23:54:02.397839+00:00",
-              "competition": "Korea KBL",
-              "metric": 70.0,
-              "metric_kind": "model_pct",
-              "votes_for": 0,
-              "votes_total": 0,
-              "odds": null,
-              "event_id": "",
-              "segment": "open",
-              "status": "scheduled",
-              "country": "Desconhecido"
-            }
-          ],
-          "status": "awaiting_independent_source",
-          "is_recommendation": false,
-          "fixture_verification": {
-            "source": "openligadb_calendar",
-            "counts_as_prediction": false,
-            "status": "out_of_scope"
-          }
-        },
-        {
-          "sport": "basketball",
-          "home": "Changwon Sakers",
-          "away": "Mobis Phoebus",
-          "match": "Changwon Sakers vs Mobis Phoebus",
-          "kickoff": "2026-12-12T05:00:00+00:00",
-          "country": "Desconhecido",
-          "competition": "Korea KBL",
-          "market": "MATCH_WINNER",
-          "outcome": "HOME",
-          "selection": "Changwon Sakers vence",
-          "odds": null,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "betclan",
-              "sport": "basketball",
-              "home": "Changwon Sakers",
-              "away": "Mobis Phoebus",
-              "event_date": "2026-12-12",
-              "kickoff": "2026-12-12T05:00:00+00:00",
-              "market": "MATCH_WINNER",
-              "outcome": "HOME",
-              "url": "https://www.betclan.com/basketball/predictionsdetails/205753165/Changwon-Sakers-vs-Mobis-Phoebus-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-11T23:54:02.569423+00:00",
-              "competition": "Korea KBL",
-              "metric": 80.0,
-              "metric_kind": "model_pct",
-              "votes_for": 0,
-              "votes_total": 0,
-              "odds": null,
-              "event_id": "",
-              "segment": "open",
-              "status": "scheduled",
-              "country": "Desconhecido"
-            }
-          ],
-          "status": "awaiting_independent_source",
-          "is_recommendation": false,
-          "fixture_verification": {
-            "source": "openligadb_calendar",
-            "counts_as_prediction": false,
-            "status": "out_of_scope"
-          }
-        },
-        {
-          "sport": "football",
-          "home": "Melbourne Victory",
-          "away": "Newcastle Jets",
-          "match": "Melbourne Victory vs Newcastle Jets",
-          "kickoff": "2026-12-12T08:40:00+00:00",
-          "country": "Australia",
-          "competition": "Australia A-League",
-          "market": "FT_TOTAL_2.5",
-          "outcome": "OVER",
-          "selection": "Mais de 2.5 golos",
-          "odds": null,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "betclan",
-              "sport": "football",
-              "home": "Melbourne Victory",
-              "away": "Newcastle Jets",
-              "event_date": "2026-12-12",
-              "kickoff": null,
-              "market": "FT_TOTAL_2.5",
-              "outcome": "OVER",
-              "url": "https://www.betclan.com/predictionsdetails/football/1593718/melbourne-victory-v-newcastle-jets-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-11T23:54:02.730111+00:00",
-              "competition": "Australia A-League",
-              "metric": 67.0,
-              "metric_kind": "model_pct",
-              "votes_for": 0,
-              "votes_total": 0,
-              "odds": null,
-              "event_id": "",
-              "segment": "open",
-              "status": "scheduled",
-              "country": "Australia"
-            }
-          ],
-          "status": "awaiting_independent_source",
-          "is_recommendation": false,
-          "fixture_verification": {
-            "source": "openligadb_calendar",
-            "counts_as_prediction": false,
-            "status": "out_of_scope"
-          }
-        },
-        {
-          "sport": "football",
-          "home": "Preston",
-          "away": "Middlesbrough",
-          "match": "Preston vs Middlesbrough",
-          "kickoff": "2026-12-12T12:30:00+00:00",
-          "country": "England",
-          "competition": "England Championship",
-          "market": "FT_1X2",
-          "outcome": "AWAY",
-          "selection": "Middlesbrough vence",
-          "odds": null,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "betclan",
-              "sport": "football",
-              "home": "Preston",
-              "away": "Middlesbrough",
-              "event_date": "2026-12-12",
-              "kickoff": null,
-              "market": "FT_1X2",
-              "outcome": "AWAY",
-              "url": "https://www.betclan.com/predictionsdetails/football/1563329/preston-v-middlesbrough-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-11T23:54:01.894651+00:00",
-              "competition": "England Championship",
-              "metric": 68.0,
-              "metric_kind": "model_pct",
-              "votes_for": 0,
-              "votes_total": 0,
-              "odds": null,
-              "event_id": "",
-              "segment": "open",
-              "status": "scheduled",
-              "country": "England"
-            }
-          ],
-          "status": "awaiting_independent_source",
-          "is_recommendation": false,
-          "fixture_verification": {
-            "source": "openligadb_calendar",
-            "counts_as_prediction": false,
-            "status": "out_of_scope"
-          }
-        },
-        {
-          "sport": "football",
-          "home": "Preston",
-          "away": "Middlesbrough",
-          "match": "Preston vs Middlesbrough",
-          "kickoff": "2026-12-12T12:30:00+00:00",
-          "country": "England",
-          "competition": "England Championship",
-          "market": "FT_TOTAL_2.5",
-          "outcome": "OVER",
-          "selection": "Mais de 2.5 golos",
-          "odds": null,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "betclan",
-              "sport": "football",
-              "home": "Preston",
-              "away": "Middlesbrough",
-              "event_date": "2026-12-12",
-              "kickoff": null,
-              "market": "FT_TOTAL_2.5",
-              "outcome": "OVER",
-              "url": "https://www.betclan.com/predictionsdetails/football/1563329/preston-v-middlesbrough-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-11T23:54:01.894651+00:00",
-              "competition": "England Championship",
-              "metric": 68.0,
-              "metric_kind": "model_pct",
-              "votes_for": 0,
-              "votes_total": 0,
-              "odds": null,
-              "event_id": "",
-              "segment": "open",
-              "status": "scheduled",
-              "country": "England"
-            }
-          ],
-          "status": "awaiting_independent_source",
-          "is_recommendation": false,
-          "fixture_verification": {
-            "source": "openligadb_calendar",
-            "counts_as_prediction": false,
-            "status": "out_of_scope"
-          }
-        },
-        {
-          "sport": "football",
-          "home": "VfB Stuttgart",
-          "away": "Union Berlin",
-          "match": "VfB Stuttgart vs Union Berlin",
-          "kickoff": "2026-12-12T14:30:00+00:00",
-          "country": "Germany",
-          "competition": "Germany Bundesliga",
-          "market": "FT_1X2",
-          "outcome": "HOME",
-          "selection": "VfB Stuttgart vence",
-          "odds": null,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "vitibet",
-              "sport": "football",
-              "home": "VfB Stuttgart",
-              "away": "Union Berlin",
-              "event_date": "2026-12-12",
-              "kickoff": null,
-              "market": "FT_1X2",
-              "outcome": "HOME",
-              "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1575251&league_id=78",
-              "fetched_at": "2026-12-11T23:53:57.436205+00:00",
-              "competition": "Germany Bundesliga",
-              "metric": 69.0,
-              "metric_kind": "model_pct",
-              "votes_for": 0,
-              "votes_total": 0,
-              "odds": null,
-              "event_id": "",
-              "segment": "open",
-              "status": "scheduled",
-              "country": "Germany"
-            }
-          ],
-          "status": "awaiting_independent_source",
-          "is_recommendation": false,
-          "fixture_verification": {
-            "source": "openligadb_calendar",
-            "counts_as_prediction": false,
-            "source_event_id": "83265",
-            "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-            "checked_at": "2026-12-11T18:03:31.779856+00:00",
-            "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
-            "license": "ODbL-1.0",
-            "status": "verified"
-          }
-        },
-        {
-          "sport": "football",
-          "home": "Cardiff",
-          "away": "Southampton",
-          "match": "Cardiff vs Southampton",
-          "kickoff": "2026-12-12T15:00:00+00:00",
-          "country": "England",
-          "competition": "England Championship",
-          "market": "FT_TOTAL_2.5",
-          "outcome": "OVER",
-          "selection": "Mais de 2.5 golos",
-          "odds": null,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "betclan",
-              "sport": "football",
-              "home": "Cardiff",
-              "away": "Southampton",
-              "event_date": "2026-12-12",
-              "kickoff": null,
-              "market": "FT_TOTAL_2.5",
-              "outcome": "OVER",
-              "url": "https://www.betclan.com/predictionsdetails/football/1563325/cardiff-v-southampton-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-11T23:54:02.310754+00:00",
-              "competition": "England Championship",
-              "metric": 76.0,
-              "metric_kind": "model_pct",
-              "votes_for": 0,
-              "votes_total": 0,
-              "odds": null,
-              "event_id": "",
-              "segment": "open",
-              "status": "scheduled",
-              "country": "England"
-            }
-          ],
-          "status": "awaiting_independent_source",
-          "is_recommendation": false,
-          "fixture_verification": {
-            "source": "openligadb_calendar",
-            "counts_as_prediction": false,
-            "status": "out_of_scope"
-          }
-        }
-      ],
-      "zebras": [],
-      "total_zebras": 0,
-      "diagnostics": {
-        "coverage": "partial",
-        "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
-        "today_forecasts": 224,
-        "today_events": 163,
-        "eligible_forecasts": 32,
-        "eligible_events": 25,
-        "threshold_reasons": {
-          "below_source_threshold": 102,
-          "insufficient_votes": 90
-        },
-        "comparison_rejections": {
-          "insufficient_sources": 15,
-          "missing_kickoff": 11,
-          "odds_filter": 0,
-          "below_consensus_score": 1
-        },
-        "watchlist_total": 15,
-        "by_source": [
-          {
-            "id": "betclan",
-            "collected": 42,
-            "today": 42,
-            "eligible": 14
-          },
-          {
-            "id": "olbg",
-            "collected": 132,
-            "today": 100,
-            "eligible": 2
-          },
-          {
-            "id": "statarea",
-            "collected": 9,
-            "today": 0,
-            "eligible": 0
-          },
-          {
-            "id": "vitibet",
-            "collected": 165,
-            "today": 82,
-            "eligible": 16
-          },
-          {
-            "id": "zulubet",
-            "collected": 54,
-            "today": 0,
-            "eligible": 0
-          }
-        ],
-        "by_sport": [
-          {
-            "id": "football",
-            "forecasts": 201,
-            "eligible": 29,
-            "events": 142,
-            "confirmed": 2,
-            "sources": [
-              "betclan",
-              "olbg",
-              "vitibet"
-            ]
-          },
-          {
-            "id": "tennis",
-            "forecasts": 0,
-            "eligible": 0,
-            "events": 0,
-            "confirmed": 0,
-            "sources": []
-          },
-          {
-            "id": "basketball",
-            "forecasts": 12,
-            "eligible": 2,
-            "events": 10,
-            "confirmed": 0,
-            "sources": [
-              "betclan",
-              "olbg"
-            ]
-          },
-          {
-            "id": "hockey",
-            "forecasts": 11,
-            "eligible": 1,
-            "events": 11,
-            "confirmed": 0,
-            "sources": [
-              "olbg"
-            ]
-          },
-          {
-            "id": "american_football",
-            "forecasts": 0,
-            "eligible": 0,
-            "events": 0,
-            "confirmed": 0,
-            "sources": []
-          }
-        ]
-      },
-      "analysis_mode": "future_preview",
-      "is_preview": true,
-      "day_offset": 1,
-      "total_consensus_candidates": 2,
-      "data": [],
-      "candidates": [
-        {
-          "id": "d93d124a6bbc7b97",
-          "sport": "football",
-          "home": "Malaga",
-          "away": "Barcelona",
-          "match": "Malaga vs Barcelona",
-          "competition": "Spain La Liga",
-          "kickoff": "2026-12-12T17:30:00+00:00",
-          "market": "FT_1X2",
-          "country": "Spain",
-          "odds": null,
-          "odds_source": null,
-          "odds_observed_at": null,
-          "outcome": "AWAY",
-          "selection": "Barcelona vence",
-          "score": 72.4,
-          "tier": "silver",
-          "source_count": 2,
-          "sources": [
-            {
-              "source": "betclan",
-              "sport": "football",
-              "home": "Malaga",
-              "away": "Barcelona",
-              "event_date": "2026-12-12",
-              "kickoff": null,
-              "market": "FT_1X2",
-              "outcome": "AWAY",
-              "url": "https://www.betclan.com/predictionsdetails/football/1570489/malaga-v-barcelona-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-11T23:54:02.072688+00:00",
-              "competition": "Spain La Liga",
-              "metric": 86.0,
-              "metric_kind": "model_pct",
-              "votes_for": 0,
-              "votes_total": 0,
-              "odds": null,
-              "event_id": "",
-              "segment": "open",
-              "status": "scheduled",
-              "country": "Spain"
-            },
-            {
-              "source": "vitibet",
-              "sport": "football",
-              "home": "Malaga",
-              "away": "Barcelona",
-              "event_date": "2026-12-12",
-              "kickoff": null,
-              "market": "FT_1X2",
-              "outcome": "AWAY",
-              "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1570489&league_id=140",
-              "fetched_at": "2026-12-11T23:53:57.436205+00:00",
-              "competition": "Spain LaLiga",
-              "metric": 88.0,
-              "metric_kind": "model_pct",
-              "votes_for": 0,
-              "votes_total": 0,
-              "odds": null,
-              "event_id": "",
-              "segment": "open",
-              "status": "scheduled",
-              "country": "Spain"
-            }
-          ],
-          "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
-          "status": "preliminary_consensus",
-          "is_recommendation": false,
-          "fixture_verification": {
-            "source": "openligadb_calendar",
-            "counts_as_prediction": false,
-            "status": "out_of_scope"
-          }
-        },
-        {
-          "id": "15728acce8b29d48",
-          "sport": "football",
-          "home": "Luton",
-          "away": "Wigan",
-          "match": "Luton vs Wigan",
-          "competition": "England League One",
-          "kickoff": "2026-12-12T15:00:00+00:00",
-          "market": "FT_1X2",
-          "country": "England",
-          "odds": null,
-          "odds_source": null,
-          "odds_observed_at": null,
-          "outcome": "HOME",
-          "selection": "Luton vence",
-          "score": 70.0,
-          "tier": "silver",
-          "source_count": 2,
-          "sources": [
-            {
-              "source": "betclan",
-              "sport": "football",
-              "home": "Luton",
-              "away": "Wigan",
-              "event_date": "2026-12-12",
-              "kickoff": null,
-              "market": "FT_1X2",
-              "outcome": "HOME",
-              "url": "https://www.betclan.com/predictionsdetails/football/1564456/luton-v-wigan-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-11T23:54:01.665364+00:00",
-              "competition": "England League One",
-              "metric": 68.0,
-              "metric_kind": "model_pct",
-              "votes_for": 0,
-              "votes_total": 0,
-              "odds": null,
-              "event_id": "",
-              "segment": "open",
-              "status": "scheduled",
-              "country": "England"
-            },
-            {
-              "source": "vitibet",
-              "sport": "football",
-              "home": "Luton",
-              "away": "Wigan",
-              "event_date": "2026-12-12",
-              "kickoff": null,
-              "market": "FT_1X2",
-              "outcome": "HOME",
-              "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1564456&league_id=41",
-              "fetched_at": "2026-12-11T23:53:57.436205+00:00",
-              "competition": "England League One",
-              "metric": 65.0,
-              "metric_kind": "model_pct",
-              "votes_for": 0,
-              "votes_total": 0,
-              "odds": null,
-              "event_id": "",
-              "segment": "open",
-              "status": "scheduled",
-              "country": "England"
-            }
-          ],
-          "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
-          "status": "preliminary_consensus",
-          "is_recommendation": false,
-          "fixture_verification": {
-            "source": "openligadb_calendar",
-            "counts_as_prediction": false,
-            "status": "out_of_scope"
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-12-13",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-12-11T23:54:02.792164+00:00",
+      "updated_at": "2026-12-12T00:18:59.075092+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -824,11 +1040,11 @@
         "history_min_sample": 30,
         "history_warning_roi": -10
       },
-      "total_collected": 402,
+      "total_collected": 1738,
       "total_eligible": 0,
       "total_selected": 0,
       "discarded": {
-        "other_day": 377,
+        "other_day": 1713,
         "started_or_soon": 0,
         "stale": 0,
         "threshold": 25,
@@ -858,31 +1074,37 @@
         "by_source": [
           {
             "id": "betclan",
-            "collected": 42,
+            "collected": 45,
             "today": 0,
             "eligible": 0
           },
           {
             "id": "olbg",
-            "collected": 132,
+            "collected": 130,
             "today": 25,
             "eligible": 0
           },
           {
+            "id": "protipster",
+            "collected": 4,
+            "today": 0,
+            "eligible": 0
+          },
+          {
             "id": "statarea",
-            "collected": 9,
+            "collected": 1382,
             "today": 0,
             "eligible": 0
           },
           {
             "id": "vitibet",
-            "collected": 165,
+            "collected": 163,
             "today": 0,
             "eligible": 0
           },
           {
             "id": "zulubet",
-            "collected": 54,
+            "collected": 14,
             "today": 0,
             "eligible": 0
           }
@@ -936,6 +1158,155 @@
       },
       "analysis_mode": "future_preview",
       "is_preview": true,
+      "day_offset": 1,
+      "total_consensus_candidates": 0,
+      "data": [],
+      "candidates": []
+    },
+    {
+      "date": "2026-12-14",
+      "timezone": "Europe/Lisbon",
+      "updated_at": "2026-12-12T00:18:59.075092+00:00",
+      "schema_version": 1,
+      "score_is_probability": false,
+      "settings": {
+        "min_votes": 15,
+        "min_olbg": 75,
+        "min_protipster": 8,
+        "min_model": 65,
+        "min_sources": 2,
+        "min_score": 70,
+        "max_picks": 6,
+        "max_age_minutes": 45,
+        "kickoff_tolerance_minutes": 20,
+        "lead_minutes": 5,
+        "excluded_sports": [],
+        "excluded_countries": [],
+        "excluded_combinations": [],
+        "min_odds": null,
+        "max_odds": null,
+        "zebra_min_odds": 2.2,
+        "history_min_sample": 30,
+        "history_warning_roi": -10
+      },
+      "total_collected": 1738,
+      "total_eligible": 0,
+      "total_selected": 0,
+      "discarded": {
+        "other_day": 1735,
+        "started_or_soon": 0,
+        "stale": 0,
+        "threshold": 3,
+        "conflict": 0,
+        "excluded": 0
+      },
+      "watchlist": [],
+      "zebras": [],
+      "total_zebras": 0,
+      "diagnostics": {
+        "coverage": "partial",
+        "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
+        "today_forecasts": 3,
+        "today_events": 3,
+        "eligible_forecasts": 0,
+        "eligible_events": 0,
+        "threshold_reasons": {
+          "insufficient_votes": 3
+        },
+        "comparison_rejections": {
+          "insufficient_sources": 0,
+          "missing_kickoff": 0,
+          "odds_filter": 0,
+          "below_consensus_score": 0
+        },
+        "watchlist_total": 0,
+        "by_source": [
+          {
+            "id": "betclan",
+            "collected": 45,
+            "today": 0,
+            "eligible": 0
+          },
+          {
+            "id": "olbg",
+            "collected": 130,
+            "today": 3,
+            "eligible": 0
+          },
+          {
+            "id": "protipster",
+            "collected": 4,
+            "today": 0,
+            "eligible": 0
+          },
+          {
+            "id": "statarea",
+            "collected": 1382,
+            "today": 0,
+            "eligible": 0
+          },
+          {
+            "id": "vitibet",
+            "collected": 163,
+            "today": 0,
+            "eligible": 0
+          },
+          {
+            "id": "zulubet",
+            "collected": 14,
+            "today": 0,
+            "eligible": 0
+          }
+        ],
+        "by_sport": [
+          {
+            "id": "football",
+            "forecasts": 2,
+            "eligible": 0,
+            "events": 2,
+            "confirmed": 0,
+            "sources": [
+              "olbg"
+            ]
+          },
+          {
+            "id": "tennis",
+            "forecasts": 0,
+            "eligible": 0,
+            "events": 0,
+            "confirmed": 0,
+            "sources": []
+          },
+          {
+            "id": "basketball",
+            "forecasts": 0,
+            "eligible": 0,
+            "events": 0,
+            "confirmed": 0,
+            "sources": []
+          },
+          {
+            "id": "hockey",
+            "forecasts": 0,
+            "eligible": 0,
+            "events": 0,
+            "confirmed": 0,
+            "sources": []
+          },
+          {
+            "id": "american_football",
+            "forecasts": 1,
+            "eligible": 0,
+            "events": 1,
+            "confirmed": 0,
+            "sources": [
+              "olbg"
+            ]
+          }
+        ]
+      },
+      "analysis_mode": "future_preview",
+      "is_preview": true,
       "day_offset": 2,
       "total_consensus_candidates": 0,
       "data": [],
@@ -946,7 +1317,7 @@
     "id": "oddspedia",
     "name": "Oddspedia API",
     "configured": true,
-    "checked_at": "2026-12-11T18:03:31.779856+00:00",
+    "checked_at": "2026-12-12T00:18:59.075092+00:00",
     "url": "https://widgets.oddspedia.com/",
     "counts_as_prediction": false,
     "used_in_analysis": false,
@@ -955,18 +1326,26 @@
     "status": "error",
     "reason": "provider_challenge",
     "http_status": 403,
-    "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
     "response_type": "html",
-    "next_check_at": "2026-12-12T00:03:31.779856+00:00",
-    "deferred": true
+    "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
+    "catalogue": {
+      "endpoint": "/api/sports",
+      "status": "error",
+      "reason": "provider_challenge",
+      "http_status": 403,
+      "response_type": "html",
+      "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação."
+    },
+    "searches": [],
+    "next_check_at": "2026-12-12T06:18:59.075092+00:00"
   },
   "fixture_catalog": {
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
-    "status": "cached",
-    "generated_at": "2026-12-11T23:54:02.792164+00:00",
-    "window_from": "2026-12-11",
-    "window_through": "2026-12-13",
+    "status": "ok",
+    "generated_at": "2026-12-12T00:18:59.075092+00:00",
+    "window_from": "2026-12-12",
+    "window_through": "2026-12-14",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
     "complete_global_coverage": false,
     "counts_as_prediction": false,
@@ -980,36 +1359,16 @@
         "league": "bl1",
         "season": 2026,
         "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-        "checked_at": "2026-12-11T18:03:31.779856+00:00",
+        "checked_at": "2026-12-12T00:18:59.075092+00:00",
         "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "cached",
-        "next_check_at": "2026-12-12T00:03:31.779856+00:00",
-        "cache_from": "2026-12-11",
-        "cache_through": "2026-12-18",
+        "status": "ok",
+        "next_check_at": "2026-12-12T06:18:59.075092+00:00",
+        "cache_from": "2026-12-12",
+        "cache_through": "2026-12-19",
         "fixtures": [
-          {
-            "source": "openligadb",
-            "source_event_id": "83269",
-            "league": "bl1",
-            "season": 2026,
-            "sport": "football",
-            "country": "Germany",
-            "segment": "open",
-            "competition": "Bundesliga 1",
-            "home": "Hamburger SV",
-            "away": "FC Schalke 04",
-            "date": "2026-12-11",
-            "kickoff": "2026-12-11T19:30:00+00:00",
-            "provider_finished": false,
-            "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-            "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
-            "license": "ODbL-1.0",
-            "license_url": "https://www.openligadb.de/en/license",
-            "counts_as_prediction": false
-          },
           {
             "source": "openligadb",
             "source_event_id": "83264",
@@ -1189,6 +1548,106 @@
             "license": "ODbL-1.0",
             "license_url": "https://www.openligadb.de/en/license",
             "counts_as_prediction": false
+          },
+          {
+            "source": "openligadb",
+            "source_event_id": "83275",
+            "league": "bl1",
+            "season": 2026,
+            "sport": "football",
+            "country": "Germany",
+            "segment": "open",
+            "competition": "Bundesliga 1",
+            "home": "Bayer 04 Leverkusen",
+            "away": "Eintracht Frankfurt",
+            "date": "2026-12-19",
+            "kickoff": "2026-12-19T14:30:00+00:00",
+            "provider_finished": false,
+            "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+            "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
+            "license": "ODbL-1.0",
+            "license_url": "https://www.openligadb.de/en/license",
+            "counts_as_prediction": false
+          },
+          {
+            "source": "openligadb",
+            "source_event_id": "83277",
+            "league": "bl1",
+            "season": 2026,
+            "sport": "football",
+            "country": "Germany",
+            "segment": "open",
+            "competition": "Bundesliga 1",
+            "home": "FC Augsburg",
+            "away": "SC Paderborn 07",
+            "date": "2026-12-19",
+            "kickoff": "2026-12-19T14:30:00+00:00",
+            "provider_finished": false,
+            "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+            "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
+            "license": "ODbL-1.0",
+            "license_url": "https://www.openligadb.de/en/license",
+            "counts_as_prediction": false
+          },
+          {
+            "source": "openligadb",
+            "source_event_id": "83278",
+            "league": "bl1",
+            "season": 2026,
+            "sport": "football",
+            "country": "Germany",
+            "segment": "open",
+            "competition": "Bundesliga 1",
+            "home": "1. FSV Mainz 05",
+            "away": "1. FC Köln",
+            "date": "2026-12-19",
+            "kickoff": "2026-12-19T14:30:00+00:00",
+            "provider_finished": false,
+            "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+            "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
+            "license": "ODbL-1.0",
+            "license_url": "https://www.openligadb.de/en/license",
+            "counts_as_prediction": false
+          },
+          {
+            "source": "openligadb",
+            "source_event_id": "83281",
+            "league": "bl1",
+            "season": 2026,
+            "sport": "football",
+            "country": "Germany",
+            "segment": "open",
+            "competition": "Bundesliga 1",
+            "home": "SV 07 Elversberg",
+            "away": "Hamburger SV",
+            "date": "2026-12-19",
+            "kickoff": "2026-12-19T14:30:00+00:00",
+            "provider_finished": false,
+            "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+            "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
+            "license": "ODbL-1.0",
+            "license_url": "https://www.openligadb.de/en/license",
+            "counts_as_prediction": false
+          },
+          {
+            "source": "openligadb",
+            "source_event_id": "83274",
+            "league": "bl1",
+            "season": 2026,
+            "sport": "football",
+            "country": "Germany",
+            "segment": "open",
+            "competition": "Bundesliga 1",
+            "home": "RB Leipzig",
+            "away": "Borussia Dortmund",
+            "date": "2026-12-19",
+            "kickoff": "2026-12-19T17:30:00+00:00",
+            "provider_finished": false,
+            "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+            "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
+            "license": "ODbL-1.0",
+            "license_url": "https://www.openligadb.de/en/license",
+            "counts_as_prediction": false
           }
         ],
         "failures": 0
@@ -1199,56 +1658,16 @@
         "league": "bl2",
         "season": 2026,
         "url": "https://api.openligadb.de/getmatchdata/bl2/2026",
-        "checked_at": "2026-12-11T18:03:31.779856+00:00",
+        "checked_at": "2026-12-12T00:18:59.075092+00:00",
         "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "cached",
-        "next_check_at": "2026-12-12T00:03:31.779856+00:00",
-        "cache_from": "2026-12-11",
-        "cache_through": "2026-12-18",
+        "status": "ok",
+        "next_check_at": "2026-12-12T06:18:59.075092+00:00",
+        "cache_from": "2026-12-12",
+        "cache_through": "2026-12-19",
         "fixtures": [
-          {
-            "source": "openligadb",
-            "source_event_id": "83747",
-            "league": "bl2",
-            "season": 2026,
-            "sport": "football",
-            "country": "Germany",
-            "segment": "open",
-            "competition": "Bundesliga 2",
-            "home": "DSC Arminia Bielefeld",
-            "away": "1. FC Kaiserslautern",
-            "date": "2026-12-11",
-            "kickoff": "2026-12-11T17:30:00+00:00",
-            "provider_finished": false,
-            "source_url": "https://api.openligadb.de/getmatchdata/bl2/2026",
-            "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
-            "license": "ODbL-1.0",
-            "license_url": "https://www.openligadb.de/en/license",
-            "counts_as_prediction": false
-          },
-          {
-            "source": "openligadb",
-            "source_event_id": "83748",
-            "league": "bl2",
-            "season": 2026,
-            "sport": "football",
-            "country": "Germany",
-            "segment": "open",
-            "competition": "Bundesliga 2",
-            "home": "1. FC Magdeburg",
-            "away": "1. FC Nürnberg",
-            "date": "2026-12-11",
-            "kickoff": "2026-12-11T17:30:00+00:00",
-            "provider_finished": false,
-            "source_url": "https://api.openligadb.de/getmatchdata/bl2/2026",
-            "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
-            "license": "ODbL-1.0",
-            "license_url": "https://www.openligadb.de/en/license",
-            "counts_as_prediction": false
-          },
           {
             "source": "openligadb",
             "source_event_id": "83743",
@@ -1428,81 +1847,92 @@
             "license": "ODbL-1.0",
             "license_url": "https://www.openligadb.de/en/license",
             "counts_as_prediction": false
+          },
+          {
+            "source": "openligadb",
+            "source_event_id": "83752",
+            "league": "bl2",
+            "season": 2026,
+            "sport": "football",
+            "country": "Germany",
+            "segment": "open",
+            "competition": "Bundesliga 2",
+            "home": "VfL Wolfsburg",
+            "away": "DSC Arminia Bielefeld",
+            "date": "2026-12-19",
+            "kickoff": "2026-12-19T12:00:00+00:00",
+            "provider_finished": false,
+            "source_url": "https://api.openligadb.de/getmatchdata/bl2/2026",
+            "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
+            "license": "ODbL-1.0",
+            "license_url": "https://www.openligadb.de/en/license",
+            "counts_as_prediction": false
+          },
+          {
+            "source": "openligadb",
+            "source_event_id": "83753",
+            "league": "bl2",
+            "season": 2026,
+            "sport": "football",
+            "country": "Germany",
+            "segment": "open",
+            "competition": "Bundesliga 2",
+            "home": "FC St. Pauli",
+            "away": "Hertha BSC",
+            "date": "2026-12-19",
+            "kickoff": "2026-12-19T12:00:00+00:00",
+            "provider_finished": false,
+            "source_url": "https://api.openligadb.de/getmatchdata/bl2/2026",
+            "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
+            "license": "ODbL-1.0",
+            "license_url": "https://www.openligadb.de/en/license",
+            "counts_as_prediction": false
+          },
+          {
+            "source": "openligadb",
+            "source_event_id": "83765",
+            "league": "bl2",
+            "season": 2026,
+            "sport": "football",
+            "country": "Germany",
+            "segment": "open",
+            "competition": "Bundesliga 2",
+            "home": "Karlsruher SC",
+            "away": "Dynamo Dresden",
+            "date": "2026-12-19",
+            "kickoff": "2026-12-19T12:00:00+00:00",
+            "provider_finished": false,
+            "source_url": "https://api.openligadb.de/getmatchdata/bl2/2026",
+            "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
+            "license": "ODbL-1.0",
+            "license_url": "https://www.openligadb.de/en/license",
+            "counts_as_prediction": false
+          },
+          {
+            "source": "openligadb",
+            "source_event_id": "83762",
+            "league": "bl2",
+            "season": 2026,
+            "sport": "football",
+            "country": "Germany",
+            "segment": "open",
+            "competition": "Bundesliga 2",
+            "home": "VfL Bochum",
+            "away": "1. FC Magdeburg",
+            "date": "2026-12-19",
+            "kickoff": "2026-12-19T19:30:00+00:00",
+            "provider_finished": false,
+            "source_url": "https://api.openligadb.de/getmatchdata/bl2/2026",
+            "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
+            "license": "ODbL-1.0",
+            "license_url": "https://www.openligadb.de/en/license",
+            "counts_as_prediction": false
           }
         ],
         "failures": 0
       }
     ],
     "fixtures": [
-      {
-        "source": "openligadb",
-        "source_event_id": "83747",
-        "league": "bl2",
-        "season": 2026,
-        "sport": "football",
-        "country": "Germany",
-        "segment": "open",
-        "competition": "Bundesliga 2",
-        "home": "DSC Arminia Bielefeld",
-        "away": "1. FC Kaiserslautern",
-        "date": "2026-12-11",
-        "kickoff": "2026-12-11T17:30:00+00:00",
-        "provider_finished": false,
-        "source_url": "https://api.openligadb.de/getmatchdata/bl2/2026",
-        "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
-        "license": "ODbL-1.0",
-        "license_url": "https://www.openligadb.de/en/license",
-        "counts_as_prediction": false,
-        "status": "started_unconfirmed",
-        "checked_at": "2026-12-11T18:03:31.779856+00:00",
-        "cache_status": "cached"
-      },
-      {
-        "source": "openligadb",
-        "source_event_id": "83748",
-        "league": "bl2",
-        "season": 2026,
-        "sport": "football",
-        "country": "Germany",
-        "segment": "open",
-        "competition": "Bundesliga 2",
-        "home": "1. FC Magdeburg",
-        "away": "1. FC Nürnberg",
-        "date": "2026-12-11",
-        "kickoff": "2026-12-11T17:30:00+00:00",
-        "provider_finished": false,
-        "source_url": "https://api.openligadb.de/getmatchdata/bl2/2026",
-        "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
-        "license": "ODbL-1.0",
-        "license_url": "https://www.openligadb.de/en/license",
-        "counts_as_prediction": false,
-        "status": "started_unconfirmed",
-        "checked_at": "2026-12-11T18:03:31.779856+00:00",
-        "cache_status": "cached"
-      },
-      {
-        "source": "openligadb",
-        "source_event_id": "83269",
-        "league": "bl1",
-        "season": 2026,
-        "sport": "football",
-        "country": "Germany",
-        "segment": "open",
-        "competition": "Bundesliga 1",
-        "home": "Hamburger SV",
-        "away": "FC Schalke 04",
-        "date": "2026-12-11",
-        "kickoff": "2026-12-11T19:30:00+00:00",
-        "provider_finished": false,
-        "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-        "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
-        "license": "ODbL-1.0",
-        "license_url": "https://www.openligadb.de/en/license",
-        "counts_as_prediction": false,
-        "status": "started_unconfirmed",
-        "checked_at": "2026-12-11T18:03:31.779856+00:00",
-        "cache_status": "cached"
-      },
       {
         "source": "openligadb",
         "source_event_id": "83743",
@@ -1523,8 +1953,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-11T18:03:31.779856+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-12T00:18:59.075092+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -1546,8 +1976,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-11T18:03:31.779856+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-12T00:18:59.075092+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -1569,8 +1999,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-11T18:03:31.779856+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-12T00:18:59.075092+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -1592,8 +2022,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-11T18:03:31.779856+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-12T00:18:59.075092+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -1615,8 +2045,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-11T18:03:31.779856+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-12T00:18:59.075092+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -1638,8 +2068,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-11T18:03:31.779856+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-12T00:18:59.075092+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -1661,8 +2091,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-11T18:03:31.779856+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-12T00:18:59.075092+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -1684,8 +2114,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-11T18:03:31.779856+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-12T00:18:59.075092+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -1707,8 +2137,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-11T18:03:31.779856+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-12T00:18:59.075092+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -1730,8 +2160,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-11T18:03:31.779856+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-12T00:18:59.075092+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -1753,8 +2183,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-11T18:03:31.779856+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-12T00:18:59.075092+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -1776,8 +2206,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-11T18:03:31.779856+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-12T00:18:59.075092+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -1799,8 +2229,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-11T18:03:31.779856+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-12T00:18:59.075092+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -1822,8 +2252,8 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-11T18:03:31.779856+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-12T00:18:59.075092+00:00",
+        "cache_status": "ok"
       },
       {
         "source": "openligadb",
@@ -1845,16 +2275,11 @@
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
         "status": "scheduled",
-        "checked_at": "2026-12-11T18:03:31.779856+00:00",
-        "cache_status": "cached"
+        "checked_at": "2026-12-12T00:18:59.075092+00:00",
+        "cache_status": "ok"
       }
     ],
     "counts_by_date": [
-      {
-        "date": "2026-12-11",
-        "scheduled": 0,
-        "coverage": "configured_resources_only"
-      },
       {
         "date": "2026-12-12",
         "scheduled": 9,
@@ -1864,17 +2289,22 @@
         "date": "2026-12-13",
         "scheduled": 6,
         "coverage": "configured_resources_only"
+      },
+      {
+        "date": "2026-12-14",
+        "scheduled": 0,
+        "coverage": "configured_resources_only"
       }
     ],
     "complete_within_configured_resources": true
   },
   "performance": {
     "overall": {
-      "total": 271,
+      "total": 277,
       "settled": 229,
       "wins": 154,
       "losses": 75,
-      "pending": 23,
+      "pending": 29,
       "void": 19,
       "hit_rate": 67.2,
       "hit_rate_interval_95": [
@@ -1911,11 +2341,11 @@
       },
       {
         "key": "football",
-        "total": 246,
+        "total": 252,
         "settled": 216,
         "wins": 143,
         "losses": 73,
-        "pending": 14,
+        "pending": 20,
         "void": 16,
         "hit_rate": 66.2,
         "hit_rate_interval_95": [
@@ -2093,11 +2523,11 @@
       },
       {
         "key": "Desconhecido",
-        "total": 94,
+        "total": 96,
         "settled": 75,
         "wins": 53,
         "losses": 22,
-        "pending": 13,
+        "pending": 15,
         "void": 6,
         "hit_rate": 70.7,
         "hit_rate_interval_95": [
@@ -2133,11 +2563,11 @@
       },
       {
         "key": "England",
-        "total": 37,
+        "total": 39,
         "settled": 34,
         "wins": 17,
         "losses": 17,
-        "pending": 1,
+        "pending": 3,
         "void": 2,
         "hit_rate": 50.0,
         "hit_rate_interval_95": [
@@ -2433,11 +2863,11 @@
       },
       {
         "key": "Spain",
-        "total": 24,
+        "total": 25,
         "settled": 20,
         "wins": 15,
         "losses": 5,
-        "pending": 1,
+        "pending": 2,
         "void": 3,
         "hit_rate": 75.0,
         "hit_rate_interval_95": [
@@ -2493,11 +2923,11 @@
       },
       {
         "key": "Turkey",
-        "total": 9,
+        "total": 10,
         "settled": 8,
         "wins": 7,
         "losses": 1,
-        "pending": 0,
+        "pending": 1,
         "void": 1,
         "hit_rate": 87.5,
         "hit_rate_interval_95": [
@@ -2535,11 +2965,11 @@
     "by_market": [
       {
         "key": "FT_1X2",
-        "total": 201,
+        "total": 205,
         "settled": 178,
         "wins": 123,
         "losses": 55,
-        "pending": 12,
+        "pending": 16,
         "void": 11,
         "hit_rate": 69.1,
         "hit_rate_interval_95": [
@@ -2575,11 +3005,11 @@
       },
       {
         "key": "FT_TOTAL_2.5",
-        "total": 44,
+        "total": 46,
         "settled": 37,
         "wins": 20,
         "losses": 17,
-        "pending": 2,
+        "pending": 4,
         "void": 5,
         "hit_rate": 54.1,
         "hit_rate_interval_95": [
@@ -2794,11 +3224,11 @@
       {
         "sport": "football",
         "country": "Desconhecido",
-        "total": 69,
+        "total": 71,
         "settled": 62,
         "wins": 42,
         "losses": 20,
-        "pending": 4,
+        "pending": 6,
         "void": 3,
         "hit_rate": 67.7,
         "hit_rate_interval_95": [
@@ -2838,11 +3268,11 @@
       {
         "sport": "football",
         "country": "England",
-        "total": 37,
+        "total": 39,
         "settled": 34,
         "wins": 17,
         "losses": 17,
-        "pending": 1,
+        "pending": 3,
         "void": 2,
         "hit_rate": 50.0,
         "hit_rate_interval_95": [
@@ -3168,11 +3598,11 @@
       {
         "sport": "football",
         "country": "Spain",
-        "total": 24,
+        "total": 25,
         "settled": 20,
         "wins": 15,
         "losses": 5,
-        "pending": 1,
+        "pending": 2,
         "void": 3,
         "hit_rate": 75.0,
         "hit_rate_interval_95": [
@@ -3234,11 +3664,11 @@
       {
         "sport": "football",
         "country": "Turkey",
-        "total": 9,
+        "total": 10,
         "settled": 8,
         "wins": 7,
         "losses": 1,
-        "pending": 0,
+        "pending": 1,
         "void": 1,
         "hit_rate": 87.5,
         "hit_rate_interval_95": [
@@ -3305,11 +3735,11 @@
     "by_competition": [
       {
         "key": "England Championship",
-        "total": 10,
+        "total": 12,
         "settled": 9,
         "wins": 3,
         "losses": 6,
-        "pending": 0,
+        "pending": 2,
         "void": 1,
         "hit_rate": 33.3,
         "hit_rate_interval_95": [
@@ -3385,11 +3815,11 @@
       },
       {
         "key": "Spain La Liga",
-        "total": 8,
+        "total": 9,
         "settled": 6,
         "wins": 5,
         "losses": 1,
-        "pending": 0,
+        "pending": 1,
         "void": 2,
         "hit_rate": 83.3,
         "hit_rate_interval_95": [
@@ -3724,6 +4154,26 @@
         "sufficient_sample": false
       },
       {
+        "key": "Bolivia Primera División",
+        "total": 4,
+        "settled": 3,
+        "wins": 3,
+        "losses": 0,
+        "pending": 1,
+        "void": 0,
+        "hit_rate": 100.0,
+        "hit_rate_interval_95": [
+          43.8,
+          100
+        ],
+        "priced_settled": 3,
+        "odds_coverage": 100.0,
+        "paper_profit_units": 0.25,
+        "paper_roi_pct": 8.33,
+        "paper_max_drawdown_units": 0,
+        "sufficient_sample": false
+      },
+      {
         "key": "USA Major League Soccer",
         "total": 4,
         "settled": 3,
@@ -3740,26 +4190,6 @@
         "odds_coverage": 0.0,
         "paper_profit_units": 0,
         "paper_roi_pct": null,
-        "paper_max_drawdown_units": 0,
-        "sufficient_sample": false
-      },
-      {
-        "key": "Bolivia Primera División",
-        "total": 3,
-        "settled": 3,
-        "wins": 3,
-        "losses": 0,
-        "pending": 0,
-        "void": 0,
-        "hit_rate": 100.0,
-        "hit_rate_interval_95": [
-          43.8,
-          100
-        ],
-        "priced_settled": 3,
-        "odds_coverage": 100.0,
-        "paper_profit_units": 0.25,
-        "paper_roi_pct": 8.33,
         "paper_max_drawdown_units": 0,
         "sufficient_sample": false
       },
@@ -4484,6 +4914,26 @@
         "sufficient_sample": false
       },
       {
+        "key": "Turkey 2. Lig",
+        "total": 2,
+        "settled": 1,
+        "wins": 1,
+        "losses": 0,
+        "pending": 1,
+        "void": 0,
+        "hit_rate": 100.0,
+        "hit_rate_interval_95": [
+          20.7,
+          100
+        ],
+        "priced_settled": 1,
+        "odds_coverage": 100.0,
+        "paper_profit_units": 0.08,
+        "paper_roi_pct": 8.0,
+        "paper_max_drawdown_units": 0,
+        "sufficient_sample": false
+      },
+      {
         "key": "ATP Finals",
         "total": 1,
         "settled": 1,
@@ -5024,26 +5474,6 @@
         "sufficient_sample": false
       },
       {
-        "key": "Turkey 2. Lig",
-        "total": 1,
-        "settled": 1,
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "void": 0,
-        "hit_rate": 100.0,
-        "hit_rate_interval_95": [
-          20.7,
-          100
-        ],
-        "priced_settled": 1,
-        "odds_coverage": 100.0,
-        "paper_profit_units": 0.08,
-        "paper_roi_pct": 8.0,
-        "paper_max_drawdown_units": 0,
-        "sufficient_sample": false
-      },
-      {
         "key": "Turkey U19 league",
         "total": 1,
         "settled": 1,
@@ -5304,6 +5734,26 @@
         "sufficient_sample": false
       },
       {
+        "key": "Malaysia Super League",
+        "total": 1,
+        "settled": 0,
+        "wins": 0,
+        "losses": 0,
+        "pending": 1,
+        "void": 0,
+        "hit_rate": null,
+        "hit_rate_interval_95": [
+          null,
+          null
+        ],
+        "priced_settled": 0,
+        "odds_coverage": 0,
+        "paper_profit_units": 0,
+        "paper_roi_pct": null,
+        "paper_max_drawdown_units": 0,
+        "sufficient_sample": false
+      },
+      {
         "key": "Northern-Ireland Premiership",
         "total": 1,
         "settled": 0,
@@ -5367,11 +5817,11 @@
     "by_sources": [
       {
         "key": "betclan + zulubet",
-        "total": 49,
+        "total": 50,
         "settled": 42,
         "wins": 34,
         "losses": 8,
-        "pending": 6,
+        "pending": 7,
         "void": 1,
         "hit_rate": 81.0,
         "hit_rate_interval_95": [
@@ -5407,11 +5857,11 @@
       },
       {
         "key": "betclan + statarea",
-        "total": 46,
+        "total": 48,
         "settled": 38,
         "wins": 21,
         "losses": 17,
-        "pending": 2,
+        "pending": 4,
         "void": 6,
         "hit_rate": 55.3,
         "hit_rate_interval_95": [
@@ -5427,11 +5877,11 @@
       },
       {
         "key": "betclan + vitibet + zulubet",
-        "total": 31,
+        "total": 32,
         "settled": 28,
         "wins": 15,
         "losses": 13,
-        "pending": 1,
+        "pending": 2,
         "void": 2,
         "hit_rate": 53.6,
         "hit_rate_interval_95": [
@@ -5507,11 +5957,11 @@
       },
       {
         "key": "betclan + statarea + vitibet + zulubet",
-        "total": 9,
+        "total": 10,
         "settled": 9,
         "wins": 8,
         "losses": 1,
-        "pending": 0,
+        "pending": 1,
         "void": 0,
         "hit_rate": 88.9,
         "hit_rate_interval_95": [
@@ -5547,11 +5997,11 @@
       },
       {
         "key": "vitibet + zulubet",
-        "total": 6,
+        "total": 7,
         "settled": 4,
         "wins": 4,
         "losses": 0,
-        "pending": 2,
+        "pending": 3,
         "void": 0,
         "hit_rate": 100.0,
         "hit_rate_interval_95": [
@@ -5749,11 +6199,11 @@
     "by_tier": [
       {
         "key": "silver",
-        "total": 201,
+        "total": 205,
         "settled": 165,
         "wins": 110,
         "losses": 55,
-        "pending": 22,
+        "pending": 26,
         "void": 14,
         "hit_rate": 66.7,
         "hit_rate_interval_95": [
@@ -5769,11 +6219,11 @@
       },
       {
         "key": "gold",
-        "total": 70,
+        "total": 72,
         "settled": 64,
         "wins": 44,
         "losses": 20,
-        "pending": 1,
+        "pending": 3,
         "void": 5,
         "hit_rate": 68.8,
         "hit_rate_interval_95": [
@@ -5791,11 +6241,11 @@
     "by_score_band": [
       {
         "key": "70–74",
-        "total": 173,
+        "total": 177,
         "settled": 137,
         "wins": 92,
         "losses": 45,
-        "pending": 22,
+        "pending": 26,
         "void": 14,
         "hit_rate": 67.2,
         "hit_rate_interval_95": [
@@ -5811,11 +6261,11 @@
       },
       {
         "key": "80–89",
-        "total": 59,
+        "total": 60,
         "settled": 53,
         "wins": 35,
         "losses": 18,
-        "pending": 1,
+        "pending": 2,
         "void": 5,
         "hit_rate": 66.0,
         "hit_rate_interval_95": [
@@ -5851,11 +6301,11 @@
       },
       {
         "key": "90+",
-        "total": 11,
+        "total": 12,
         "settled": 11,
         "wins": 9,
         "losses": 2,
-        "pending": 0,
+        "pending": 1,
         "void": 0,
         "hit_rate": 81.8,
         "hit_rate_interval_95": [
@@ -5872,6 +6322,421 @@
     ],
     "daily": {
       "days": [
+        {
+          "date": "2026-12-12",
+          "picks": 6,
+          "wins": 0,
+          "losses": 0,
+          "pending": 6,
+          "void": 0,
+          "status": "pending",
+          "late": 0,
+          "combined_odds": null,
+          "items": [
+            {
+              "match": "Oriente Petrolero vs Real Oruro",
+              "selection": "Oriente Petrolero vence",
+              "competition": "Bolivia Primera División",
+              "kickoff": "2026-12-12T00:30:00+00:00",
+              "odds": 1.24,
+              "result": "pending",
+              "final_score": null,
+              "sources": [
+                {
+                  "source": "zulubet",
+                  "sport": "football",
+                  "home": "Oriente Petrolero",
+                  "away": "Real Oruro",
+                  "event_date": "2026-12-12",
+                  "kickoff": "2026-12-12T00:30:00+00:00",
+                  "market": "FT_1X2",
+                  "outcome": "HOME",
+                  "url": "https://www.zulubet.com/tips-12-12-2026.html",
+                  "fetched_at": "2026-12-12T00:18:50.995813+00:00",
+                  "competition": "Bolivia Primera División",
+                  "metric": 83.0,
+                  "metric_kind": "model_pct",
+                  "votes_for": 0,
+                  "votes_total": 0,
+                  "odds": 1.24,
+                  "event_id": "",
+                  "segment": "open",
+                  "status": "scheduled",
+                  "country": "Desconhecido"
+                },
+                {
+                  "source": "vitibet",
+                  "sport": "football",
+                  "home": "Oriente Petrolero",
+                  "away": "Real Oruro",
+                  "event_date": "2026-12-12",
+                  "kickoff": null,
+                  "market": "FT_1X2",
+                  "outcome": "HOME",
+                  "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1654202&league_id=344",
+                  "fetched_at": "2026-12-12T00:18:51.832359+00:00",
+                  "competition": "Bolivia Division Profesional",
+                  "metric": 67.0,
+                  "metric_kind": "model_pct",
+                  "votes_for": 0,
+                  "votes_total": 0,
+                  "odds": null,
+                  "event_id": "",
+                  "segment": "open",
+                  "status": "scheduled",
+                  "country": "Desconhecido"
+                }
+              ],
+              "tier": "silver"
+            },
+            {
+              "match": "Penang vs Johor Darul Takzim FC",
+              "selection": "Johor Darul Takzim FC vence",
+              "competition": "Malaysia Super League",
+              "kickoff": "2026-12-12T08:45:00+00:00",
+              "odds": 1.03,
+              "result": "pending",
+              "final_score": null,
+              "sources": [
+                {
+                  "source": "zulubet",
+                  "sport": "football",
+                  "home": "Penang",
+                  "away": "Johor Darul Takzim FC",
+                  "event_date": "2026-12-12",
+                  "kickoff": "2026-12-12T08:45:00+00:00",
+                  "market": "FT_1X2",
+                  "outcome": "AWAY",
+                  "url": "https://www.zulubet.com/tips-12-12-2026.html",
+                  "fetched_at": "2026-12-12T00:18:50.995813+00:00",
+                  "competition": "Malaysia Super League",
+                  "metric": 67.0,
+                  "metric_kind": "model_pct",
+                  "votes_for": 0,
+                  "votes_total": 0,
+                  "odds": 1.03,
+                  "event_id": "",
+                  "segment": "open",
+                  "status": "scheduled",
+                  "country": "Desconhecido"
+                },
+                {
+                  "source": "betclan",
+                  "sport": "football",
+                  "home": "Penang",
+                  "away": "Johor Darul Takzim FC",
+                  "event_date": "2026-12-12",
+                  "kickoff": null,
+                  "market": "FT_1X2",
+                  "outcome": "AWAY",
+                  "url": "https://www.betclan.com/predictionsdetails/football/1601174/penang-v-johor-darul-takzim-fc-prediction-h2h-tip-and-match-preview/",
+                  "fetched_at": "2026-12-12T00:18:57.017810+00:00",
+                  "competition": "Malaysia Super League",
+                  "metric": 89.0,
+                  "metric_kind": "model_pct",
+                  "votes_for": 0,
+                  "votes_total": 0,
+                  "odds": null,
+                  "event_id": "",
+                  "segment": "open",
+                  "status": "scheduled",
+                  "country": "Desconhecido"
+                },
+                {
+                  "source": "vitibet",
+                  "sport": "football",
+                  "home": "Penang",
+                  "away": "Johor Darul Takzim FC",
+                  "event_date": "2026-12-12",
+                  "kickoff": null,
+                  "market": "FT_1X2",
+                  "outcome": "AWAY",
+                  "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1601174&league_id=278",
+                  "fetched_at": "2026-12-12T00:18:51.832359+00:00",
+                  "competition": "Malaysia Super League",
+                  "metric": 95.0,
+                  "metric_kind": "model_pct",
+                  "votes_for": 0,
+                  "votes_total": 0,
+                  "odds": null,
+                  "event_id": "",
+                  "segment": "open",
+                  "status": "scheduled",
+                  "country": "Desconhecido"
+                }
+              ],
+              "tier": "gold"
+            },
+            {
+              "match": "Kastamonuspor vs Güzide Gebzespor",
+              "selection": "Güzide Gebzespor vence",
+              "competition": "Turkey 2. Lig",
+              "kickoff": "2026-12-12T10:00:00+00:00",
+              "odds": 1.06,
+              "result": "pending",
+              "final_score": null,
+              "sources": [
+                {
+                  "source": "zulubet",
+                  "sport": "football",
+                  "home": "Kastamonuspor",
+                  "away": "Güzide Gebzespor",
+                  "event_date": "2026-12-12",
+                  "kickoff": "2026-12-12T10:00:00+00:00",
+                  "market": "FT_1X2",
+                  "outcome": "AWAY",
+                  "url": "https://www.zulubet.com/tips-12-12-2026.html",
+                  "fetched_at": "2026-12-12T00:18:50.995813+00:00",
+                  "competition": "Turkey 2. Lig",
+                  "metric": 74.0,
+                  "metric_kind": "model_pct",
+                  "votes_for": 0,
+                  "votes_total": 0,
+                  "odds": 1.06,
+                  "event_id": "",
+                  "segment": "open",
+                  "status": "scheduled",
+                  "country": "Turkey"
+                },
+                {
+                  "source": "betclan",
+                  "sport": "football",
+                  "home": "Kastamonuspor",
+                  "away": "Güzide Gebzespor",
+                  "event_date": "2026-12-12",
+                  "kickoff": null,
+                  "market": "FT_1X2",
+                  "outcome": "AWAY",
+                  "url": "https://www.betclan.com/predictionsdetails/football/1591428/kastamonuspor-v-g%C3%BCzide-gebzespor-prediction-h2h-tip-and-match-preview/",
+                  "fetched_at": "2026-12-12T00:18:56.710585+00:00",
+                  "competition": "Türkiye 2. Lig",
+                  "metric": 85.0,
+                  "metric_kind": "model_pct",
+                  "votes_for": 0,
+                  "votes_total": 0,
+                  "odds": null,
+                  "event_id": "",
+                  "segment": "open",
+                  "status": "scheduled",
+                  "country": "Desconhecido"
+                }
+              ],
+              "tier": "silver"
+            },
+            {
+              "match": "West Ham vs Bristol City",
+              "selection": "Mais de 2.5 golos",
+              "competition": "England Championship",
+              "kickoff": "2026-12-12T15:00:00+00:00",
+              "odds": null,
+              "result": "pending",
+              "final_score": null,
+              "sources": [
+                {
+                  "source": "betclan",
+                  "sport": "football",
+                  "home": "West Ham",
+                  "away": "Bristol City",
+                  "event_date": "2026-12-12",
+                  "kickoff": null,
+                  "market": "FT_TOTAL_2.5",
+                  "outcome": "OVER",
+                  "url": "https://www.betclan.com/predictionsdetails/football/1563333/west-ham-v-bristol-city-prediction-h2h-tip-and-match-preview/",
+                  "fetched_at": "2026-12-12T00:18:57.895712+00:00",
+                  "competition": "England Championship",
+                  "metric": 67.0,
+                  "metric_kind": "model_pct",
+                  "votes_for": 0,
+                  "votes_total": 0,
+                  "odds": null,
+                  "event_id": "",
+                  "segment": "open",
+                  "status": "scheduled",
+                  "country": "England"
+                },
+                {
+                  "source": "statarea",
+                  "sport": "football",
+                  "home": "West Ham",
+                  "away": "Bristol City",
+                  "event_date": "2026-12-12",
+                  "kickoff": null,
+                  "market": "FT_TOTAL_2.5",
+                  "outcome": "OVER",
+                  "url": "https://www.statarea.com/olddevices/prediction/2026-12-12/",
+                  "fetched_at": "2026-12-12T00:18:52.351895+00:00",
+                  "competition": "England Championship",
+                  "metric": 70.0,
+                  "metric_kind": "model_pct",
+                  "votes_for": 0,
+                  "votes_total": 0,
+                  "odds": null,
+                  "event_id": "",
+                  "segment": "open",
+                  "status": "scheduled",
+                  "country": "England"
+                }
+              ],
+              "tier": "silver"
+            },
+            {
+              "match": "Cardiff vs Southampton",
+              "selection": "Mais de 2.5 golos",
+              "competition": "England Championship",
+              "kickoff": "2026-12-12T15:00:00+00:00",
+              "odds": null,
+              "result": "pending",
+              "final_score": null,
+              "sources": [
+                {
+                  "source": "betclan",
+                  "sport": "football",
+                  "home": "Cardiff",
+                  "away": "Southampton",
+                  "event_date": "2026-12-12",
+                  "kickoff": null,
+                  "market": "FT_TOTAL_2.5",
+                  "outcome": "OVER",
+                  "url": "https://www.betclan.com/predictionsdetails/football/1563325/cardiff-v-southampton-prediction-h2h-tip-and-match-preview/",
+                  "fetched_at": "2026-12-12T00:18:58.741794+00:00",
+                  "competition": "England Championship",
+                  "metric": 76.0,
+                  "metric_kind": "model_pct",
+                  "votes_for": 0,
+                  "votes_total": 0,
+                  "odds": null,
+                  "event_id": "",
+                  "segment": "open",
+                  "status": "scheduled",
+                  "country": "England"
+                },
+                {
+                  "source": "statarea",
+                  "sport": "football",
+                  "home": "Cardiff",
+                  "away": "Southampton",
+                  "event_date": "2026-12-12",
+                  "kickoff": null,
+                  "market": "FT_TOTAL_2.5",
+                  "outcome": "OVER",
+                  "url": "https://www.statarea.com/olddevices/prediction/2026-12-12/",
+                  "fetched_at": "2026-12-12T00:18:52.351895+00:00",
+                  "competition": "England Championship",
+                  "metric": 68.0,
+                  "metric_kind": "model_pct",
+                  "votes_for": 0,
+                  "votes_total": 0,
+                  "odds": null,
+                  "event_id": "",
+                  "segment": "open",
+                  "status": "scheduled",
+                  "country": "England"
+                }
+              ],
+              "tier": "silver"
+            },
+            {
+              "match": "Malaga vs Barcelona",
+              "selection": "Barcelona vence",
+              "competition": "Spain La Liga",
+              "kickoff": "2026-12-12T17:30:00+00:00",
+              "odds": 1.11,
+              "result": "pending",
+              "final_score": null,
+              "sources": [
+                {
+                  "source": "zulubet",
+                  "sport": "football",
+                  "home": "Malaga",
+                  "away": "Barcelona",
+                  "event_date": "2026-12-12",
+                  "kickoff": "2026-12-12T17:30:00+00:00",
+                  "market": "FT_1X2",
+                  "outcome": "AWAY",
+                  "url": "https://www.zulubet.com/tips-12-12-2026.html",
+                  "fetched_at": "2026-12-12T00:18:50.995813+00:00",
+                  "competition": "Spain La Liga",
+                  "metric": 90.0,
+                  "metric_kind": "model_pct",
+                  "votes_for": 0,
+                  "votes_total": 0,
+                  "odds": 1.11,
+                  "event_id": "",
+                  "segment": "open",
+                  "status": "scheduled",
+                  "country": "Spain"
+                },
+                {
+                  "source": "betclan",
+                  "sport": "football",
+                  "home": "Malaga",
+                  "away": "Barcelona",
+                  "event_date": "2026-12-12",
+                  "kickoff": null,
+                  "market": "FT_1X2",
+                  "outcome": "AWAY",
+                  "url": "https://www.betclan.com/predictionsdetails/football/1570489/malaga-v-barcelona-prediction-h2h-tip-and-match-preview/",
+                  "fetched_at": "2026-12-12T00:18:56.853591+00:00",
+                  "competition": "Spain La Liga",
+                  "metric": 86.0,
+                  "metric_kind": "model_pct",
+                  "votes_for": 0,
+                  "votes_total": 0,
+                  "odds": null,
+                  "event_id": "",
+                  "segment": "open",
+                  "status": "scheduled",
+                  "country": "Spain"
+                },
+                {
+                  "source": "statarea",
+                  "sport": "football",
+                  "home": "Malaga",
+                  "away": "Barcelona",
+                  "event_date": "2026-12-12",
+                  "kickoff": null,
+                  "market": "FT_1X2",
+                  "outcome": "AWAY",
+                  "url": "https://www.statarea.com/olddevices/prediction/2026-12-12/",
+                  "fetched_at": "2026-12-12T00:18:52.351895+00:00",
+                  "competition": "Spain Laliga",
+                  "metric": 69.0,
+                  "metric_kind": "model_pct",
+                  "votes_for": 0,
+                  "votes_total": 0,
+                  "odds": null,
+                  "event_id": "",
+                  "segment": "open",
+                  "status": "scheduled",
+                  "country": "Spain"
+                },
+                {
+                  "source": "vitibet",
+                  "sport": "football",
+                  "home": "Malaga",
+                  "away": "Barcelona",
+                  "event_date": "2026-12-12",
+                  "kickoff": null,
+                  "market": "FT_1X2",
+                  "outcome": "AWAY",
+                  "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1570489&league_id=140",
+                  "fetched_at": "2026-12-12T00:18:51.832359+00:00",
+                  "competition": "Spain LaLiga",
+                  "metric": 88.0,
+                  "metric_kind": "model_pct",
+                  "votes_for": 0,
+                  "votes_total": 0,
+                  "odds": null,
+                  "event_id": "",
+                  "segment": "open",
+                  "status": "scheduled",
+                  "country": "Spain"
+                }
+              ],
+              "tier": "gold"
+            }
+          ]
+        },
         {
           "date": "2026-12-11",
           "picks": 7,
@@ -16341,7 +17206,7 @@
       "resource": "soccer/all/20261212",
       "checked_at": "2026-12-11T23:54:02.792164+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-12T02:54:02.792164+00:00"
     },
     {
@@ -16465,118 +17330,118 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/fra.1/20261206",
-      "checked_at": "2026-12-11T20:58:44.197184+00:00",
+      "checked_at": "2026-12-12T00:18:59.075092+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-11T23:58:44.197184+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-12T03:18:59.075092+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261206",
-      "checked_at": "2026-12-11T20:58:44.197184+00:00",
+      "checked_at": "2026-12-12T00:18:59.075092+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-11T23:58:44.197184+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-12T03:18:59.075092+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/eng.fa/20261206",
-      "checked_at": "2026-12-11T20:58:44.197184+00:00",
+      "checked_at": "2026-12-12T00:18:59.075092+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-11T23:58:44.197184+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-12T03:18:59.075092+00:00"
     },
     {
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/06-12-2026",
-      "checked_at": "2026-12-11T20:58:44.197184+00:00",
+      "checked_at": "2026-12-12T00:18:59.075092+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-11T23:58:44.197184+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-12T03:18:59.075092+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261205",
-      "checked_at": "2026-12-11T20:58:44.197184+00:00",
+      "checked_at": "2026-12-12T00:18:59.075092+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-11T23:58:44.197184+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-12T03:18:59.075092+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "basketball/euroleague/20261205",
-      "checked_at": "2026-12-11T20:58:44.197184+00:00",
+      "checked_at": "2026-12-12T00:18:59.075092+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-11T23:58:44.197184+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-12T03:18:59.075092+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "tennis/wta/20261205",
-      "checked_at": "2026-12-11T20:58:44.197184+00:00",
+      "checked_at": "2026-12-12T00:18:59.075092+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-11T23:58:44.197184+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-12T03:18:59.075092+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/fra.1/20261205",
-      "checked_at": "2026-12-11T20:58:44.197184+00:00",
+      "checked_at": "2026-12-12T00:18:59.075092+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-11T23:58:44.197184+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-12T03:18:59.075092+00:00"
     },
     {
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/05-12-2026",
-      "checked_at": "2026-12-11T20:58:44.197184+00:00",
+      "checked_at": "2026-12-12T00:18:59.075092+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-11T23:58:44.197184+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-12T03:18:59.075092+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "basketball/euroleague/20261204",
-      "checked_at": "2026-12-11T20:58:44.197184+00:00",
+      "checked_at": "2026-12-12T00:18:59.075092+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-11T23:58:44.197184+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-12T03:18:59.075092+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261204",
-      "checked_at": "2026-12-11T20:58:44.197184+00:00",
+      "checked_at": "2026-12-12T00:18:59.075092+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-11T23:58:44.197184+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-12T03:18:59.075092+00:00"
     },
     {
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/04-12-2026",
-      "checked_at": "2026-12-11T20:58:44.197184+00:00",
+      "checked_at": "2026-12-12T00:18:59.075092+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-11T23:58:44.197184+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-12T03:18:59.075092+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261203",
-      "checked_at": "2026-12-11T20:58:44.197184+00:00",
+      "checked_at": "2026-12-12T00:18:59.075092+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-11T23:58:44.197184+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-12T03:18:59.075092+00:00"
     },
     {
       "id": "espn",
@@ -16630,9 +17495,9 @@
       "id": "olbg",
       "name": "OLBG",
       "status": "partial",
-      "collected": 132,
-      "raw_rows": 192,
-      "message": "Sem mercados suportados nas linhas publicadas",
+      "collected": 130,
+      "raw_rows": 138,
+      "message": "Estrutura OLBG alterada: não foram encontradas linhas de tips",
       "pages": [
         {
           "id": "olbg",
@@ -16647,8 +17512,8 @@
           "id": "olbg",
           "url": "https://www.olbg.com/betting-tips/Basketball/4",
           "status": "ok",
-          "raw_rows": 32,
-          "collected": 10,
+          "raw_rows": 11,
+          "collected": 11,
           "missing_scores": 0,
           "message": "Recolha concluída"
         },
@@ -16665,23 +17530,22 @@
           "id": "olbg",
           "url": "https://www.olbg.com/betting-tips/Ice_Hockey/13",
           "status": "ok",
-          "raw_rows": 41,
-          "collected": 12,
+          "raw_rows": 12,
+          "collected": 9,
           "missing_scores": 0,
           "message": "Recolha concluída"
         },
         {
           "id": "olbg",
           "url": "https://www.olbg.com/betting-tips/Tennis/3",
-          "status": "partial",
-          "raw_rows": 4,
+          "status": "error",
+          "raw_rows": 0,
           "collected": 0,
-          "missing_scores": 0,
-          "message": "Sem mercados suportados nas linhas publicadas"
+          "message": "Estrutura OLBG alterada: não foram encontradas linhas de tips"
         }
       ],
-      "today": 0,
-      "eligible": 0
+      "today": 98,
+      "eligible": 1
     },
     {
       "id": "forebet",
@@ -16738,22 +17602,22 @@
     {
       "id": "protipster",
       "name": "ProTipster",
-      "status": "ok",
-      "collected": 0,
-      "raw_rows": 0,
-      "message": "Recolha concluída",
+      "status": "partial",
+      "collected": 4,
+      "raw_rows": 6,
+      "message": "4 tips sem Tip Score público; excluídas do consenso",
       "pages": [
         {
           "id": "protipster",
           "url": "https://www.protipster.com/betting-tips/today",
-          "status": "ok",
-          "raw_rows": 0,
-          "collected": 0,
-          "missing_scores": 0,
-          "message": "Recolha concluída"
+          "status": "partial",
+          "raw_rows": 6,
+          "collected": 4,
+          "missing_scores": 4,
+          "message": "4 tips sem Tip Score público; excluídas do consenso"
         }
       ],
-      "today": 0,
+      "today": 4,
       "eligible": 0
     },
     {
@@ -16780,28 +17644,28 @@
       "id": "zulubet",
       "name": "Zulubet",
       "status": "ok",
-      "collected": 54,
-      "raw_rows": 92,
+      "collected": 14,
+      "raw_rows": 24,
       "message": "Recolha concluída",
       "pages": [
         {
           "id": "zulubet",
-          "url": "https://www.zulubet.com/tips-11-12-2026.html",
+          "url": "https://www.zulubet.com/tips-12-12-2026.html",
           "status": "ok",
-          "raw_rows": 92,
-          "collected": 54,
+          "raw_rows": 24,
+          "collected": 14,
           "missing_scores": 0,
           "message": "Recolha concluída"
         }
       ],
-      "today": 54,
-      "eligible": 0
+      "today": 14,
+      "eligible": 6
     },
     {
       "id": "vitibet",
       "name": "Vitibet",
       "status": "ok",
-      "collected": 165,
+      "collected": 163,
       "raw_rows": 249,
       "message": "Recolha concluída",
       "pages": [
@@ -16810,34 +17674,34 @@
           "url": "https://www.vitibet.com/index.php?clanek=quicktips&sekce=fotbal&lang=en&design_version=old",
           "status": "ok",
           "raw_rows": 249,
-          "collected": 165,
+          "collected": 163,
           "missing_scores": 0,
           "message": "Recolha concluída"
         }
       ],
-      "today": 83,
-      "eligible": 24
+      "today": 163,
+      "eligible": 40
     },
     {
       "id": "statarea",
       "name": "Statarea",
       "status": "ok",
-      "collected": 9,
-      "raw_rows": 70,
+      "collected": 1382,
+      "raw_rows": 295,
       "message": "Recolha concluída",
       "pages": [
         {
           "id": "statarea",
-          "url": "https://www.statarea.com/olddevices/prediction/2026-12-11/",
+          "url": "https://www.statarea.com/olddevices/prediction/2026-12-12/",
           "status": "ok",
-          "raw_rows": 70,
-          "collected": 9,
+          "raw_rows": 295,
+          "collected": 1382,
           "missing_scores": 0,
           "message": "Recolha concluída"
         }
       ],
-      "today": 9,
-      "eligible": 5
+      "today": 1382,
+      "eligible": 613
     },
     {
       "id": "api_football",
@@ -16853,40 +17717,44 @@
       "id": "betclan",
       "name": "BetClan",
       "status": "partial",
-      "collected": 42,
-      "raw_rows": 1456,
+      "collected": 45,
+      "raw_rows": 1301,
       "details_requested": 24,
       "detail_limit": 24,
       "indexed_by_date": [
         {
           "date": "2026-12-12",
-          "fixtures": 695
+          "fixtures": 910
         },
         {
           "date": "2026-12-13",
-          "fixtures": 226
+          "fixtures": 327
+        },
+        {
+          "date": "2026-12-14",
+          "fixtures": 44
         }
       ],
       "indexed_by_sport_date": [
         {
           "date": "2026-12-12",
           "sport": "football",
-          "fixtures": 353
+          "fixtures": 444
         },
         {
           "date": "2026-12-12",
           "sport": "tennis",
-          "fixtures": 20
+          "fixtures": 58
         },
         {
           "date": "2026-12-12",
           "sport": "basketball",
-          "fixtures": 277
+          "fixtures": 376
         },
         {
           "date": "2026-12-12",
           "sport": "hockey",
-          "fixtures": 45
+          "fixtures": 32
         },
         {
           "date": "2026-12-12",
@@ -16896,7 +17764,7 @@
         {
           "date": "2026-12-13",
           "sport": "football",
-          "fixtures": 226
+          "fixtures": 260
         },
         {
           "date": "2026-12-13",
@@ -16906,80 +17774,125 @@
         {
           "date": "2026-12-13",
           "sport": "basketball",
-          "fixtures": 0
+          "fixtures": 51
         },
         {
           "date": "2026-12-13",
           "sport": "hockey",
-          "fixtures": 0
+          "fixtures": 16
         },
         {
           "date": "2026-12-13",
           "sport": "american_football",
           "fixtures": 0
+        },
+        {
+          "date": "2026-12-14",
+          "sport": "football",
+          "fixtures": 44
+        },
+        {
+          "date": "2026-12-14",
+          "sport": "tennis",
+          "fixtures": 0
+        },
+        {
+          "date": "2026-12-14",
+          "sport": "basketball",
+          "fixtures": 0
+        },
+        {
+          "date": "2026-12-14",
+          "sport": "hockey",
+          "fixtures": 0
+        },
+        {
+          "date": "2026-12-14",
+          "sport": "american_football",
+          "fixtures": 0
         }
       ],
-      "message": "1456 eventos indexados; 24 detalhes consultados para cruzar com outros feeds. Índice não equivale a previsões analisadas.",
+      "message": "1301 eventos indexados; 24 detalhes consultados para cruzar com outros feeds. Índice não equivale a previsões analisadas.",
       "pages": [
         {
           "url": "https://www.betclan.com/todays-football-predictions/",
           "status": "ok",
-          "indexed_fixtures": 150
+          "indexed_fixtures": 439
         },
         {
           "url": "https://www.betclan.com/todays-tennis-predictions/",
           "status": "ok",
-          "indexed_fixtures": 145
+          "indexed_fixtures": 59
         },
         {
           "url": "https://www.betclan.com/todays-basketball-predictions/",
           "status": "ok",
-          "indexed_fixtures": 163
+          "indexed_fixtures": 382
         },
         {
           "url": "https://www.betclan.com/todays-ice-hockey-predictions/",
           "status": "ok",
-          "indexed_fixtures": 76
+          "indexed_fixtures": 45
         },
         {
           "url": "https://www.betclan.com/todays-american-football-predictions/",
           "status": "ok",
-          "indexed_fixtures": 1
+          "indexed_fixtures": 5
         },
         {
           "url": "https://www.betclan.com/day-after-tomorrows-football-predictions/",
           "status": "ok",
-          "indexed_fixtures": 226
+          "indexed_fixtures": 44
         },
         {
           "url": "https://www.betclan.com/tomorrows-american-football-predictions/",
           "status": "ok",
-          "indexed_fixtures": 5
+          "indexed_fixtures": 13
         },
         {
           "url": "https://www.betclan.com/tomorrows-basketball-predictions/",
           "status": "ok",
-          "indexed_fixtures": 277
+          "indexed_fixtures": 51
         },
         {
           "url": "https://www.betclan.com/tomorrows-football-predictions/",
           "status": "ok",
-          "indexed_fixtures": 348
+          "indexed_fixtures": 247
         },
         {
           "url": "https://www.betclan.com/tomorrows-ice-hockey-predictions/",
           "status": "ok",
-          "indexed_fixtures": 45
+          "indexed_fixtures": 16
         },
         {
           "url": "https://www.betclan.com/tomorrows-tennis-predictions/",
           "status": "ok",
-          "indexed_fixtures": 20
+          "indexed_fixtures": 0
         },
         {
-          "url": "https://www.betclan.com/icehockey/predictionsdetails/205996570/NY-Islanders-vs-CAR-Hurricanes-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/predictionsdetails/football/1570489/malaga-v-barcelona-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
+        },
+        {
+          "url": "https://www.betclan.com/predictionsdetails/football/1654202/oriente-petrolero-v-real-oruro-prediction-h2h-tip-and-match-preview/",
           "status": "partial",
           "collected": 0
+        },
+        {
+          "url": "https://www.betclan.com/predictionsdetails/football/1601174/penang-v-johor-darul-takzim-fc-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
+        },
+        {
+          "url": "https://www.betclan.com/predictionsdetails/football/1591428/kastamonuspor-v-g%C3%BCzide-gebzespor-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
+        },
+        {
+          "url": "https://www.betclan.com/predictionsdetails/football/1622676/al-salmiyah-v-al-qadsia-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
         },
         {
           "url": "https://www.betclan.com/predictionsdetails/football/1557514/liverpool-v-leeds-prediction-h2h-tip-and-match-preview/",
@@ -17002,11 +17915,6 @@
           "collected": 2
         },
         {
-          "url": "https://www.betclan.com/basketball/predictionsdetails/205969990/SA-Spurs-vs-BOS-Celtics-prediction-h2h-tip-and-match-preview/",
-          "status": "partial",
-          "collected": 0
-        },
-        {
           "url": "https://www.betclan.com/predictionsdetails/football/1563330/qpr-v-watford-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
@@ -17018,6 +17926,11 @@
         },
         {
           "url": "https://www.betclan.com/predictionsdetails/football/1556182/cerezo-osaka-v-machida-zelvia-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
+        },
+        {
+          "url": "https://www.betclan.com/predictionsdetails/football/1563910/tranmere-v-york-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
         },
@@ -17042,17 +17955,12 @@
           "collected": 2
         },
         {
-          "url": "https://www.betclan.com/predictionsdetails/football/1563910/tranmere-v-york-prediction-h2h-tip-and-match-preview/",
-          "status": "ok",
-          "collected": 2
-        },
-        {
           "url": "https://www.betclan.com/predictionsdetails/football/1563323/blackburn-v-derby-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
         },
         {
-          "url": "https://www.betclan.com/predictionsdetails/football/1570489/malaga-v-barcelona-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/predictionsdetails/football/1593717/central-coast-mariners-v-brisbane-roar-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
         },
@@ -17072,7 +17980,7 @@
           "collected": 2
         },
         {
-          "url": "https://www.betclan.com/predictionsdetails/football/1593717/central-coast-mariners-v-brisbane-roar-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/predictionsdetails/football/1556188/shimizu-s-pulse-v-vissel-kobe-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
         },
@@ -17080,32 +17988,17 @@
           "url": "https://www.betclan.com/basketball/predictionsdetails/205753182/Anyang-Red-Boosters-vs-Goyang-Sky-Gunners-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 1
-        },
-        {
-          "url": "https://www.betclan.com/basketball/predictionsdetails/205753165/Changwon-Sakers-vs-Mobis-Phoebus-prediction-h2h-tip-and-match-preview/",
-          "status": "ok",
-          "collected": 1
-        },
-        {
-          "url": "https://www.betclan.com/predictionsdetails/football/1556188/shimizu-s-pulse-v-vissel-kobe-prediction-h2h-tip-and-match-preview/",
-          "status": "ok",
-          "collected": 2
-        },
-        {
-          "url": "https://www.betclan.com/predictionsdetails/football/1593718/melbourne-victory-v-newcastle-jets-prediction-h2h-tip-and-match-preview/",
-          "status": "ok",
-          "collected": 2
         }
       ],
-      "today": 0,
-      "eligible": 0
+      "today": 45,
+      "eligible": 16
     }
   ],
   "request_id": "",
-  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/48901496719",
+  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/48904713932",
   "status": "partial",
   "pipeline_health": {
-    "checked_at": "2026-12-11T23:54:02.792164+00:00",
+    "checked_at": "2026-12-12T00:18:59.075092+00:00",
     "schedule": "13,43 * * * *",
     "timezone": "UTC",
     "workflow_state": "active",
