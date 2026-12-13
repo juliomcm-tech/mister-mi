@@ -28635,10 +28635,19 @@
       "date": "2026-12-13",
       "first_seen": "2026-12-13T14:11:57.900143+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-13T18:22:14.675011+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        2,
+        2
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/nor.1/scoreboard?dates=20261213",
+        "source_event_id": "401843509",
+        "verified_at": "2026-12-13T18:22:14.675011+00:00"
+      }
     },
     {
       "id": "bc1daf8b8459bef3",
@@ -29056,6 +29065,20 @@
   ],
   "result_sources": [
     {
+      "id": "openligadb",
+      "name": "OpenLigaDB",
+      "resource": "bl1/2026",
+      "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+      "checked_at": "2026-12-13T18:22:14.675011+00:00",
+      "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
+      "license": "ODbL-1.0",
+      "license_url": "https://www.openligadb.de/en/license",
+      "collected": 0,
+      "status": "ok",
+      "message": "Resultados regulamentares verificados",
+      "next_check_at": "2026-12-14T00:22:14.675011+00:00"
+    },
+    {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/ita.1/20261213",
@@ -29081,6 +29104,15 @@
       "collected": 0,
       "status": "cached",
       "next_check_at": "2026-12-13T20:32:18.373439+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/nor.1/20261213",
+      "checked_at": "2026-12-13T18:22:14.675011+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-12-13T21:22:14.675011+00:00"
     },
     {
       "id": "zulubet_results",
@@ -29160,7 +29192,7 @@
       "resource": "basketball/euroleague/20261210",
       "checked_at": "2026-12-13T17:57:16.795184+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-13T20:57:16.795184+00:00"
     },
     {
@@ -29194,19 +29226,19 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261208",
-      "checked_at": "2026-12-13T15:02:13.365064+00:00",
+      "checked_at": "2026-12-13T18:22:14.675011+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-13T18:02:13.365064+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-13T21:22:14.675011+00:00"
     },
     {
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/08-12-2026",
-      "checked_at": "2026-12-13T15:02:13.365064+00:00",
+      "checked_at": "2026-12-13T18:22:14.675011+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-13T18:02:13.365064+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-13T21:22:14.675011+00:00"
     },
     {
       "id": "espn",
@@ -29330,7 +29362,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-13T17:57:16.795184+00:00",
+    "generated_at": "2026-12-13T18:22:14.675011+00:00",
     "window_from": "2026-12-13",
     "window_through": "2026-12-15",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
