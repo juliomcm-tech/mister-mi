@@ -28013,34 +28013,94 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "dfc7ef33c5a4dae6",
+      "sport": "football",
+      "home": "Lokomotiv G. Oryahovitsa",
+      "away": "Botev Plovdiv",
+      "match": "Lokomotiv G. Oryahovitsa vs Botev Plovdiv",
+      "competition": "Bulgaria Cup",
+      "kickoff": "2026-12-13T16:00:00+00:00",
+      "market": "FT_1X2",
+      "country": "Bulgaria",
+      "odds": 1.35,
+      "odds_source": "zulubet",
+      "odds_observed_at": "2026-12-13T07:56:18.590735+00:00",
+      "outcome": "AWAY",
+      "selection": "Botev Plovdiv vence",
+      "score": 70.9,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Lokomotiv G. Oryahovitsa",
+          "away": "Botev Plovdiv",
+          "event_date": "2026-12-13",
+          "kickoff": "2026-12-13T16:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.zulubet.com/tips-13-12-2026.html",
+          "fetched_at": "2026-12-13T07:56:18.590735+00:00",
+          "competition": "Bulgaria Cup",
+          "metric": 78.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.35,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Bulgaria"
+        },
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Lokomotiv G. Oryahovitsa",
+          "away": "Botev Plovdiv",
+          "event_date": "2026-12-13",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.betclan.com/predictionsdetails/football/1648215/lokomotiv-g.-oryahovitsa-v-botev-plovdiv-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-13T07:56:24.023864+00:00",
+          "competition": "Bulgaria Cup",
+          "metric": 71.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Bulgaria"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-13",
+      "first_seen": "2026-12-13T07:56:25.809506+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
     {
       "id": "espn",
       "name": "ESPN",
-      "resource": "soccer/all/20261213",
-      "checked_at": "2026-12-13T07:21:06.012542+00:00",
-      "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-13T10:21:06.012542+00:00"
-    },
-    {
-      "id": "espn",
-      "name": "ESPN",
-      "resource": "soccer/sui.1/20261213",
-      "checked_at": "2026-12-13T07:31:31.067909+00:00",
-      "collected": 0,
-      "status": "ok",
-      "next_check_at": "2026-12-13T10:31:31.067909+00:00"
-    },
-    {
-      "id": "espn",
-      "name": "ESPN",
       "resource": "basketball/euroleague/20261212",
       "checked_at": "2026-12-13T07:31:31.067909+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-13T10:31:31.067909+00:00"
     },
     {
@@ -28053,21 +28113,12 @@
       "next_check_at": "2026-12-13T09:05:59.319793+00:00"
     },
     {
-      "id": "espn",
-      "name": "ESPN",
-      "resource": "soccer/sui.1/20261212",
-      "checked_at": "2026-12-13T05:15:41.344347+00:00",
-      "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-13T08:15:41.344347+00:00"
-    },
-    {
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/12-12-2026",
       "checked_at": "2026-12-13T07:31:31.067909+00:00",
       "collected": 2,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-13T10:31:31.067909+00:00"
     },
     {
@@ -28085,7 +28136,7 @@
       "resource": "basketball/euroleague/20261211",
       "checked_at": "2026-12-13T07:31:31.067909+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-13T10:31:31.067909+00:00"
     },
     {
@@ -28094,7 +28145,7 @@
       "resource": "soccer/uefa.europa.conf/20261210",
       "checked_at": "2026-12-13T07:31:31.067909+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-13T10:31:31.067909+00:00"
     },
     {
@@ -28110,10 +28161,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "basketball/euroleague/20261210",
-      "checked_at": "2026-12-13T04:50:53.898718+00:00",
+      "checked_at": "2026-12-13T07:56:25.809506+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-13T07:50:53.898718+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-13T10:56:25.809506+00:00"
     },
     {
       "id": "espn",
@@ -28281,8 +28332,8 @@
   "fixture_catalog": {
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
-    "status": "ok",
-    "generated_at": "2026-12-13T07:31:31.067909+00:00",
+    "status": "cached",
+    "generated_at": "2026-12-13T07:56:25.809506+00:00",
     "window_from": "2026-12-13",
     "window_through": "2026-12-15",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -28303,7 +28354,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "ok",
+        "status": "cached",
         "next_check_at": "2026-12-13T13:31:31.067909+00:00",
         "cache_from": "2026-12-13",
         "cache_through": "2026-12-20",
@@ -28562,7 +28613,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "ok",
+        "status": "cached",
         "next_check_at": "2026-12-13T13:31:31.067909+00:00",
         "cache_from": "2026-12-13",
         "cache_through": "2026-12-20",
@@ -28833,7 +28884,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-13T07:31:31.067909+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -28856,7 +28907,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-13T07:31:31.067909+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -28879,7 +28930,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-13T07:31:31.067909+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -28902,7 +28953,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-13T07:31:31.067909+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -28925,7 +28976,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-13T07:31:31.067909+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -28948,7 +28999,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-13T07:31:31.067909+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       }
     ],
     "counts_by_date": [
@@ -28983,17 +29034,9 @@
     "status": "error",
     "reason": "provider_challenge",
     "http_status": 403,
-    "response_type": "html",
     "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
-    "catalogue": {
-      "endpoint": "/api/sports",
-      "status": "error",
-      "reason": "provider_challenge",
-      "http_status": 403,
-      "response_type": "html",
-      "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação."
-    },
-    "searches": [],
-    "next_check_at": "2026-12-13T13:31:31.067909+00:00"
+    "response_type": "html",
+    "next_check_at": "2026-12-13T13:31:31.067909+00:00",
+    "deferred": true
   }
 }
