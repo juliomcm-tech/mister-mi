@@ -27592,10 +27592,19 @@
       "date": "2026-12-13",
       "first_seen": "2026-12-13T00:15:23.702325+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-13T08:21:28.866617+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        1,
+        3
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/jpn.1/scoreboard?dates=20261213",
+        "source_event_id": "401877504",
+        "verified_at": "2026-12-13T08:21:28.866617+00:00"
+      }
     },
     {
       "id": "634497ee25ff2636",
@@ -28091,9 +28100,114 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "95f6c0a1e444f4bc",
+      "sport": "football",
+      "home": "Adana 01 FK",
+      "away": "İskenderunspor",
+      "match": "Adana 01 FK vs İskenderunspor",
+      "competition": "Turkey 2. Lig",
+      "kickoff": "2026-12-13T10:00:00+00:00",
+      "market": "FT_1X2",
+      "country": "Turkey",
+      "odds": 1.04,
+      "odds_source": "zulubet",
+      "odds_observed_at": "2026-12-13T08:21:20.661489+00:00",
+      "outcome": "HOME",
+      "selection": "Adana 01 FK vence",
+      "score": 71.6,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Adana 01 FK",
+          "away": "İskenderunspor",
+          "event_date": "2026-12-13",
+          "kickoff": "2026-12-13T10:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.zulubet.com/tips-13-12-2026.html",
+          "fetched_at": "2026-12-13T08:21:20.661489+00:00",
+          "competition": "Turkey 2. Lig",
+          "metric": 75.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.04,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Turkey"
+        },
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Adana 01 FK",
+          "away": "İskenderunspor",
+          "event_date": "2026-12-13",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.betclan.com/predictionsdetails/football/1591713/adana-01-fk-v-%C4%B0skenderunspor-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-13T08:21:26.745454+00:00",
+          "competition": "Türkiye 2. Lig",
+          "metric": 85.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-13",
+      "first_seen": "2026-12-13T08:21:28.866617+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/jpn.1/20261213",
+      "checked_at": "2026-12-13T08:21:28.866617+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-12-13T11:21:28.866617+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/all/20261213",
+      "checked_at": "2026-12-13T08:21:28.866617+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-12-13T11:21:28.866617+00:00"
+    },
+    {
+      "id": "zulubet_results",
+      "name": "Zulubet (resultados)",
+      "resource": "zulubet/13-12-2026",
+      "checked_at": "2026-12-13T08:21:28.866617+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-12-13T11:21:28.866617+00:00"
+    },
     {
       "id": "espn",
       "name": "ESPN",
@@ -28163,7 +28277,7 @@
       "resource": "basketball/euroleague/20261210",
       "checked_at": "2026-12-13T07:56:25.809506+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-13T10:56:25.809506+00:00"
     },
     {
@@ -28197,19 +28311,19 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261208",
-      "checked_at": "2026-12-13T05:15:41.344347+00:00",
+      "checked_at": "2026-12-13T08:21:28.866617+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-13T08:15:41.344347+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-13T11:21:28.866617+00:00"
     },
     {
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/08-12-2026",
-      "checked_at": "2026-12-13T05:15:41.344347+00:00",
+      "checked_at": "2026-12-13T08:21:28.866617+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-13T08:15:41.344347+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-13T11:21:28.866617+00:00"
     },
     {
       "id": "espn",
@@ -28333,7 +28447,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-13T07:56:25.809506+00:00",
+    "generated_at": "2026-12-13T08:21:28.866617+00:00",
     "window_from": "2026-12-13",
     "window_through": "2026-12-15",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
