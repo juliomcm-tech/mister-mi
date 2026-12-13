@@ -27679,10 +27679,19 @@
       "date": "2026-12-13",
       "first_seen": "2026-12-13T00:15:23.702325+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "loss",
+      "settled_at": "2026-12-13T15:26:57.908262+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        2,
+        2
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261213",
+        "source_event_id": "401882776",
+        "verified_at": "2026-12-13T15:26:57.908262+00:00"
+      }
     },
     {
       "id": "efb1eb57d2c1b6d4",
@@ -28699,9 +28708,118 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "90bf2f743448092b",
+      "sport": "football",
+      "home": "AEK Athens FC",
+      "away": "Volos NFC",
+      "match": "AEK Athens FC vs Volos NFC",
+      "competition": "Greece Super League 1",
+      "kickoff": "2026-12-13T17:00:00+00:00",
+      "market": "FT_1X2",
+      "country": "Greece",
+      "odds": 1.11,
+      "odds_source": "zulubet",
+      "odds_observed_at": "2026-12-13T15:26:51.487349+00:00",
+      "outcome": "HOME",
+      "selection": "AEK Athens FC vence",
+      "score": 83.6,
+      "tier": "gold",
+      "source_count": 3,
+      "sources": [
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "AEK Athens FC",
+          "away": "Volos NFC",
+          "event_date": "2026-12-13",
+          "kickoff": "2026-12-13T17:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.zulubet.com/tips-13-12-2026.html",
+          "fetched_at": "2026-12-13T15:26:51.487349+00:00",
+          "competition": "Greece Super League 1",
+          "metric": 72.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.11,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Greece"
+        },
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "AEK Athens FC",
+          "away": "Volos NFC",
+          "event_date": "2026-12-13",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.betclan.com/predictionsdetails/football/1593380/aek-athens-fc-v-volos-nfc-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-13T15:26:56.235027+00:00",
+          "competition": "Greece Super League 1",
+          "metric": 85.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Greece"
+        },
+        {
+          "source": "vitibet",
+          "sport": "football",
+          "home": "AEK Athens FC",
+          "away": "Volos NFC",
+          "event_date": "2026-12-13",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1593380&league_id=197",
+          "fetched_at": "2026-12-13T15:26:52.771707+00:00",
+          "competition": "Greece Super League 1",
+          "metric": 83.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Greece"
+        }
+      ],
+      "reason": "3 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-13",
+      "first_seen": "2026-12-13T15:26:57.908262+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/esp.1/20261213",
+      "checked_at": "2026-12-13T15:26:57.908262+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-12-13T18:26:57.908262+00:00"
+    },
     {
       "id": "espn",
       "name": "ESPN",
@@ -28825,7 +28943,7 @@
       "resource": "soccer/all/20261208",
       "checked_at": "2026-12-13T15:02:13.365064+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-13T18:02:13.365064+00:00"
     },
     {
@@ -28834,7 +28952,7 @@
       "resource": "zulubet/08-12-2026",
       "checked_at": "2026-12-13T15:02:13.365064+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-13T18:02:13.365064+00:00"
     },
     {
@@ -28959,7 +29077,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-13T15:02:13.365064+00:00",
+    "generated_at": "2026-12-13T15:26:57.908262+00:00",
     "window_from": "2026-12-13",
     "window_through": "2026-12-15",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
