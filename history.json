@@ -31427,37 +31427,10 @@
     {
       "id": "espn",
       "name": "ESPN",
-      "resource": "soccer/por.1/20261215",
-      "checked_at": "2026-12-15T08:47:45.810216+00:00",
-      "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-15T11:47:45.810216+00:00"
-    },
-    {
-      "id": "espn",
-      "name": "ESPN",
-      "resource": "soccer/all/20261215",
-      "checked_at": "2026-12-15T09:38:00.711150+00:00",
-      "collected": 0,
-      "status": "ok",
-      "next_check_at": "2026-12-15T12:38:00.711150+00:00"
-    },
-    {
-      "id": "espn",
-      "name": "ESPN",
-      "resource": "soccer/por.1/20261214",
-      "checked_at": "2026-12-15T08:47:45.810216+00:00",
-      "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-15T11:47:45.810216+00:00"
-    },
-    {
-      "id": "espn",
-      "name": "ESPN",
       "resource": "soccer/all/20261214",
       "checked_at": "2026-12-15T09:38:00.711150+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-15T12:38:00.711150+00:00"
     },
     {
@@ -31466,7 +31439,7 @@
       "resource": "zulubet/14-12-2026",
       "checked_at": "2026-12-15T09:38:00.711150+00:00",
       "collected": 1,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-15T12:38:00.711150+00:00"
     },
     {
@@ -31565,7 +31538,7 @@
       "resource": "basketball/euroleague/20261210",
       "checked_at": "2026-12-15T09:38:00.711150+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-15T12:38:00.711150+00:00"
     },
     {
@@ -31599,19 +31572,19 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261208",
-      "checked_at": "2026-12-15T06:42:09.088389+00:00",
+      "checked_at": "2026-12-15T10:02:45.094726+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-15T09:42:09.088389+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-15T13:02:45.094726+00:00"
     },
     {
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/08-12-2026",
-      "checked_at": "2026-12-15T06:42:09.088389+00:00",
+      "checked_at": "2026-12-15T10:02:45.094726+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-15T09:42:09.088389+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-15T13:02:45.094726+00:00"
     },
     {
       "id": "espn",
@@ -31689,8 +31662,8 @@
   "fixture_catalog": {
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
-    "status": "ok",
-    "generated_at": "2026-12-15T09:38:00.711150+00:00",
+    "status": "cached",
+    "generated_at": "2026-12-15T10:02:45.094726+00:00",
     "window_from": "2026-12-15",
     "window_through": "2026-12-17",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -31711,7 +31684,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "ok",
+        "status": "cached",
         "next_check_at": "2026-12-15T15:38:00.711150+00:00",
         "cache_from": "2026-12-15",
         "cache_through": "2026-12-22",
@@ -31910,7 +31883,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "ok",
+        "status": "cached",
         "next_check_at": "2026-12-15T15:38:00.711150+00:00",
         "cache_from": "2026-12-15",
         "cache_through": "2026-12-22",
@@ -32132,17 +32105,9 @@
     "status": "error",
     "reason": "provider_challenge",
     "http_status": 403,
-    "response_type": "html",
     "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
-    "catalogue": {
-      "endpoint": "/api/sports",
-      "status": "error",
-      "reason": "provider_challenge",
-      "http_status": 403,
-      "response_type": "html",
-      "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação."
-    },
-    "searches": [],
-    "next_check_at": "2026-12-15T15:38:00.711150+00:00"
+    "response_type": "html",
+    "next_check_at": "2026-12-15T15:38:00.711150+00:00",
+    "deferred": true
   }
 }
