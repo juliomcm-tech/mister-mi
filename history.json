@@ -32496,10 +32496,19 @@
       "date": "2026-12-16",
       "first_seen": "2026-12-16T00:13:54.608083+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-16T18:36:31.414447+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        2,
+        4
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261216",
+        "source_event_id": "401900852",
+        "verified_at": "2026-12-16T18:36:31.414447+00:00"
+      }
     },
     {
       "id": "d3900d5cb5a40478",
@@ -33598,6 +33607,84 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "79abf8da06e4135c",
+      "sport": "basketball",
+      "home": "Panathinaikos",
+      "away": "Crvena Zvezda",
+      "match": "Panathinaikos vs Crvena Zvezda",
+      "competition": "Euroleague",
+      "kickoff": "2026-12-16T19:15:00+00:00",
+      "market": "MATCH_WINNER",
+      "country": "Desconhecido",
+      "odds": 1.22,
+      "odds_source": "olbg",
+      "odds_observed_at": "2026-12-16T18:36:22.035849+00:00",
+      "outcome": "HOME",
+      "selection": "Panathinaikos vence",
+      "score": 74.0,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "betclan",
+          "sport": "basketball",
+          "home": "Panathinaikos",
+          "away": "Crvena Zvezda",
+          "event_date": "2026-12-16",
+          "kickoff": "2026-12-16T19:15:00+00:00",
+          "market": "MATCH_WINNER",
+          "outcome": "HOME",
+          "url": "https://www.betclan.com/basketball/predictionsdetails/205968508/Panathinaikos-vs-Crvena-Zvezda-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-16T18:36:28.153826+00:00",
+          "competition": "Euroleague",
+          "metric": 82.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        },
+        {
+          "source": "olbg",
+          "sport": "basketball",
+          "home": "Panathinaikos",
+          "away": "Crvena Zvezda",
+          "event_date": "2026-12-16",
+          "kickoff": "2026-12-16T19:15:00+00:00",
+          "market": "MATCH_WINNER",
+          "outcome": "HOME",
+          "url": "https://www.olbg.com/betting-tips/Basketball/European/Euroleague/Panathinaikos_vs_Crvena_Zvezda/4?event_id=539667",
+          "fetched_at": "2026-12-16T18:36:22.035849+00:00",
+          "competition": "Euroleague",
+          "metric": 75.0,
+          "metric_kind": "vote_pct",
+          "votes_for": 12,
+          "votes_total": 16,
+          "odds": 1.22,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-16",
+      "first_seen": "2026-12-16T18:36:31.414447+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
@@ -33625,7 +33712,7 @@
       "resource": "soccer/ita.coppa_italia/20261216",
       "checked_at": "2026-12-16T18:11:40.993288+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-16T21:11:40.993288+00:00"
     },
     {
@@ -33636,6 +33723,24 @@
       "collected": 0,
       "status": "cached",
       "next_check_at": "2026-12-16T20:46:31.831700+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/ksa.1/20261216",
+      "checked_at": "2026-12-16T18:36:31.414447+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-12-16T21:36:31.414447+00:00"
+    },
+    {
+      "id": "zulubet_results",
+      "name": "Zulubet (resultados)",
+      "resource": "zulubet/16-12-2026",
+      "checked_at": "2026-12-16T18:36:31.414447+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-12-16T21:36:31.414447+00:00"
     },
     {
       "id": "espn",
@@ -33661,7 +33766,7 @@
       "resource": "soccer/ita.coppa_italia/20261215",
       "checked_at": "2026-12-16T18:11:40.993288+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-16T21:11:40.993288+00:00"
     },
     {
@@ -33677,19 +33782,19 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261214",
-      "checked_at": "2026-12-16T15:16:25.553827+00:00",
+      "checked_at": "2026-12-16T18:36:31.414447+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-16T18:16:25.553827+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-16T21:36:31.414447+00:00"
     },
     {
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/14-12-2026",
-      "checked_at": "2026-12-16T15:16:25.553827+00:00",
+      "checked_at": "2026-12-16T18:36:31.414447+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-16T18:16:25.553827+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-16T21:36:31.414447+00:00"
     },
     {
       "id": "espn",
@@ -33724,7 +33829,7 @@
       "resource": "basketball/euroleague/20261212",
       "checked_at": "2026-12-16T18:11:40.993288+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-16T21:11:40.993288+00:00"
     },
     {
@@ -33742,7 +33847,7 @@
       "resource": "zulubet/12-12-2026",
       "checked_at": "2026-12-16T18:11:40.993288+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-16T21:11:40.993288+00:00"
     },
     {
@@ -33760,7 +33865,7 @@
       "resource": "basketball/euroleague/20261211",
       "checked_at": "2026-12-16T18:11:40.993288+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-16T21:11:40.993288+00:00"
     },
     {
@@ -33769,7 +33874,7 @@
       "resource": "soccer/uefa.europa.conf/20261210",
       "checked_at": "2026-12-16T18:11:40.993288+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-16T21:11:40.993288+00:00"
     },
     {
@@ -33785,10 +33890,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "basketball/euroleague/20261210",
-      "checked_at": "2026-12-16T15:16:25.553827+00:00",
+      "checked_at": "2026-12-16T18:36:31.414447+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-16T18:16:25.553827+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-16T21:36:31.414447+00:00"
     },
     {
       "id": "espn",
@@ -33840,7 +33945,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-16T18:11:40.993288+00:00",
+    "generated_at": "2026-12-16T18:36:31.414447+00:00",
     "window_from": "2026-12-16",
     "window_through": "2026-12-18",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
