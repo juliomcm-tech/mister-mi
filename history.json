@@ -34899,6 +34899,84 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "2c9c78e3e426f713",
+      "sport": "football",
+      "home": "FC Midtjylland",
+      "away": "HNK Hajduk Split",
+      "match": "FC Midtjylland vs HNK Hajduk Split",
+      "competition": "World UEFA Europa Conference League",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "FT_1X2",
+      "country": "Desconhecido",
+      "odds": 1.45,
+      "odds_source": "zulubet",
+      "odds_observed_at": "2026-12-17T12:34:55.725468+00:00",
+      "outcome": "HOME",
+      "selection": "FC Midtjylland vence",
+      "score": 71.0,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "FC Midtjylland",
+          "away": "HNK Hajduk Split",
+          "event_date": "2026-12-17",
+          "kickoff": "2026-12-17T20:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.zulubet.com/tips-17-12-2026.html",
+          "fetched_at": "2026-12-17T12:34:55.725468+00:00",
+          "competition": "World UEFA Europa Conference League",
+          "metric": 77.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.45,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        },
+        {
+          "source": "vitibet",
+          "sport": "football",
+          "home": "FC Midtjylland",
+          "away": "HNK Hajduk Split",
+          "event_date": "2026-12-17",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1636450&league_id=848",
+          "fetched_at": "2026-12-17T12:34:56.506485+00:00",
+          "competition": "Conference League Conference League",
+          "metric": 73.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-17",
+      "first_seen": "2026-12-17T12:35:01.172748+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
@@ -34906,19 +34984,19 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/esp.copa_del_rey/20261217",
-      "checked_at": "2026-12-17T09:27:59.169172+00:00",
+      "checked_at": "2026-12-17T12:35:01.172748+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-17T12:27:59.169172+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-17T15:35:01.172748+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261217",
-      "checked_at": "2026-12-17T09:27:59.169172+00:00",
+      "checked_at": "2026-12-17T12:35:01.172748+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-17T12:27:59.169172+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-17T15:35:01.172748+00:00"
     },
     {
       "id": "espn",
@@ -35032,10 +35110,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/ita.1/20261213",
-      "checked_at": "2026-12-17T09:27:59.169172+00:00",
+      "checked_at": "2026-12-17T12:35:01.172748+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-17T12:27:59.169172+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-17T15:35:01.172748+00:00"
     },
     {
       "id": "espn",
@@ -35043,7 +35121,7 @@
       "resource": "soccer/all/20261213",
       "checked_at": "2026-12-17T12:09:55.822273+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-17T15:09:55.822273+00:00"
     },
     {
@@ -35052,7 +35130,7 @@
       "resource": "zulubet/13-12-2026",
       "checked_at": "2026-12-17T12:09:55.822273+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-17T15:09:55.822273+00:00"
     },
     {
@@ -35070,7 +35148,7 @@
       "resource": "soccer/all/20261212",
       "checked_at": "2026-12-17T12:09:55.822273+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-17T15:09:55.822273+00:00"
     },
     {
@@ -35086,10 +35164,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "tennis/atp/20261211",
-      "checked_at": "2026-12-17T09:27:59.169172+00:00",
+      "checked_at": "2026-12-17T12:35:01.172748+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-17T12:27:59.169172+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-17T15:35:01.172748+00:00"
     },
     {
       "id": "espn",
@@ -35131,10 +35209,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "tennis/atp/20261210",
-      "checked_at": "2026-12-17T09:27:59.169172+00:00",
+      "checked_at": "2026-12-17T12:35:01.172748+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-17T12:27:59.169172+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-17T15:35:01.172748+00:00"
     },
     {
       "id": "zulubet_results",
@@ -35177,7 +35255,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-17T12:09:55.822273+00:00",
+    "generated_at": "2026-12-17T12:35:01.172748+00:00",
     "window_from": "2026-12-17",
     "window_through": "2026-12-19",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
