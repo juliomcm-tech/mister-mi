@@ -35665,10 +35665,19 @@
       "date": "2026-12-18",
       "first_seen": "2026-12-18T00:17:42.113793+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "loss",
+      "settled_at": "2026-12-18T21:56:46.966802+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        2,
+        0
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261218",
+        "source_event_id": "401884700",
+        "verified_at": "2026-12-18T21:56:46.966802+00:00"
+      }
     },
     {
       "id": "71b95732b6bd4292",
@@ -36440,10 +36449,19 @@
       "date": "2026-12-18",
       "first_seen": "2026-12-18T00:42:24.906131+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-18T21:56:46.966802+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        2,
+        0
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261218",
+        "source_event_id": "401884700",
+        "verified_at": "2026-12-18T21:56:46.966802+00:00"
+      }
     },
     {
       "id": "bfb8a2c33a6445f0",
@@ -37246,6 +37264,15 @@
     {
       "id": "espn",
       "name": "ESPN",
+      "resource": "soccer/ger.1/20261219",
+      "checked_at": "2026-12-18T21:56:46.966802+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-12-19T00:56:46.966802+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
       "resource": "soccer/all/20261219",
       "checked_at": "2026-12-18T20:31:49.844525+00:00",
       "collected": 0,
@@ -37258,8 +37285,17 @@
       "resource": "soccer/uefa.champions/20261219",
       "checked_at": "2026-12-18T21:31:22.234466+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-19T00:31:22.234466+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/ger.1/20261218",
+      "checked_at": "2026-12-18T21:56:46.966802+00:00",
+      "collected": 2,
+      "status": "ok",
+      "next_check_at": "2026-12-19T00:56:46.966802+00:00"
     },
     {
       "id": "espn",
@@ -37276,7 +37312,7 @@
       "resource": "soccer/uefa.champions/20261218",
       "checked_at": "2026-12-18T21:31:22.234466+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-19T00:31:22.234466+00:00"
     },
     {
@@ -37346,10 +37382,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/ita.coppa_italia/20261216",
-      "checked_at": "2026-12-18T18:51:47.631409+00:00",
+      "checked_at": "2026-12-18T21:56:46.966802+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-18T21:51:47.631409+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-19T00:56:46.966802+00:00"
     },
     {
       "id": "espn",
@@ -37357,7 +37393,7 @@
       "resource": "basketball/euroleague/20261216",
       "checked_at": "2026-12-18T21:31:22.234466+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-19T00:31:22.234466+00:00"
     },
     {
@@ -37382,10 +37418,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/ita.coppa_italia/20261215",
-      "checked_at": "2026-12-18T18:51:47.631409+00:00",
+      "checked_at": "2026-12-18T21:56:46.966802+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-18T21:51:47.631409+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-19T00:56:46.966802+00:00"
     },
     {
       "id": "espn",
@@ -37393,7 +37429,7 @@
       "resource": "basketball/euroleague/20261215",
       "checked_at": "2026-12-18T21:31:22.234466+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-19T00:31:22.234466+00:00"
     },
     {
@@ -37445,10 +37481,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "basketball/euroleague/20261212",
-      "checked_at": "2026-12-18T18:51:47.631409+00:00",
+      "checked_at": "2026-12-18T21:56:46.966802+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-18T21:51:47.631409+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-19T00:56:46.966802+00:00"
     },
     {
       "id": "espn",
@@ -37463,10 +37499,10 @@
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/12-12-2026",
-      "checked_at": "2026-12-18T18:51:47.631409+00:00",
+      "checked_at": "2026-12-18T21:56:46.966802+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-18T21:51:47.631409+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-19T00:56:46.966802+00:00"
     },
     {
       "id": "espn",
@@ -37481,19 +37517,19 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "basketball/euroleague/20261211",
-      "checked_at": "2026-12-18T18:51:47.631409+00:00",
+      "checked_at": "2026-12-18T21:56:46.966802+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-18T21:51:47.631409+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-19T00:56:46.966802+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/uefa.europa.conf/20261210",
-      "checked_at": "2026-12-18T18:51:47.631409+00:00",
+      "checked_at": "2026-12-18T21:56:46.966802+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-18T21:51:47.631409+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-19T00:56:46.966802+00:00"
     },
     {
       "id": "espn",
@@ -37501,7 +37537,7 @@
       "resource": "soccer/all/20261210",
       "checked_at": "2026-12-18T21:31:22.234466+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-19T00:31:22.234466+00:00"
     },
     {
@@ -37528,7 +37564,7 @@
       "resource": "zulubet/10-12-2026",
       "checked_at": "2026-12-18T21:31:22.234466+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-19T00:31:22.234466+00:00"
     },
     {
@@ -37545,7 +37581,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-18T21:31:22.234466+00:00",
+    "generated_at": "2026-12-18T21:56:46.966802+00:00",
     "window_from": "2026-12-18",
     "window_through": "2026-12-20",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
