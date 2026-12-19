@@ -417,10 +417,19 @@
       "date": "2026-12-19",
       "first_seen": "2026-12-19T00:01:38.883675+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-19T14:45:41.140554+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        1,
+        4
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261219",
+        "source_event_id": "401880087",
+        "verified_at": "2026-12-19T14:45:41.140554+00:00"
+      }
     },
     {
       "id": "a45072fcb82b737f",
@@ -656,10 +665,19 @@
       "date": "2026-12-19",
       "first_seen": "2026-12-19T01:13:57.546538+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-19T14:45:41.140554+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        3,
+        4
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261219",
+        "source_event_id": "401880060",
+        "verified_at": "2026-12-19T14:45:41.140554+00:00"
+      }
     },
     {
       "id": "84cbd843a88f339d",
@@ -1342,9 +1360,101 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "f3407f0ad87aec8c",
+      "sport": "football",
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "match": "RB Leipzig vs Borussia Dortmund",
+      "competition": "Germany Bundesliga",
+      "kickoff": "2026-12-19T17:30:00+00:00",
+      "market": "FT_TOTAL_2.5",
+      "country": "Germany",
+      "odds": null,
+      "odds_source": null,
+      "odds_observed_at": null,
+      "outcome": "OVER",
+      "selection": "Mais de 2.5 golos",
+      "score": 70.4,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "RB Leipzig",
+          "away": "Borussia Dortmund",
+          "event_date": "2026-12-19",
+          "kickoff": null,
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.betclan.com/predictionsdetails/football/1575258/rb-leipzig-v-borussia-dortmund-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-19T14:45:40.990972+00:00",
+          "competition": "Germany Bundesliga",
+          "metric": 74.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Germany"
+        },
+        {
+          "source": "statarea",
+          "sport": "football",
+          "home": "RB Leipzig",
+          "away": "Borussia Dortmund",
+          "event_date": "2026-12-19",
+          "kickoff": null,
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.statarea.com/olddevices/prediction/2026-12-19/",
+          "fetched_at": "2026-12-19T14:45:33.849444+00:00",
+          "competition": "Germany Bundesliga",
+          "metric": 66.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Germany"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "source_event_id": "83274",
+        "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+        "checked_at": "2026-12-19T10:43:05.276929+00:00",
+        "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
+        "license": "ODbL-1.0",
+        "status": "verified"
+      },
+      "date": "2026-12-19",
+      "first_seen": "2026-12-19T14:45:41.140554+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/eng.2/20261219",
+      "checked_at": "2026-12-19T14:45:41.140554+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-12-19T17:45:41.140554+00:00"
+    },
     {
       "id": "espn",
       "name": "ESPN",
@@ -1353,6 +1463,15 @@
       "collected": 0,
       "status": "cached",
       "next_check_at": "2026-12-19T16:55:25.079007+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/eng.3/20261219",
+      "checked_at": "2026-12-19T14:45:41.140554+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-12-19T17:45:41.140554+00:00"
     },
     {
       "id": "zulubet_results",
@@ -1368,7 +1487,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-19T14:20:38.909712+00:00",
+    "generated_at": "2026-12-19T14:45:41.140554+00:00",
     "window_from": "2026-12-19",
     "window_through": "2026-12-21",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -1806,7 +1925,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "scheduled",
+        "status": "started_unconfirmed",
         "checked_at": "2026-12-19T10:43:05.276929+00:00",
         "cache_status": "cached"
       },
@@ -1829,7 +1948,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "scheduled",
+        "status": "started_unconfirmed",
         "checked_at": "2026-12-19T10:43:05.276929+00:00",
         "cache_status": "cached"
       },
@@ -1852,7 +1971,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "scheduled",
+        "status": "started_unconfirmed",
         "checked_at": "2026-12-19T10:43:05.276929+00:00",
         "cache_status": "cached"
       },
@@ -1875,7 +1994,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "scheduled",
+        "status": "started_unconfirmed",
         "checked_at": "2026-12-19T10:43:05.276929+00:00",
         "cache_status": "cached"
       },
@@ -2067,7 +2186,7 @@
     "counts_by_date": [
       {
         "date": "2026-12-19",
-        "scheduled": 6,
+        "scheduled": 2,
         "coverage": "configured_resources_only"
       },
       {
