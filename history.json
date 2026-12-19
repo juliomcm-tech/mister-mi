@@ -183,10 +183,19 @@
       "date": "2026-12-19",
       "first_seen": "2026-12-19T00:01:38.883675+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "loss",
+      "settled_at": "2026-12-19T17:32:20.210850+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        1,
+        1
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261219",
+        "source_event_id": "401878740",
+        "verified_at": "2026-12-19T17:32:20.210850+00:00"
+      }
     },
     {
       "id": "6045891187999558",
@@ -770,10 +779,19 @@
       "date": "2026-12-19",
       "first_seen": "2026-12-19T02:04:05.295661+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-19T17:32:20.210850+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        1,
+        0
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261219",
+        "source_event_id": "401880084",
+        "verified_at": "2026-12-19T17:32:20.210850+00:00"
+      }
     },
     {
       "id": "9f545a642f5564e6",
@@ -1236,10 +1254,19 @@
       "date": "2026-12-19",
       "first_seen": "2026-12-19T12:15:08.678696+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-19T17:32:20.210850+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        2,
+        1
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261219",
+        "source_event_id": "401879199",
+        "verified_at": "2026-12-19T17:32:20.210850+00:00"
+      }
     },
     {
       "id": "69eee46d21402476",
@@ -1635,17 +1662,200 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "205e78a113123a81",
+      "sport": "football",
+      "home": "FAR Rabat",
+      "away": "Azam",
+      "match": "FAR Rabat vs Azam",
+      "competition": "World CAF Confederation Cup",
+      "kickoff": "2026-12-19T19:00:00+00:00",
+      "market": "FT_1X2",
+      "country": "Desconhecido",
+      "odds": 1.26,
+      "odds_source": "zulubet",
+      "odds_observed_at": "2026-12-19T17:32:13.065227+00:00",
+      "outcome": "HOME",
+      "selection": "FAR Rabat vence",
+      "score": 71.8,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "FAR Rabat",
+          "away": "Azam",
+          "event_date": "2026-12-19",
+          "kickoff": "2026-12-19T19:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.zulubet.com/tips-19-12-2026.html",
+          "fetched_at": "2026-12-19T17:32:13.065227+00:00",
+          "competition": "World CAF Confederation Cup",
+          "metric": 81.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.26,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        },
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "FAR Rabat",
+          "away": "Azam",
+          "event_date": "2026-12-19",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.betclan.com/predictionsdetails/football/1647735/far-rabat-v-azam-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-19T17:32:18.598024+00:00",
+          "competition": "CAF Confederation Cup",
+          "metric": 82.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-19",
+      "first_seen": "2026-12-19T17:32:20.210850+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
+    },
+    {
+      "id": "bd0a996ef2675b77",
+      "sport": "football",
+      "home": "Maghreb Fès",
+      "away": "Horoya",
+      "match": "Maghreb Fès vs Horoya",
+      "competition": "World CAF Champions League",
+      "kickoff": "2026-12-19T19:00:00+00:00",
+      "market": "FT_1X2",
+      "country": "Desconhecido",
+      "odds": 1.25,
+      "odds_source": "zulubet",
+      "odds_observed_at": "2026-12-19T17:32:13.065227+00:00",
+      "outcome": "HOME",
+      "selection": "Maghreb Fès vence",
+      "score": 70.7,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Maghreb Fès",
+          "away": "Horoya",
+          "event_date": "2026-12-19",
+          "kickoff": "2026-12-19T19:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.zulubet.com/tips-19-12-2026.html",
+          "fetched_at": "2026-12-19T17:32:13.065227+00:00",
+          "competition": "World CAF Champions League",
+          "metric": 66.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.25,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        },
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Maghreb Fès",
+          "away": "Horoya",
+          "event_date": "2026-12-19",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.betclan.com/predictionsdetails/football/1647691/maghreb-f%C3%A8s-v-horoya-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-19T17:32:18.346023+00:00",
+          "competition": "CAF Champions League",
+          "metric": 79.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-19",
+      "first_seen": "2026-12-19T17:32:20.210850+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
     {
       "id": "espn",
       "name": "ESPN",
+      "resource": "soccer/eng.1/20261219",
+      "checked_at": "2026-12-19T17:32:20.210850+00:00",
+      "collected": 2,
+      "status": "ok",
+      "next_check_at": "2026-12-19T20:32:20.210850+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
       "resource": "soccer/all/20261219",
       "checked_at": "2026-12-19T17:07:12.936516+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-19T20:07:12.936516+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/eng.2/20261219",
+      "checked_at": "2026-12-19T17:32:20.210850+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-12-19T20:32:20.210850+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/eng.4/20261219",
+      "checked_at": "2026-12-19T17:32:20.210850+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-12-19T20:32:20.210850+00:00"
     },
     {
       "id": "zulubet_results",
@@ -1653,15 +1863,15 @@
       "resource": "zulubet/19-12-2026",
       "checked_at": "2026-12-19T17:07:12.936516+00:00",
       "collected": 1,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-19T20:07:12.936516+00:00"
     }
   ],
   "fixture_catalog": {
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
-    "status": "ok",
-    "generated_at": "2026-12-19T17:07:12.936516+00:00",
+    "status": "cached",
+    "generated_at": "2026-12-19T17:32:20.210850+00:00",
     "window_from": "2026-12-19",
     "window_through": "2026-12-21",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -1682,7 +1892,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "ok",
+        "status": "cached",
         "next_check_at": "2026-12-19T23:07:12.936516+00:00",
         "cache_from": "2026-12-19",
         "cache_through": "2026-12-26",
@@ -1861,7 +2071,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "ok",
+        "status": "cached",
         "next_check_at": "2026-12-19T23:07:12.936516+00:00",
         "cache_from": "2026-12-19",
         "cache_through": "2026-12-26",
@@ -2032,7 +2242,7 @@
         "counts_as_prediction": false,
         "status": "finished",
         "checked_at": "2026-12-19T17:07:12.936516+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -2055,7 +2265,7 @@
         "counts_as_prediction": false,
         "status": "finished",
         "checked_at": "2026-12-19T17:07:12.936516+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -2078,7 +2288,7 @@
         "counts_as_prediction": false,
         "status": "finished",
         "checked_at": "2026-12-19T17:07:12.936516+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -2101,7 +2311,7 @@
         "counts_as_prediction": false,
         "status": "finished",
         "checked_at": "2026-12-19T17:07:12.936516+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -2124,7 +2334,7 @@
         "counts_as_prediction": false,
         "status": "finished",
         "checked_at": "2026-12-19T17:07:12.936516+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -2147,7 +2357,7 @@
         "counts_as_prediction": false,
         "status": "finished",
         "checked_at": "2026-12-19T17:07:12.936516+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -2170,7 +2380,7 @@
         "counts_as_prediction": false,
         "status": "finished",
         "checked_at": "2026-12-19T17:07:12.936516+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -2191,9 +2401,9 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "scheduled",
+        "status": "started_unconfirmed",
         "checked_at": "2026-12-19T17:07:12.936516+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -2216,7 +2426,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-19T17:07:12.936516+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -2239,7 +2449,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-19T17:07:12.936516+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -2262,7 +2472,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-19T17:07:12.936516+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -2285,7 +2495,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-19T17:07:12.936516+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -2308,7 +2518,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-19T17:07:12.936516+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -2331,7 +2541,7 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-19T17:07:12.936516+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       },
       {
         "source": "openligadb",
@@ -2354,13 +2564,13 @@
         "counts_as_prediction": false,
         "status": "scheduled",
         "checked_at": "2026-12-19T17:07:12.936516+00:00",
-        "cache_status": "ok"
+        "cache_status": "cached"
       }
     ],
     "counts_by_date": [
       {
         "date": "2026-12-19",
-        "scheduled": 2,
+        "scheduled": 1,
         "coverage": "configured_resources_only"
       },
       {
@@ -2389,17 +2599,9 @@
     "status": "error",
     "reason": "provider_challenge",
     "http_status": 403,
-    "response_type": "html",
     "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
-    "catalogue": {
-      "endpoint": "/api/sports",
-      "status": "error",
-      "reason": "provider_challenge",
-      "http_status": 403,
-      "response_type": "html",
-      "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação."
-    },
-    "searches": [],
-    "next_check_at": "2026-12-19T23:07:12.936516+00:00"
+    "response_type": "html",
+    "next_check_at": "2026-12-19T23:07:12.936516+00:00",
+    "deferred": true
   }
 }
