@@ -1099,6 +1099,84 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "6f3def6daea52bf4",
+      "sport": "football",
+      "home": "Manchester City",
+      "away": "Hull City",
+      "match": "Manchester City vs Hull City",
+      "competition": "England Premier League",
+      "kickoff": "2026-12-19T15:00:00+00:00",
+      "market": "FT_1X2",
+      "country": "England",
+      "odds": 1.22,
+      "odds_source": "zulubet",
+      "odds_observed_at": "2026-12-19T12:15:02.528616+00:00",
+      "outcome": "HOME",
+      "selection": "Manchester City vence",
+      "score": 70.9,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Manchester City",
+          "away": "Hull City",
+          "event_date": "2026-12-19",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.zulubet.com/tips-19-12-2026.html",
+          "fetched_at": "2026-12-19T12:15:02.528616+00:00",
+          "competition": "England Premier League",
+          "metric": 69.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.22,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "England"
+        },
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Manchester City",
+          "away": "Hull City",
+          "event_date": "2026-12-19",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.betclan.com/predictionsdetails/football/1557524/manchester-city-v-hull-city-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-19T12:15:07.629423+00:00",
+          "competition": "England Premier League",
+          "metric": 80.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "England"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-19",
+      "first_seen": "2026-12-19T12:15:08.678696+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
@@ -1125,7 +1203,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-19T11:50:40.909414+00:00",
+    "generated_at": "2026-12-19T12:15:08.678696+00:00",
     "window_from": "2026-12-19",
     "window_through": "2026-12-21",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -1494,7 +1572,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "scheduled",
+        "status": "started_unconfirmed",
         "checked_at": "2026-12-19T10:43:05.276929+00:00",
         "cache_status": "cached"
       },
@@ -1517,7 +1595,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "scheduled",
+        "status": "started_unconfirmed",
         "checked_at": "2026-12-19T10:43:05.276929+00:00",
         "cache_status": "cached"
       },
@@ -1540,7 +1618,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "scheduled",
+        "status": "started_unconfirmed",
         "checked_at": "2026-12-19T10:43:05.276929+00:00",
         "cache_status": "cached"
       },
@@ -1824,7 +1902,7 @@
     "counts_by_date": [
       {
         "date": "2026-12-19",
-        "scheduled": 9,
+        "scheduled": 6,
         "coverage": "configured_resources_only"
       },
       {
