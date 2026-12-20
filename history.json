@@ -2914,10 +2914,19 @@
       "date": "2026-12-20",
       "first_seen": "2026-12-20T11:18:49.720894+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-20T15:15:56.126852+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        3,
+        2
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261220",
+        "source_event_id": "401882759",
+        "verified_at": "2026-12-20T15:15:56.126852+00:00"
+      }
     },
     {
       "id": "516e75c870fbe16b",
@@ -3399,6 +3408,15 @@
       "next_check_at": "2026-12-20T16:49:18.038252+00:00"
     },
     {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/esp.1/20261220",
+      "checked_at": "2026-12-20T15:15:56.126852+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-12-20T18:15:56.126852+00:00"
+    },
+    {
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/20-12-2026",
@@ -3448,7 +3466,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-20T14:50:43.560111+00:00",
+    "generated_at": "2026-12-20T15:15:56.126852+00:00",
     "window_from": "2026-12-20",
     "window_through": "2026-12-22",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
