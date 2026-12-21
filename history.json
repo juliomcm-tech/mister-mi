@@ -4523,6 +4523,84 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "2c57d74655077032",
+      "sport": "football",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "match": "Chelsea vs Aston Villa",
+      "competition": "England Premier League",
+      "kickoff": "2026-12-21T20:00:00+00:00",
+      "market": "FT_TOTAL_2.5",
+      "country": "England",
+      "odds": 1.57,
+      "odds_source": "olbg",
+      "odds_observed_at": "2026-12-21T17:01:55.713721+00:00",
+      "outcome": "OVER",
+      "selection": "Mais de 2.5 golos",
+      "score": 76.7,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "olbg",
+          "sport": "football",
+          "home": "Chelsea",
+          "away": "Aston Villa",
+          "event_date": "2026-12-21",
+          "kickoff": "2026-12-21T20:00:00+00:00",
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.olbg.com/betting-tips/Football/UK/England_Premier_League/Chelsea_v_Aston_Villa/1?event_id=2051562",
+          "fetched_at": "2026-12-21T17:01:55.713721+00:00",
+          "competition": "England Premier League",
+          "metric": 96.77,
+          "metric_kind": "vote_pct",
+          "votes_for": 30,
+          "votes_total": 31,
+          "odds": 1.57,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "England"
+        },
+        {
+          "source": "statarea",
+          "sport": "football",
+          "home": "Chelsea",
+          "away": "Aston Villa",
+          "event_date": "2026-12-21",
+          "kickoff": null,
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.statarea.com/olddevices/prediction/2026-12-21/",
+          "fetched_at": "2026-12-21T17:01:59.133594+00:00",
+          "competition": "England Premier League",
+          "metric": 65.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "England"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-21",
+      "first_seen": "2026-12-21T17:02:07.056143+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
@@ -4530,10 +4608,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261221",
-      "checked_at": "2026-12-21T13:42:09.690618+00:00",
+      "checked_at": "2026-12-21T17:02:07.056143+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-21T16:42:09.690618+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-21T20:02:07.056143+00:00"
     },
     {
       "id": "zulubet_results",
@@ -4557,19 +4635,19 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/sui.1/20261220",
-      "checked_at": "2026-12-21T13:42:09.690618+00:00",
+      "checked_at": "2026-12-21T17:02:07.056143+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-21T16:42:09.690618+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-21T20:02:07.056143+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/gre.1/20261220",
-      "checked_at": "2026-12-21T13:42:09.690618+00:00",
+      "checked_at": "2026-12-21T17:02:07.056143+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-21T16:42:09.690618+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-21T20:02:07.056143+00:00"
     },
     {
       "id": "zulubet_results",
@@ -4584,10 +4662,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "tennis/wta/20261219",
-      "checked_at": "2026-12-21T13:42:09.690618+00:00",
+      "checked_at": "2026-12-21T17:02:07.056143+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-21T16:42:09.690618+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-21T20:02:07.056143+00:00"
     },
     {
       "id": "espn",
@@ -4621,7 +4699,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-21T16:37:09.242651+00:00",
+    "generated_at": "2026-12-21T17:02:07.056143+00:00",
     "window_from": "2026-12-21",
     "window_through": "2026-12-23",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
