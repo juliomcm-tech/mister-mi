@@ -3882,10 +3882,19 @@
       "date": "2026-12-21",
       "first_seen": "2026-12-21T00:13:19.777614+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "win",
+      "settled_at": "2026-12-21T21:12:07.354463+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        2,
+        5
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261221",
+        "source_event_id": "401885360",
+        "verified_at": "2026-12-21T21:12:07.354463+00:00"
+      }
     },
     {
       "id": "d8b53cba258a8d1a",
@@ -4643,6 +4652,15 @@
     {
       "id": "espn",
       "name": "ESPN",
+      "resource": "soccer/por.1/20261222",
+      "checked_at": "2026-12-21T21:12:07.354463+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-12-22T00:12:07.354463+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
       "resource": "soccer/all/20261222",
       "checked_at": "2026-12-21T20:21:57.924999+00:00",
       "collected": 0,
@@ -4657,6 +4675,15 @@
       "collected": 0,
       "status": "cached",
       "next_check_at": "2026-12-21T23:21:57.924999+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/por.1/20261221",
+      "checked_at": "2026-12-21T21:12:07.354463+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-12-22T00:12:07.354463+00:00"
     },
     {
       "id": "espn",
@@ -4753,7 +4780,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-21T20:46:58.082036+00:00",
+    "generated_at": "2026-12-21T21:12:07.354463+00:00",
     "window_from": "2026-12-21",
     "window_through": "2026-12-23",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
