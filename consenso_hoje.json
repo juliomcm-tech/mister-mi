@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "timezone": "Europe/Lisbon",
-  "updated_at": "2026-12-22T21:39:11.337484+00:00",
+  "updated_at": "2026-12-22T22:04:16.557402+00:00",
   "schema_version": 1,
   "score_is_probability": false,
   "settings": {
@@ -24,14 +24,14 @@
     "history_min_sample": 30,
     "history_warning_roi": -10
   },
-  "total_collected": 383,
-  "total_eligible": 15,
+  "total_collected": 378,
+  "total_eligible": 12,
   "total_selected": 0,
   "discarded": {
-    "other_day": 309,
+    "other_day": 313,
     "started_or_soon": 35,
     "stale": 0,
-    "threshold": 29,
+    "threshold": 23,
     "conflict": 0,
     "excluded": 0
   },
@@ -42,16 +42,16 @@
   "diagnostics": {
     "coverage": "partial",
     "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
-    "today_forecasts": 74,
-    "today_events": 46,
-    "eligible_forecasts": 15,
-    "eligible_events": 9,
+    "today_forecasts": 65,
+    "today_events": 44,
+    "eligible_forecasts": 12,
+    "eligible_events": 7,
     "threshold_reasons": {
-      "below_source_threshold": 29
+      "below_source_threshold": 23
     },
     "comparison_rejections": {
       "insufficient_sources": 0,
-      "missing_kickoff": 9,
+      "missing_kickoff": 6,
       "odds_filter": 0,
       "below_consensus_score": 0
     },
@@ -59,21 +59,21 @@
     "by_source": [
       {
         "id": "betclan",
-        "collected": 22,
+        "collected": 23,
         "today": 0,
         "eligible": 0
       },
       {
         "id": "olbg",
-        "collected": 152,
+        "collected": 155,
         "today": 0,
         "eligible": 0
       },
       {
         "id": "statarea",
-        "collected": 24,
-        "today": 24,
-        "eligible": 10
+        "collected": 15,
+        "today": 15,
+        "eligible": 7
       },
       {
         "id": "vitibet",
@@ -91,9 +91,9 @@
     "by_sport": [
       {
         "id": "football",
-        "forecasts": 74,
-        "eligible": 15,
-        "events": 46,
+        "forecasts": 65,
+        "eligible": 12,
+        "events": 44,
         "confirmed": 0,
         "sources": [
           "statarea",
@@ -139,7 +139,7 @@
     {
       "date": "2026-12-23",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-12-22T21:39:11.337484+00:00",
+      "updated_at": "2026-12-22T22:04:16.557402+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -162,14 +162,14 @@
         "history_min_sample": 30,
         "history_warning_roi": -10
       },
-      "total_collected": 383,
-      "total_eligible": 16,
+      "total_collected": 378,
+      "total_eligible": 17,
       "total_selected": 0,
       "discarded": {
-        "other_day": 295,
+        "other_day": 286,
         "started_or_soon": 0,
         "stale": 0,
-        "threshold": 72,
+        "threshold": 75,
         "conflict": 0,
         "excluded": 0
       },
@@ -198,9 +198,54 @@
               "market": "MATCH_WINNER",
               "outcome": "HOME",
               "url": "https://www.betclan.com/basketball/predictionsdetails/206418120/Independiente-de-Oliva-vs-Platense-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-22T21:39:09.950119+00:00",
+              "fetched_at": "2026-12-22T22:04:15.499648+00:00",
               "competition": "Argentina Liga Nacional",
               "metric": 67.0,
+              "metric_kind": "model_pct",
+              "votes_for": 0,
+              "votes_total": 0,
+              "odds": null,
+              "event_id": "",
+              "segment": "open",
+              "status": "scheduled",
+              "country": "Argentina"
+            }
+          ],
+          "status": "awaiting_independent_source",
+          "is_recommendation": false,
+          "fixture_verification": {
+            "source": "openligadb_calendar",
+            "counts_as_prediction": false,
+            "status": "out_of_scope"
+          }
+        },
+        {
+          "sport": "basketball",
+          "home": "Penarol",
+          "away": "Argentino Junin",
+          "match": "Penarol vs Argentino Junin",
+          "kickoff": "2026-12-23T00:00:00+00:00",
+          "country": "Argentina",
+          "competition": "Argentina Liga Nacional",
+          "market": "MATCH_WINNER",
+          "outcome": "HOME",
+          "selection": "Penarol vence",
+          "odds": null,
+          "source_count": 1,
+          "sources": [
+            {
+              "source": "betclan",
+              "sport": "basketball",
+              "home": "Penarol",
+              "away": "Argentino Junin",
+              "event_date": "2026-12-23",
+              "kickoff": "2026-12-23T00:00:00+00:00",
+              "market": "MATCH_WINNER",
+              "outcome": "HOME",
+              "url": "https://www.betclan.com/basketball/predictionsdetails/206418116/Penarol-vs-Argentino-Junin-prediction-h2h-tip-and-match-preview/",
+              "fetched_at": "2026-12-22T22:04:14.747581+00:00",
+              "competition": "Argentina Liga Nacional",
+              "metric": 89.0,
               "metric_kind": "model_pct",
               "votes_for": 0,
               "votes_total": 0,
@@ -243,7 +288,7 @@
               "market": "MATCH_WINNER",
               "outcome": "HOME",
               "url": "https://www.betclan.com/basketball/predictionsdetails/206418132/Lanus-vs-San-Lorenzo-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-22T21:39:09.347038+00:00",
+              "fetched_at": "2026-12-22T22:04:15.383622+00:00",
               "competition": "Argentina Liga Nacional",
               "metric": 80.0,
               "metric_kind": "model_pct",
@@ -288,7 +333,7 @@
               "market": "MATCH_WINNER",
               "outcome": "HOME",
               "url": "https://www.betclan.com/basketball/predictionsdetails/206374681/Galatasaray-vs-Cibona-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-22T21:39:10.023019+00:00",
+              "fetched_at": "2026-12-22T22:04:15.762401+00:00",
               "competition": "Basketball Champions League",
               "metric": 87.0,
               "metric_kind": "model_pct",
@@ -333,7 +378,7 @@
               "market": "MATCH_WINNER",
               "outcome": "HOME",
               "url": "https://www.betclan.com/basketball/predictionsdetails/206383679/Cholet-vs-Hapoel-Holon-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-22T21:39:10.300998+00:00",
+              "fetched_at": "2026-12-22T22:04:16.044413+00:00",
               "competition": "Basketball Champions League",
               "metric": 80.0,
               "metric_kind": "model_pct",
@@ -378,7 +423,7 @@
               "market": "MATCH_WINNER",
               "outcome": "HOME",
               "url": "https://www.betclan.com/basketball/predictionsdetails/206379026/Crvena-Zvezda-vs-Baskonia-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-22T21:39:10.631777+00:00",
+              "fetched_at": "2026-12-22T22:04:16.017734+00:00",
               "competition": "Euroleague",
               "metric": 82.0,
               "metric_kind": "model_pct",
@@ -423,7 +468,7 @@
               "market": "MATCH_WINNER",
               "outcome": "AWAY",
               "url": "https://www.betclan.com/basketball/predictionsdetails/206379841/BK-JIP-Pardubice-vs-Reggio-Emilia-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-22T21:39:10.587726+00:00",
+              "fetched_at": "2026-12-22T22:04:16.233643+00:00",
               "competition": "Basketball Champions League",
               "metric": 73.0,
               "metric_kind": "model_pct",
@@ -468,7 +513,7 @@
               "market": "MATCH_WINNER",
               "outcome": "HOME",
               "url": "https://www.betclan.com/basketball/predictionsdetails/206383685/Unicaja-Malaga-vs-Juventus-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-22T21:39:10.667086+00:00",
+              "fetched_at": "2026-12-22T22:04:16.320005+00:00",
               "competition": "Basketball Champions League",
               "metric": 89.0,
               "metric_kind": "model_pct",
@@ -488,51 +533,6 @@
             "counts_as_prediction": false,
             "status": "out_of_scope"
           }
-        },
-        {
-          "sport": "football",
-          "home": "Ross County",
-          "away": "Montrose",
-          "match": "Ross County vs Montrose",
-          "kickoff": "2026-12-23T19:45:00+00:00",
-          "country": "Scotland",
-          "competition": "Scotland League One",
-          "market": "FT_TOTAL_2.5",
-          "outcome": "OVER",
-          "selection": "Mais de 2.5 golos",
-          "odds": null,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "betclan",
-              "sport": "football",
-              "home": "Ross County",
-              "away": "Montrose",
-              "event_date": "2026-12-23",
-              "kickoff": null,
-              "market": "FT_TOTAL_2.5",
-              "outcome": "OVER",
-              "url": "https://www.betclan.com/predictionsdetails/football/1557105/ross-county-v-montrose-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-22T21:39:09.050766+00:00",
-              "competition": "Scotland League One",
-              "metric": 75.0,
-              "metric_kind": "model_pct",
-              "votes_for": 0,
-              "votes_total": 0,
-              "odds": null,
-              "event_id": "",
-              "segment": "open",
-              "status": "scheduled",
-              "country": "Scotland"
-            }
-          ],
-          "status": "awaiting_independent_source",
-          "is_recommendation": false,
-          "fixture_verification": {
-            "source": "openligadb_calendar",
-            "counts_as_prediction": false,
-            "status": "out_of_scope"
-          }
         }
       ],
       "zebras": [],
@@ -540,37 +540,37 @@
       "diagnostics": {
         "coverage": "partial",
         "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
-        "today_forecasts": 88,
-        "today_events": 64,
-        "eligible_forecasts": 16,
-        "eligible_events": 14,
+        "today_forecasts": 92,
+        "today_events": 67,
+        "eligible_forecasts": 17,
+        "eligible_events": 15,
         "threshold_reasons": {
-          "insufficient_votes": 38,
+          "insufficient_votes": 41,
           "below_source_threshold": 34
         },
         "comparison_rejections": {
-          "insufficient_sources": 9,
+          "insufficient_sources": 10,
           "missing_kickoff": 5,
           "odds_filter": 0,
           "below_consensus_score": 0
         },
-        "watchlist_total": 9,
+        "watchlist_total": 10,
         "by_source": [
           {
             "id": "betclan",
-            "collected": 22,
-            "today": 22,
-            "eligible": 10
+            "collected": 23,
+            "today": 23,
+            "eligible": 11
           },
           {
             "id": "olbg",
-            "collected": 152,
-            "today": 38,
+            "collected": 155,
+            "today": 41,
             "eligible": 0
           },
           {
             "id": "statarea",
-            "collected": 24,
+            "collected": 15,
             "today": 0,
             "eligible": 0
           },
@@ -610,9 +610,9 @@
           },
           {
             "id": "basketball",
-            "forecasts": 27,
-            "eligible": 7,
-            "events": 15,
+            "forecasts": 29,
+            "eligible": 8,
+            "events": 16,
             "confirmed": 0,
             "sources": [
               "betclan",
@@ -621,9 +621,9 @@
           },
           {
             "id": "hockey",
-            "forecasts": 14,
+            "forecasts": 16,
             "eligible": 0,
-            "events": 14,
+            "events": 16,
             "confirmed": 0,
             "sources": [
               "olbg"
@@ -674,7 +674,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.betclan.com/predictionsdetails/football/1557105/ross-county-v-montrose-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-22T21:39:09.050766+00:00",
+              "fetched_at": "2026-12-22T22:04:14.899622+00:00",
               "competition": "Scotland League One",
               "metric": 85.0,
               "metric_kind": "model_pct",
@@ -696,7 +696,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1557105&league_id=183",
-              "fetched_at": "2026-12-22T21:39:06.450660+00:00",
+              "fetched_at": "2026-12-22T22:04:11.321290+00:00",
               "competition": "Scotland League One",
               "metric": 88.0,
               "metric_kind": "model_pct",
@@ -723,7 +723,7 @@
     {
       "date": "2026-12-24",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-12-22T21:39:11.337484+00:00",
+      "updated_at": "2026-12-22T22:04:16.557402+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -746,11 +746,11 @@
         "history_min_sample": 30,
         "history_warning_roi": -10
       },
-      "total_collected": 383,
+      "total_collected": 378,
       "total_eligible": 2,
       "total_selected": 0,
       "discarded": {
-        "other_day": 370,
+        "other_day": 365,
         "started_or_soon": 0,
         "stale": 0,
         "threshold": 11,
@@ -780,19 +780,19 @@
         "by_source": [
           {
             "id": "betclan",
-            "collected": 22,
+            "collected": 23,
             "today": 0,
             "eligible": 0
           },
           {
             "id": "olbg",
-            "collected": 152,
+            "collected": 155,
             "today": 0,
             "eligible": 0
           },
           {
             "id": "statarea",
-            "collected": 24,
+            "collected": 15,
             "today": 0,
             "eligible": 0
           },
@@ -884,7 +884,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-22T21:39:11.337484+00:00",
+    "generated_at": "2026-12-22T22:04:16.557402+00:00",
     "window_from": "2026-12-22",
     "window_through": "2026-12-24",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -5245,7 +5245,7 @@
       "resource": "soccer/all/20261220",
       "checked_at": "2026-12-22T21:39:11.337484+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-23T00:39:11.337484+00:00"
     },
     {
@@ -5272,7 +5272,7 @@
       "resource": "zulubet/20-12-2026",
       "checked_at": "2026-12-22T21:39:11.337484+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-23T00:39:11.337484+00:00"
     },
     {
@@ -5318,7 +5318,7 @@
       "id": "olbg",
       "name": "OLBG",
       "status": "ok",
-      "collected": 152,
+      "collected": 155,
       "raw_rows": 230,
       "message": "Recolha concluída",
       "pages": [
@@ -5336,7 +5336,7 @@
           "url": "https://www.olbg.com/betting-tips/Basketball/4",
           "status": "ok",
           "raw_rows": 55,
-          "collected": 15,
+          "collected": 16,
           "missing_scores": 0,
           "message": "Recolha concluída"
         },
@@ -5354,7 +5354,7 @@
           "url": "https://www.olbg.com/betting-tips/Ice_Hockey/13",
           "status": "ok",
           "raw_rows": 52,
-          "collected": 21,
+          "collected": 23,
           "missing_scores": 0,
           "message": "Recolha concluída"
         },
@@ -5510,7 +5510,7 @@
       "id": "statarea",
       "name": "Statarea",
       "status": "ok",
-      "collected": 24,
+      "collected": 15,
       "raw_rows": 15,
       "message": "Recolha concluída",
       "pages": [
@@ -5519,13 +5519,13 @@
           "url": "https://www.statarea.com/olddevices/prediction/2026-12-22/",
           "status": "ok",
           "raw_rows": 15,
-          "collected": 24,
+          "collected": 15,
           "missing_scores": 0,
           "message": "Recolha concluída"
         }
       ],
-      "today": 24,
-      "eligible": 10
+      "today": 15,
+      "eligible": 7
     },
     {
       "id": "api_football",
@@ -5541,14 +5541,14 @@
       "id": "betclan",
       "name": "BetClan",
       "status": "partial",
-      "collected": 22,
+      "collected": 23,
       "raw_rows": 549,
       "details_requested": 24,
       "detail_limit": 24,
       "indexed_by_date": [
         {
           "date": "2026-12-22",
-          "fixtures": 21
+          "fixtures": 16
         },
         {
           "date": "2026-12-23",
@@ -5563,7 +5563,7 @@
         {
           "date": "2026-12-22",
           "sport": "football",
-          "fixtures": 1
+          "fixtures": 0
         },
         {
           "date": "2026-12-22",
@@ -5573,7 +5573,7 @@
         {
           "date": "2026-12-22",
           "sport": "basketball",
-          "fixtures": 20
+          "fixtures": 16
         },
         {
           "date": "2026-12-22",
@@ -5699,12 +5699,12 @@
           "collected": 2
         },
         {
-          "url": "https://www.betclan.com/basketball/predictionsdetails/206581706/DET-Pistons-vs-OKC-Thunder-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/basketball/predictionsdetails/206581703/TOR-Raptors-vs-WAS-Wizards-prediction-h2h-tip-and-match-preview/",
           "status": "partial",
           "collected": 0
         },
         {
-          "url": "https://www.betclan.com/basketball/predictionsdetails/206581703/TOR-Raptors-vs-WAS-Wizards-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/basketball/predictionsdetails/206581706/DET-Pistons-vs-OKC-Thunder-prediction-h2h-tip-and-match-preview/",
           "status": "partial",
           "collected": 0
         },
@@ -5712,6 +5712,11 @@
           "url": "https://www.betclan.com/predictionsdetails/football/1557105/ross-county-v-montrose-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
+        },
+        {
+          "url": "https://www.betclan.com/basketball/predictionsdetails/206418116/Penarol-vs-Argentino-Junin-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 1
         },
         {
           "url": "https://www.betclan.com/predictionsdetails/football/1557843/stranraer-v-annan-athletic-prediction-h2h-tip-and-match-preview/",
@@ -5789,27 +5794,22 @@
           "collected": 1
         },
         {
-          "url": "https://www.betclan.com/icehockey/predictionsdetails/206581227/NJ-Devils-vs-NY-Rangers-prediction-h2h-tip-and-match-preview/",
-          "status": "partial",
-          "collected": 0
-        },
-        {
           "url": "https://www.betclan.com/icehockey/predictionsdetails/206581240/TOR-Maple-Leafs-vs-DET-Red-Wings-prediction-h2h-tip-and-match-preview/",
           "status": "partial",
           "collected": 0
         },
         {
-          "url": "https://www.betclan.com/icehockey/predictionsdetails/206581224/BOS-Bruins-vs-NY-Islanders-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/icehockey/predictionsdetails/206581227/NJ-Devils-vs-NY-Rangers-prediction-h2h-tip-and-match-preview/",
           "status": "partial",
           "collected": 0
         },
         {
-          "url": "https://www.betclan.com/icehockey/predictionsdetails/206581246/CGY-Flames-vs-DAL-Stars-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/icehockey/predictionsdetails/206581221/STL-Blues-vs-TB-Lightning-prediction-h2h-tip-and-match-preview/",
           "status": "partial",
           "collected": 0
         },
         {
-          "url": "https://www.betclan.com/icehockey/predictionsdetails/206581253/VGS-Golden-Knights-vs-ANA-Ducks-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/icehockey/predictionsdetails/206581237/MTL-Canadiens-vs-CLB-Blue-Jackets-prediction-h2h-tip-and-match-preview/",
           "status": "partial",
           "collected": 0
         }
@@ -5819,10 +5819,10 @@
     }
   ],
   "request_id": "",
-  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/51176494024",
+  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/51181514693",
   "status": "partial",
   "pipeline_health": {
-    "checked_at": "2026-12-22T21:39:11.337484+00:00",
+    "checked_at": "2026-12-22T22:04:16.557402+00:00",
     "schedule": "13,43 * * * *",
     "timezone": "UTC",
     "workflow_state": "active",
