@@ -7539,7 +7539,7 @@
       "resource": "soccer/eng.4/20261219",
       "checked_at": "2026-12-24T15:25:53.143428+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-24T18:25:53.143428+00:00"
     },
     {
@@ -7548,7 +7548,7 @@
       "resource": "soccer/all/20261219",
       "checked_at": "2026-12-24T15:25:53.143428+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-24T18:25:53.143428+00:00"
     },
     {
@@ -7557,15 +7557,15 @@
       "resource": "zulubet/19-12-2026",
       "checked_at": "2026-12-24T15:25:53.143428+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-24T18:25:53.143428+00:00"
     }
   ],
   "fixture_catalog": {
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
-    "status": "ok",
-    "generated_at": "2026-12-24T15:25:53.143428+00:00",
+    "status": "cached",
+    "generated_at": "2026-12-24T15:50:58.437968+00:00",
     "window_from": "2026-12-24",
     "window_through": "2026-12-26",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -7586,7 +7586,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "ok",
+        "status": "cached",
         "next_check_at": "2026-12-24T21:25:53.143428+00:00",
         "cache_from": "2026-12-24",
         "cache_through": "2026-12-31",
@@ -7604,7 +7604,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "ok",
+        "status": "cached",
         "next_check_at": "2026-12-24T21:25:53.143428+00:00",
         "cache_from": "2026-12-24",
         "cache_through": "2026-12-31",
@@ -7645,17 +7645,9 @@
     "status": "error",
     "reason": "provider_challenge",
     "http_status": 403,
-    "response_type": "html",
     "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
-    "catalogue": {
-      "endpoint": "/api/sports",
-      "status": "error",
-      "reason": "provider_challenge",
-      "http_status": 403,
-      "response_type": "html",
-      "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação."
-    },
-    "searches": [],
-    "next_check_at": "2026-12-24T21:25:53.143428+00:00"
+    "response_type": "html",
+    "next_check_at": "2026-12-24T21:25:53.143428+00:00",
+    "deferred": true
   }
 }
