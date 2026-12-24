@@ -7461,7 +7461,7 @@
       "resource": "soccer/eng.4/20261219",
       "checked_at": "2026-12-24T08:45:43.015142+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-24T11:45:43.015142+00:00"
     },
     {
@@ -7470,7 +7470,7 @@
       "resource": "soccer/all/20261219",
       "checked_at": "2026-12-24T08:45:43.015142+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-24T11:45:43.015142+00:00"
     },
     {
@@ -7479,15 +7479,15 @@
       "resource": "zulubet/19-12-2026",
       "checked_at": "2026-12-24T08:45:43.015142+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-24T11:45:43.015142+00:00"
     }
   ],
   "fixture_catalog": {
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
-    "status": "cached",
-    "generated_at": "2026-12-24T08:45:43.015142+00:00",
+    "status": "ok",
+    "generated_at": "2026-12-24T09:10:25.923314+00:00",
     "window_from": "2026-12-24",
     "window_through": "2026-12-26",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -7503,13 +7503,13 @@
         "league": "bl1",
         "season": 2026,
         "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-        "checked_at": "2026-12-24T03:06:48.981280+00:00",
+        "checked_at": "2026-12-24T09:10:25.923314+00:00",
         "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "cached",
-        "next_check_at": "2026-12-24T09:06:48.981280+00:00",
+        "status": "ok",
+        "next_check_at": "2026-12-24T15:10:25.923314+00:00",
         "cache_from": "2026-12-24",
         "cache_through": "2026-12-31",
         "fixtures": [],
@@ -7521,13 +7521,13 @@
         "league": "bl2",
         "season": 2026,
         "url": "https://api.openligadb.de/getmatchdata/bl2/2026",
-        "checked_at": "2026-12-24T03:06:48.981280+00:00",
+        "checked_at": "2026-12-24T09:10:25.923314+00:00",
         "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "cached",
-        "next_check_at": "2026-12-24T09:06:48.981280+00:00",
+        "status": "ok",
+        "next_check_at": "2026-12-24T15:10:25.923314+00:00",
         "cache_from": "2026-12-24",
         "cache_through": "2026-12-31",
         "fixtures": [],
@@ -7558,7 +7558,7 @@
     "id": "oddspedia",
     "name": "Oddspedia API",
     "configured": true,
-    "checked_at": "2026-12-24T03:06:48.981280+00:00",
+    "checked_at": "2026-12-24T09:10:25.923314+00:00",
     "url": "https://widgets.oddspedia.com/",
     "counts_as_prediction": false,
     "used_in_analysis": false,
@@ -7567,9 +7567,17 @@
     "status": "error",
     "reason": "provider_challenge",
     "http_status": 403,
-    "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
     "response_type": "html",
-    "next_check_at": "2026-12-24T09:06:48.981280+00:00",
-    "deferred": true
+    "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
+    "catalogue": {
+      "endpoint": "/api/sports",
+      "status": "error",
+      "reason": "provider_challenge",
+      "http_status": 403,
+      "response_type": "html",
+      "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação."
+    },
+    "searches": [],
+    "next_check_at": "2026-12-24T15:10:25.923314+00:00"
   }
 }
