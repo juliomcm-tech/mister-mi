@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "timezone": "Europe/Lisbon",
-  "updated_at": "2026-12-25T21:34:26.380068+00:00",
+  "updated_at": "2026-12-25T21:59:34.127788+00:00",
   "schema_version": 1,
   "score_is_probability": false,
   "settings": {
@@ -29,9 +29,9 @@
   "total_selected": 0,
   "discarded": {
     "other_day": 333,
-    "started_or_soon": 25,
+    "started_or_soon": 26,
     "stale": 0,
-    "threshold": 13,
+    "threshold": 12,
     "conflict": 0,
     "excluded": 0
   },
@@ -47,7 +47,7 @@
     "eligible_forecasts": 11,
     "eligible_events": 9,
     "threshold_reasons": {
-      "below_source_threshold": 13
+      "below_source_threshold": 12
     },
     "comparison_rejections": {
       "insufficient_sources": 0,
@@ -141,7 +141,7 @@
     {
       "date": "2026-12-26",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-12-25T21:34:26.380068+00:00",
+      "updated_at": "2026-12-25T21:59:34.127788+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -165,17 +165,62 @@
         "history_warning_roi": -10
       },
       "total_collected": 380,
-      "total_eligible": 41,
+      "total_eligible": 42,
       "total_selected": 0,
       "discarded": {
         "other_day": 134,
         "started_or_soon": 0,
         "stale": 0,
-        "threshold": 205,
+        "threshold": 204,
         "conflict": 0,
         "excluded": 0
       },
       "watchlist": [
+        {
+          "sport": "football",
+          "home": "Western Sydney Wanderers",
+          "away": "Newcastle Jets",
+          "match": "Western Sydney Wanderers vs Newcastle Jets",
+          "kickoff": "2026-12-26T08:40:00+00:00",
+          "country": "Australia",
+          "competition": "Australia A League",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "selection": "Western Sydney Wanderers vence",
+          "odds": 1.8,
+          "source_count": 1,
+          "sources": [
+            {
+              "source": "olbg",
+              "sport": "football",
+              "home": "Western Sydney Wanderers",
+              "away": "Newcastle Jets",
+              "event_date": "2026-12-26",
+              "kickoff": "2026-12-26T08:40:00+00:00",
+              "market": "FT_1X2",
+              "outcome": "HOME",
+              "url": "https://www.olbg.com/betting-tips/Football/World_Competitions/Australia_A_League/Western_Sydney_Wanderers_v_Newcastle_Jets/1?event_id=2052408",
+              "fetched_at": "2026-12-25T21:59:25.725293+00:00",
+              "competition": "Australia A League",
+              "metric": 76.67,
+              "metric_kind": "vote_pct",
+              "votes_for": 23,
+              "votes_total": 30,
+              "odds": 1.8,
+              "event_id": "",
+              "segment": "open",
+              "status": "scheduled",
+              "country": "Australia"
+            }
+          ],
+          "status": "awaiting_independent_source",
+          "is_recommendation": false,
+          "fixture_verification": {
+            "source": "openligadb_calendar",
+            "counts_as_prediction": false,
+            "status": "out_of_scope"
+          }
+        },
         {
           "sport": "football",
           "home": "Western Sydney Wanderers",
@@ -200,7 +245,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1593726/western-sydney-wanderers-v-newcastle-jets-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-25T21:34:25.065513+00:00",
+              "fetched_at": "2026-12-25T21:59:32.170070+00:00",
               "competition": "Australia A-League",
               "metric": 75.0,
               "metric_kind": "model_pct",
@@ -245,7 +290,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.olbg.com/betting-tips/Football/European_Competitions/Belgium_First_Division_A/Club_Brugge_v_Charleroi/1?event_id=2053292",
-              "fetched_at": "2026-12-25T21:34:18.765165+00:00",
+              "fetched_at": "2026-12-25T21:59:25.725293+00:00",
               "competition": "Belgium First Division A",
               "metric": 84.38,
               "metric_kind": "vote_pct",
@@ -290,7 +335,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1585416/eastleigh-v-worthing-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-25T21:34:25.994944+00:00",
+              "fetched_at": "2026-12-25T21:59:33.668371+00:00",
               "competition": "England National League",
               "metric": 68.0,
               "metric_kind": "model_pct",
@@ -335,7 +380,7 @@
               "market": "FT_1X2",
               "outcome": "AWAY",
               "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1587974&league_id=50",
-              "fetched_at": "2026-12-25T21:34:21.494852+00:00",
+              "fetched_at": "2026-12-25T21:59:28.783056+00:00",
               "competition": "England National League - North",
               "metric": 67.0,
               "metric_kind": "model_pct",
@@ -380,7 +425,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1587974/hebburn-town-v-south-shields-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-25T21:34:26.238837+00:00",
+              "fetched_at": "2026-12-25T21:59:33.971380+00:00",
               "competition": "England National League - North",
               "metric": 68.0,
               "metric_kind": "model_pct",
@@ -425,7 +470,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1588525/folkestone-invicta-v-dover-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-25T21:34:26.275720+00:00",
+              "fetched_at": "2026-12-25T21:59:33.896008+00:00",
               "competition": "England National League - South",
               "metric": 69.0,
               "metric_kind": "model_pct",
@@ -470,54 +515,9 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1585415&league_id=43",
-              "fetched_at": "2026-12-25T21:34:21.494852+00:00",
+              "fetched_at": "2026-12-25T21:59:28.783056+00:00",
               "competition": "England National League",
               "metric": 78.0,
-              "metric_kind": "model_pct",
-              "votes_for": 0,
-              "votes_total": 0,
-              "odds": null,
-              "event_id": "",
-              "segment": "open",
-              "status": "scheduled",
-              "country": "England"
-            }
-          ],
-          "status": "awaiting_independent_source",
-          "is_recommendation": false,
-          "fixture_verification": {
-            "source": "openligadb_calendar",
-            "counts_as_prediction": false,
-            "status": "out_of_scope"
-          }
-        },
-        {
-          "sport": "football",
-          "home": "Cardiff",
-          "away": "Millwall",
-          "match": "Cardiff vs Millwall",
-          "kickoff": "2026-12-26T15:00:00+00:00",
-          "country": "England",
-          "competition": "England Championship",
-          "market": "FT_TOTAL_2.5",
-          "outcome": "OVER",
-          "selection": "Mais de 2.5 golos",
-          "odds": null,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "betclan",
-              "sport": "football",
-              "home": "Cardiff",
-              "away": "Millwall",
-              "event_date": "2026-12-26",
-              "kickoff": null,
-              "market": "FT_TOTAL_2.5",
-              "outcome": "OVER",
-              "url": "https://www.betclan.com/predictionsdetails/football/1563349/cardiff-v-millwall-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-25T21:34:25.480988+00:00",
-              "competition": "England Championship",
-              "metric": 72.0,
               "metric_kind": "model_pct",
               "votes_for": 0,
               "votes_total": 0,
@@ -544,19 +544,19 @@
         "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
         "today_forecasts": 246,
         "today_events": 174,
-        "eligible_forecasts": 41,
+        "eligible_forecasts": 42,
         "eligible_events": 34,
         "threshold_reasons": {
-          "insufficient_votes": 93,
-          "below_source_threshold": 112
+          "below_source_threshold": 111,
+          "insufficient_votes": 93
         },
         "comparison_rejections": {
-          "insufficient_sources": 21,
+          "insufficient_sources": 22,
           "missing_kickoff": 14,
           "odds_filter": 0,
           "below_consensus_score": 0
         },
-        "watchlist_total": 21,
+        "watchlist_total": 22,
         "by_source": [
           {
             "id": "betclan",
@@ -568,7 +568,7 @@
             "id": "olbg",
             "collected": 151,
             "today": 112,
-            "eligible": 4
+            "eligible": 5
           },
           {
             "id": "statarea",
@@ -593,7 +593,7 @@
           {
             "id": "football",
             "forecasts": 225,
-            "eligible": 41,
+            "eligible": 42,
             "events": 153,
             "confirmed": 3,
             "sources": [
@@ -677,7 +677,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.betclan.com/predictionsdetails/football/1556742/celtic-v-motherwell-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-25T21:34:25.831095+00:00",
+              "fetched_at": "2026-12-25T21:59:33.522514+00:00",
               "competition": "Scotland Premiership",
               "metric": 84.0,
               "metric_kind": "model_pct",
@@ -699,7 +699,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1556742&league_id=179",
-              "fetched_at": "2026-12-25T21:34:21.494852+00:00",
+              "fetched_at": "2026-12-25T21:59:28.783056+00:00",
               "competition": "Scotland Premiership",
               "metric": 77.0,
               "metric_kind": "model_pct",
@@ -750,7 +750,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.betclan.com/predictionsdetails/football/1564478/huddersfield-v-blackpool-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-25T21:34:26.061757+00:00",
+              "fetched_at": "2026-12-25T21:59:33.825040+00:00",
               "competition": "England League One",
               "metric": 74.0,
               "metric_kind": "model_pct",
@@ -772,7 +772,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1564478&league_id=41",
-              "fetched_at": "2026-12-25T21:34:21.494852+00:00",
+              "fetched_at": "2026-12-25T21:59:28.783056+00:00",
               "competition": "England League One",
               "metric": 73.0,
               "metric_kind": "model_pct",
@@ -823,7 +823,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.betclan.com/predictionsdetails/football/1564479/leicester-v-afc-wimbledon-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-25T21:34:25.747808+00:00",
+              "fetched_at": "2026-12-25T21:59:33.364834+00:00",
               "competition": "England League One",
               "metric": 78.0,
               "metric_kind": "model_pct",
@@ -845,7 +845,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1564479&league_id=41",
-              "fetched_at": "2026-12-25T21:34:21.494852+00:00",
+              "fetched_at": "2026-12-25T21:59:28.783056+00:00",
               "competition": "England League One",
               "metric": 67.0,
               "metric_kind": "model_pct",
@@ -872,7 +872,7 @@
     {
       "date": "2026-12-27",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-12-25T21:34:26.380068+00:00",
+      "updated_at": "2026-12-25T21:59:34.127788+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -1039,7 +1039,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-25T21:34:26.380068+00:00",
+    "generated_at": "2026-12-25T21:59:34.127788+00:00",
     "window_from": "2026-12-25",
     "window_through": "2026-12-27",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -6823,14 +6823,14 @@
       "name": "OLBG",
       "status": "ok",
       "collected": 151,
-      "raw_rows": 175,
+      "raw_rows": 174,
       "message": "Recolha concluída",
       "pages": [
         {
           "id": "olbg",
           "url": "https://www.olbg.com/betting-tips/American_Football/11",
           "status": "ok",
-          "raw_rows": 16,
+          "raw_rows": 15,
           "collected": 15,
           "missing_scores": 0,
           "message": "Recolha concluída"
@@ -7051,10 +7051,6 @@
       "detail_limit": 24,
       "indexed_by_date": [
         {
-          "date": "2026-12-25",
-          "fixtures": 1
-        },
-        {
           "date": "2026-12-26",
           "fixtures": 390
         },
@@ -7064,31 +7060,6 @@
         }
       ],
       "indexed_by_sport_date": [
-        {
-          "date": "2026-12-25",
-          "sport": "football",
-          "fixtures": 0
-        },
-        {
-          "date": "2026-12-25",
-          "sport": "tennis",
-          "fixtures": 0
-        },
-        {
-          "date": "2026-12-25",
-          "sport": "basketball",
-          "fixtures": 1
-        },
-        {
-          "date": "2026-12-25",
-          "sport": "hockey",
-          "fixtures": 0
-        },
-        {
-          "date": "2026-12-25",
-          "sport": "american_football",
-          "fixtures": 0
-        },
         {
           "date": "2026-12-26",
           "sport": "football",
@@ -7198,6 +7169,11 @@
           "indexed_fixtures": 5
         },
         {
+          "url": "https://www.betclan.com/predictionsdetails/football/1593726/western-sydney-wanderers-v-newcastle-jets-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
+        },
+        {
           "url": "https://www.betclan.com/predictionsdetails/football/1563354/qpr-v-bristol-city-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
@@ -7233,17 +7209,7 @@
           "collected": 2
         },
         {
-          "url": "https://www.betclan.com/predictionsdetails/football/1593726/western-sydney-wanderers-v-newcastle-jets-prediction-h2h-tip-and-match-preview/",
-          "status": "ok",
-          "collected": 2
-        },
-        {
           "url": "https://www.betclan.com/predictionsdetails/football/1557535/newcastle-v-manchester-city-prediction-h2h-tip-and-match-preview/",
-          "status": "ok",
-          "collected": 2
-        },
-        {
-          "url": "https://www.betclan.com/predictionsdetails/football/1563349/cardiff-v-millwall-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
         },
@@ -7251,6 +7217,11 @@
           "url": "https://www.betclan.com/basketball/predictionsdetails/199419323/OKC-Thunder-vs-MIN-Timberwolves-prediction-h2h-tip-and-match-preview/",
           "status": "partial",
           "collected": 0
+        },
+        {
+          "url": "https://www.betclan.com/predictionsdetails/football/1563349/cardiff-v-millwall-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
         },
         {
           "url": "https://www.betclan.com/basketball/predictionsdetails/199419326/DEN-Nuggets-vs-GS-Warriors-prediction-h2h-tip-and-match-preview/",
@@ -7323,10 +7294,10 @@
     }
   ],
   "request_id": "",
-  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/51851198166",
+  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/51854047779",
   "status": "partial",
   "pipeline_health": {
-    "checked_at": "2026-12-25T21:34:26.380068+00:00",
+    "checked_at": "2026-12-25T21:59:34.127788+00:00",
     "schedule": "13,43 * * * *",
     "timezone": "UTC",
     "workflow_state": "active",
@@ -7343,5 +7314,5 @@
       "runs": "ValueError"
     }
   },
-  "run_event": "schedule"
+  "run_event": "workflow_dispatch"
 }
