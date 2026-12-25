@@ -7681,6 +7681,84 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "cbb98f34da42ae4d",
+      "sport": "football",
+      "home": "Maccabi Netanya",
+      "away": "Hapoel Kfar Saba",
+      "match": "Maccabi Netanya vs Hapoel Kfar Saba",
+      "competition": "Israel State Cup",
+      "kickoff": "2026-12-25T12:00:00+00:00",
+      "market": "FT_1X2",
+      "country": "Desconhecido",
+      "odds": 1.21,
+      "odds_source": "zulubet",
+      "odds_observed_at": "2026-12-25T10:36:00.022280+00:00",
+      "outcome": "HOME",
+      "selection": "Maccabi Netanya vence",
+      "score": 71.8,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Maccabi Netanya",
+          "away": "Hapoel Kfar Saba",
+          "event_date": "2026-12-25",
+          "kickoff": "2026-12-25T12:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.zulubet.com/tips-25-12-2026.html",
+          "fetched_at": "2026-12-25T10:36:00.022280+00:00",
+          "competition": "Israel State Cup",
+          "metric": 83.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.21,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        },
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Maccabi Netanya",
+          "away": "Hapoel Kfar Saba",
+          "event_date": "2026-12-25",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.betclan.com/predictionsdetails/football/1648074/maccabi-netanya-v-hapoel-kfar-saba-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-25T10:36:04.567644+00:00",
+          "competition": "Israel State Cup",
+          "metric": 81.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-25",
+      "first_seen": "2026-12-25T10:36:07.012441+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
@@ -7760,35 +7838,35 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/eng.4/20261219",
-      "checked_at": "2026-12-25T07:35:57.447292+00:00",
+      "checked_at": "2026-12-25T10:36:07.012441+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-25T10:35:57.447292+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-25T13:36:07.012441+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261219",
-      "checked_at": "2026-12-25T07:35:57.447292+00:00",
+      "checked_at": "2026-12-25T10:36:07.012441+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-25T10:35:57.447292+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-25T13:36:07.012441+00:00"
     },
     {
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/19-12-2026",
-      "checked_at": "2026-12-25T07:35:57.447292+00:00",
+      "checked_at": "2026-12-25T10:36:07.012441+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-25T10:35:57.447292+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-25T13:36:07.012441+00:00"
     }
   ],
   "fixture_catalog": {
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
-    "status": "ok",
-    "generated_at": "2026-12-25T10:11:17.549663+00:00",
+    "status": "cached",
+    "generated_at": "2026-12-25T10:36:07.012441+00:00",
     "window_from": "2026-12-25",
     "window_through": "2026-12-27",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -7809,7 +7887,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "ok",
+        "status": "cached",
         "next_check_at": "2026-12-25T16:11:17.549663+00:00",
         "cache_from": "2026-12-25",
         "cache_through": "2027-01-01",
@@ -7827,7 +7905,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "ok",
+        "status": "cached",
         "next_check_at": "2026-12-25T16:11:17.549663+00:00",
         "cache_from": "2026-12-25",
         "cache_through": "2027-01-01",
@@ -7868,17 +7946,9 @@
     "status": "error",
     "reason": "provider_challenge",
     "http_status": 403,
-    "response_type": "html",
     "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
-    "catalogue": {
-      "endpoint": "/api/sports",
-      "status": "error",
-      "reason": "provider_challenge",
-      "http_status": 403,
-      "response_type": "html",
-      "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação."
-    },
-    "searches": [],
-    "next_check_at": "2026-12-25T16:11:17.549663+00:00"
+    "response_type": "html",
+    "next_check_at": "2026-12-25T16:11:17.549663+00:00",
+    "deferred": true
   }
 }
