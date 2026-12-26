@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "timezone": "Europe/Lisbon",
-  "updated_at": "2026-12-26T20:31:18.134086+00:00",
+  "updated_at": "2026-12-26T20:56:18.524371+00:00",
   "schema_version": 1,
   "score_is_probability": false,
   "settings": {
@@ -24,14 +24,14 @@
     "history_min_sample": 30,
     "history_warning_roi": -10
   },
-  "total_collected": 374,
-  "total_eligible": 34,
+  "total_collected": 367,
+  "total_eligible": 30,
   "total_selected": 0,
   "discarded": {
-    "other_day": 217,
+    "other_day": 220,
     "started_or_soon": 50,
     "stale": 0,
-    "threshold": 80,
+    "threshold": 74,
     "conflict": 0,
     "excluded": 0
   },
@@ -42,17 +42,17 @@
   "diagnostics": {
     "coverage": "partial",
     "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
-    "today_forecasts": 157,
-    "today_events": 124,
-    "eligible_forecasts": 34,
-    "eligible_events": 29,
+    "today_forecasts": 147,
+    "today_events": 123,
+    "eligible_forecasts": 30,
+    "eligible_events": 27,
     "threshold_reasons": {
-      "below_source_threshold": 78,
-      "insufficient_votes": 2
+      "below_source_threshold": 73,
+      "insufficient_votes": 1
     },
     "comparison_rejections": {
       "insufficient_sources": 0,
-      "missing_kickoff": 27,
+      "missing_kickoff": 23,
       "odds_filter": 0,
       "below_consensus_score": 0
     },
@@ -60,21 +60,21 @@
     "by_source": [
       {
         "id": "betclan",
-        "collected": 24,
+        "collected": 26,
         "today": 0,
         "eligible": 0
       },
       {
         "id": "olbg",
-        "collected": 139,
+        "collected": 140,
         "today": 4,
         "eligible": 0
       },
       {
         "id": "statarea",
-        "collected": 19,
-        "today": 19,
-        "eligible": 9
+        "collected": 9,
+        "today": 9,
+        "eligible": 5
       },
       {
         "id": "vitibet",
@@ -92,9 +92,9 @@
     "by_sport": [
       {
         "id": "football",
-        "forecasts": 153,
-        "eligible": 34,
-        "events": 120,
+        "forecasts": 143,
+        "eligible": 30,
+        "events": 119,
         "confirmed": 0,
         "sources": [
           "statarea",
@@ -146,7 +146,7 @@
     {
       "date": "2026-12-27",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-12-26T20:31:18.134086+00:00",
+      "updated_at": "2026-12-26T20:56:18.524371+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -169,14 +169,14 @@
         "history_min_sample": 30,
         "history_warning_roi": -10
       },
-      "total_collected": 374,
-      "total_eligible": 18,
+      "total_collected": 367,
+      "total_eligible": 19,
       "total_selected": 0,
       "discarded": {
-        "other_day": 270,
+        "other_day": 260,
         "started_or_soon": 0,
         "stale": 0,
-        "threshold": 86,
+        "threshold": 88,
         "conflict": 0,
         "excluded": 0
       },
@@ -205,7 +205,7 @@
               "market": "MATCH_WINNER",
               "outcome": "HOME",
               "url": "https://www.betclan.com/basketball/predictionsdetails/206560342/Korea-Gas-Corporation-vs-Seoul-Thunders-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-26T20:31:16.930049+00:00",
+              "fetched_at": "2026-12-26T20:56:17.618597+00:00",
               "competition": "Korea KBL",
               "metric": 73.0,
               "metric_kind": "model_pct",
@@ -250,7 +250,7 @@
               "market": "MATCH_WINNER",
               "outcome": "HOME",
               "url": "https://www.betclan.com/basketball/predictionsdetails/206560339/Seoul-Knights-vs-Mobis-Phoebus-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-26T20:31:16.748651+00:00",
+              "fetched_at": "2026-12-26T20:56:17.417111+00:00",
               "competition": "Korea KBL",
               "metric": 73.0,
               "metric_kind": "model_pct",
@@ -261,6 +261,51 @@
               "segment": "open",
               "status": "scheduled",
               "country": "Desconhecido"
+            }
+          ],
+          "status": "awaiting_independent_source",
+          "is_recommendation": false,
+          "fixture_verification": {
+            "source": "openligadb_calendar",
+            "counts_as_prediction": false,
+            "status": "out_of_scope"
+          }
+        },
+        {
+          "sport": "football",
+          "home": "Adelaide United",
+          "away": "Central Coast Mariners",
+          "match": "Adelaide United vs Central Coast Mariners",
+          "kickoff": "2026-12-27T09:00:00+00:00",
+          "country": "Australia",
+          "competition": "Australia A-League",
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "selection": "Mais de 2.5 golos",
+          "odds": null,
+          "source_count": 1,
+          "sources": [
+            {
+              "source": "betclan",
+              "sport": "football",
+              "home": "Adelaide United",
+              "away": "Central Coast Mariners",
+              "event_date": "2026-12-27",
+              "kickoff": null,
+              "market": "FT_TOTAL_2.5",
+              "outcome": "OVER",
+              "url": "https://www.betclan.com/predictionsdetails/football/1593728/adelaide-united-v-central-coast-mariners-prediction-h2h-tip-and-match-preview/",
+              "fetched_at": "2026-12-26T20:56:17.258130+00:00",
+              "competition": "Australia A-League",
+              "metric": 70.0,
+              "metric_kind": "model_pct",
+              "votes_for": 0,
+              "votes_total": 0,
+              "odds": null,
+              "event_id": "",
+              "segment": "open",
+              "status": "scheduled",
+              "country": "Australia"
             }
           ],
           "status": "awaiting_independent_source",
@@ -295,12 +340,12 @@
               "market": "FT_1X2",
               "outcome": "AWAY",
               "url": "https://www.olbg.com/betting-tips/Football/UK/England_Premier_League/Coventry_v_Chelsea/1?event_id=2052323",
-              "fetched_at": "2026-12-26T20:31:08.393929+00:00",
+              "fetched_at": "2026-12-26T20:56:09.965875+00:00",
               "competition": "England Premier League",
-              "metric": 75.0,
+              "metric": 76.0,
               "metric_kind": "vote_pct",
-              "votes_for": 18,
-              "votes_total": 24,
+              "votes_for": 19,
+              "votes_total": 25,
               "odds": 1.7,
               "event_id": "",
               "segment": "open",
@@ -340,7 +385,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.betclan.com/predictionsdetails/football/1601679/mantova-v-padova-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-26T20:31:16.286518+00:00",
+              "fetched_at": "2026-12-26T20:56:17.141843+00:00",
               "competition": "Italy Serie B",
               "metric": 68.0,
               "metric_kind": "model_pct",
@@ -385,7 +430,7 @@
               "market": "FT_1X2",
               "outcome": "AWAY",
               "url": "https://www.betclan.com/predictionsdetails/football/1557529/crystal-palace-v-arsenal-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-26T20:31:16.202524+00:00",
+              "fetched_at": "2026-12-26T20:56:16.680800+00:00",
               "competition": "England Premier League",
               "metric": 68.0,
               "metric_kind": "model_pct",
@@ -412,37 +457,37 @@
       "diagnostics": {
         "coverage": "partial",
         "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
-        "today_forecasts": 104,
-        "today_events": 75,
-        "eligible_forecasts": 18,
-        "eligible_events": 18,
+        "today_forecasts": 107,
+        "today_events": 76,
+        "eligible_forecasts": 19,
+        "eligible_events": 19,
         "threshold_reasons": {
-          "insufficient_votes": 39,
-          "below_source_threshold": 47
+          "insufficient_votes": 40,
+          "below_source_threshold": 48
         },
         "comparison_rejections": {
-          "insufficient_sources": 5,
+          "insufficient_sources": 6,
           "missing_kickoff": 13,
           "odds_filter": 0,
           "below_consensus_score": 0
         },
-        "watchlist_total": 5,
+        "watchlist_total": 6,
         "by_source": [
           {
             "id": "betclan",
-            "collected": 24,
-            "today": 24,
-            "eligible": 4
+            "collected": 26,
+            "today": 26,
+            "eligible": 5
           },
           {
             "id": "olbg",
-            "collected": 139,
-            "today": 43,
+            "collected": 140,
+            "today": 44,
             "eligible": 1
           },
           {
             "id": "statarea",
-            "collected": 19,
+            "collected": 9,
             "today": 0,
             "eligible": 0
           },
@@ -462,9 +507,9 @@
         "by_sport": [
           {
             "id": "football",
-            "forecasts": 74,
-            "eligible": 16,
-            "events": 49,
+            "forecasts": 77,
+            "eligible": 17,
+            "events": 50,
             "confirmed": 0,
             "sources": [
               "betclan",
@@ -523,7 +568,7 @@
     {
       "date": "2026-12-28",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-12-26T20:31:18.134086+00:00",
+      "updated_at": "2026-12-26T20:56:18.524371+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -546,14 +591,14 @@
         "history_min_sample": 30,
         "history_warning_roi": -10
       },
-      "total_collected": 374,
+      "total_collected": 367,
       "total_eligible": 4,
       "total_selected": 0,
       "discarded": {
-        "other_day": 346,
+        "other_day": 338,
         "started_or_soon": 0,
         "stale": 0,
-        "threshold": 24,
+        "threshold": 25,
         "conflict": 0,
         "excluded": 0
       },
@@ -563,12 +608,12 @@
       "diagnostics": {
         "coverage": "partial",
         "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
-        "today_forecasts": 28,
-        "today_events": 27,
+        "today_forecasts": 29,
+        "today_events": 28,
         "eligible_forecasts": 4,
         "eligible_events": 4,
         "threshold_reasons": {
-          "insufficient_votes": 7,
+          "insufficient_votes": 8,
           "below_source_threshold": 17
         },
         "comparison_rejections": {
@@ -581,19 +626,19 @@
         "by_source": [
           {
             "id": "betclan",
-            "collected": 24,
+            "collected": 26,
             "today": 0,
             "eligible": 0
           },
           {
             "id": "olbg",
-            "collected": 139,
-            "today": 7,
+            "collected": 140,
+            "today": 8,
             "eligible": 0
           },
           {
             "id": "statarea",
-            "collected": 19,
+            "collected": 9,
             "today": 0,
             "eligible": 0
           },
@@ -613,9 +658,9 @@
         "by_sport": [
           {
             "id": "football",
-            "forecasts": 25,
+            "forecasts": 26,
             "eligible": 4,
-            "events": 24,
+            "events": 25,
             "confirmed": 0,
             "sources": [
               "olbg",
@@ -690,7 +735,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-26T20:31:18.134086+00:00",
+    "generated_at": "2026-12-26T20:56:18.524371+00:00",
     "window_from": "2026-12-26",
     "window_through": "2026-12-28",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -7137,7 +7182,7 @@
       "resource": "soccer/all/20261224",
       "checked_at": "2026-12-26T20:31:18.134086+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-26T23:31:18.134086+00:00"
     },
     {
@@ -7164,7 +7209,7 @@
       "resource": "soccer/all/20261220",
       "checked_at": "2026-12-26T20:31:18.134086+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-26T23:31:18.134086+00:00"
     },
     {
@@ -7191,7 +7236,7 @@
       "resource": "zulubet/20-12-2026",
       "checked_at": "2026-12-26T20:31:18.134086+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-26T23:31:18.134086+00:00"
     },
     {
@@ -7237,7 +7282,7 @@
       "id": "olbg",
       "name": "OLBG",
       "status": "ok",
-      "collected": 139,
+      "collected": 140,
       "raw_rows": 198,
       "message": "Recolha concluída",
       "pages": [
@@ -7264,7 +7309,7 @@
           "url": "https://www.olbg.com/betting-tips/Football/1",
           "status": "ok",
           "raw_rows": 100,
-          "collected": 85,
+          "collected": 86,
           "missing_scores": 0,
           "message": "Recolha concluída"
         },
@@ -7429,7 +7474,7 @@
       "id": "statarea",
       "name": "Statarea",
       "status": "ok",
-      "collected": 19,
+      "collected": 9,
       "raw_rows": 48,
       "message": "Recolha concluída",
       "pages": [
@@ -7438,13 +7483,13 @@
           "url": "https://www.statarea.com/olddevices/prediction/2026-12-26/",
           "status": "ok",
           "raw_rows": 48,
-          "collected": 19,
+          "collected": 9,
           "missing_scores": 0,
           "message": "Recolha concluída"
         }
       ],
-      "today": 19,
-      "eligible": 9
+      "today": 9,
+      "eligible": 5
     },
     {
       "id": "api_football",
@@ -7460,7 +7505,7 @@
       "id": "betclan",
       "name": "BetClan",
       "status": "partial",
-      "collected": 24,
+      "collected": 26,
       "raw_rows": 747,
       "details_requested": 24,
       "detail_limit": 24,
@@ -7633,7 +7678,12 @@
           "collected": 0
         },
         {
-          "url": "https://www.betclan.com/predictionsdetails/football/1601679/mantova-v-padova-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/predictionsdetails/football/1593728/adelaide-united-v-central-coast-mariners-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
+        },
+        {
+          "url": "https://www.betclan.com/predictionsdetails/football/1601680/modena-v-palermo-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
         },
@@ -7653,12 +7703,7 @@
           "collected": 2
         },
         {
-          "url": "https://www.betclan.com/predictionsdetails/football/1601680/modena-v-palermo-prediction-h2h-tip-and-match-preview/",
-          "status": "ok",
-          "collected": 2
-        },
-        {
-          "url": "https://www.betclan.com/predictionsdetails/football/1601682/sudtirol-v-carrarese-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/predictionsdetails/football/1601679/mantova-v-padova-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
         },
@@ -7668,12 +7713,17 @@
           "collected": 1
         },
         {
-          "url": "https://www.betclan.com/basketball/predictionsdetails/206560342/Korea-Gas-Corporation-vs-Seoul-Thunders-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/basketball/predictionsdetails/206716075/Changwon-Sakers-vs-Goyang-Sky-Gunners-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 1
         },
         {
-          "url": "https://www.betclan.com/basketball/predictionsdetails/206716075/Changwon-Sakers-vs-Goyang-Sky-Gunners-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/predictionsdetails/football/1601682/sudtirol-v-carrarese-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
+        },
+        {
+          "url": "https://www.betclan.com/basketball/predictionsdetails/206560342/Korea-Gas-Corporation-vs-Seoul-Thunders-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 1
         },
@@ -7726,11 +7776,6 @@
           "url": "https://www.betclan.com/icehockey/predictionsdetails/206748436/UTA-Mammoth-vs-LA-Kings-prediction-h2h-tip-and-match-preview/",
           "status": "partial",
           "collected": 0
-        },
-        {
-          "url": "https://www.betclan.com/icehockey/predictionsdetails/206748009/DET-Red-Wings-vs-NSH-Predators-prediction-h2h-tip-and-match-preview/",
-          "status": "partial",
-          "collected": 0
         }
       ],
       "today": 0,
@@ -7738,10 +7783,10 @@
     }
   ],
   "request_id": "",
-  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/52004435300",
+  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/52007356933",
   "status": "partial",
   "pipeline_health": {
-    "checked_at": "2026-12-26T20:31:18.134086+00:00",
+    "checked_at": "2026-12-26T20:56:18.524371+00:00",
     "schedule": "13,43 * * * *",
     "timezone": "UTC",
     "workflow_state": "active",
