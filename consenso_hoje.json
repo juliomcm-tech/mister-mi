@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "timezone": "Europe/Lisbon",
-  "updated_at": "2026-12-27T07:55:55.476029+00:00",
+  "updated_at": "2026-12-27T08:20:35.832537+00:00",
   "schema_version": 1,
   "score_is_probability": false,
   "settings": {
@@ -24,33 +24,201 @@
     "history_min_sample": 30,
     "history_warning_roi": -10
   },
-  "total_collected": 292,
-  "total_eligible": 73,
-  "total_selected": 0,
+  "total_collected": 340,
+  "total_eligible": 90,
+  "total_selected": 4,
   "discarded": {
-    "other_day": 125,
-    "started_or_soon": 0,
+    "other_day": 128,
+    "started_or_soon": 1,
     "stale": 0,
-    "threshold": 94,
+    "threshold": 121,
     "conflict": 0,
     "excluded": 0
   },
-  "data": [],
-  "watchlist": [
+  "data": [
     {
+      "id": "0a12ac964dd2ceb7",
+      "sport": "football",
+      "home": "Ratchaburi",
+      "away": "Rasi Salai United",
+      "match": "Ratchaburi vs Rasi Salai United",
+      "competition": "Thailand Thai League 1",
+      "kickoff": "2026-12-27T11:00:00+00:00",
+      "market": "FT_1X2",
+      "country": "Thailand",
+      "odds": null,
+      "odds_source": null,
+      "odds_observed_at": null,
+      "outcome": "HOME",
+      "selection": "Ratchaburi vence",
+      "score": 71.9,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Ratchaburi",
+          "away": "Rasi Salai United",
+          "event_date": "2026-12-27",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.betclan.com/predictionsdetails/football/1598129/ratchaburi-v-rasi-salai-united-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-27T08:20:35.529341+00:00",
+          "competition": "Thailand Thai League 1",
+          "metric": 86.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Thailand"
+        },
+        {
+          "source": "vitibet",
+          "sport": "football",
+          "home": "Ratchaburi",
+          "away": "Rasi Salai United",
+          "event_date": "2026-12-27",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1598129&league_id=296",
+          "fetched_at": "2026-12-27T08:20:21.757305+00:00",
+          "competition": "Thailand Thai Premier League",
+          "metric": 79.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Thailand"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    },
+    {
+      "id": "05aaea875d2cac2b",
+      "sport": "football",
+      "home": "Al-Sailiya",
+      "away": "Muaither SC",
+      "match": "Al-Sailiya vs Muaither SC",
+      "competition": "Qatar QSL Cup",
+      "kickoff": "2026-12-27T15:30:00+00:00",
+      "market": "FT_1X2",
+      "country": "Desconhecido",
+      "odds": 1.37,
+      "odds_source": "zulubet",
+      "odds_observed_at": "2026-12-27T08:20:20.119068+00:00",
+      "outcome": "AWAY",
+      "selection": "Muaither SC vence",
+      "score": 70.8,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Al-Sailiya",
+          "away": "Muaither SC",
+          "event_date": "2026-12-27",
+          "kickoff": "2026-12-27T15:30:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.zulubet.com/tips-27-12-2026.html",
+          "fetched_at": "2026-12-27T08:20:20.119068+00:00",
+          "competition": "Qatar QSL Cup",
+          "metric": 77.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.37,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        },
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Al-Sailiya",
+          "away": "Muaither SC",
+          "event_date": "2026-12-27",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.betclan.com/predictionsdetails/football/1639161/al-sailiya-v-muaither-sc-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-27T08:20:34.838901+00:00",
+          "competition": "Qatar QSL Cup",
+          "metric": 70.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    },
+    {
+      "id": "66cba1c2d040b320",
       "sport": "football",
       "home": "Crystal Palace",
       "away": "Arsenal",
       "match": "Crystal Palace vs Arsenal",
-      "kickoff": "2026-12-27T19:00:00+00:00",
-      "country": "England",
       "competition": "England Premier League",
+      "kickoff": "2026-12-27T19:00:00+00:00",
       "market": "FT_1X2",
+      "country": "England",
+      "odds": 1.38,
+      "odds_source": "zulubet",
+      "odds_observed_at": "2026-12-27T08:20:20.119068+00:00",
       "outcome": "AWAY",
       "selection": "Arsenal vence",
-      "odds": null,
-      "source_count": 1,
+      "score": 70.8,
+      "tier": "silver",
+      "source_count": 2,
       "sources": [
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Crystal Palace",
+          "away": "Arsenal",
+          "event_date": "2026-12-27",
+          "kickoff": "2026-12-27T19:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.zulubet.com/tips-27-12-2026.html",
+          "fetched_at": "2026-12-27T08:20:20.119068+00:00",
+          "competition": "England Premier League",
+          "metric": 79.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.38,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "England"
+        },
         {
           "source": "betclan",
           "sport": "football",
@@ -61,7 +229,7 @@
           "market": "FT_1X2",
           "outcome": "AWAY",
           "url": "https://www.betclan.com/predictionsdetails/football/1557529/crystal-palace-v-arsenal-prediction-h2h-tip-and-match-preview/",
-          "fetched_at": "2026-12-27T07:55:55.444448+00:00",
+          "fetched_at": "2026-12-27T08:20:34.992329+00:00",
           "competition": "England Premier League",
           "metric": 68.0,
           "metric_kind": "model_pct",
@@ -72,6 +240,438 @@
           "segment": "open",
           "status": "scheduled",
           "country": "England"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    },
+    {
+      "id": "0690969a90b15864",
+      "sport": "football",
+      "home": "Al-Gharafa",
+      "away": "Al Ahli Doha",
+      "match": "Al-Gharafa vs Al Ahli Doha",
+      "competition": "Qatar QSL Cup",
+      "kickoff": "2026-12-27T13:00:00+00:00",
+      "market": "FT_TOTAL_2.5",
+      "country": "Desconhecido",
+      "odds": null,
+      "odds_source": null,
+      "odds_observed_at": null,
+      "outcome": "OVER",
+      "selection": "Mais de 2.5 golos",
+      "score": 70.3,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Al-Gharafa",
+          "away": "Al Ahli Doha",
+          "event_date": "2026-12-27",
+          "kickoff": null,
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.betclan.com/predictionsdetails/football/1639158/al-gharafa-v-al-ahli-doha-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-27T08:20:34.594014+00:00",
+          "competition": "Qatar QSL Cup",
+          "metric": 69.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        },
+        {
+          "source": "statarea",
+          "sport": "football",
+          "home": "Al-Gharafa",
+          "away": "Al-Ahli Doha",
+          "event_date": "2026-12-27",
+          "kickoff": null,
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.statarea.com/olddevices/prediction/2026-12-27/",
+          "fetched_at": "2026-12-27T08:20:23.163220+00:00",
+          "competition": "Qatar Qsl Cup",
+          "metric": 69.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    }
+  ],
+  "watchlist": [
+    {
+      "sport": "football",
+      "home": "Ratchaburi",
+      "away": "Rasi Salai United",
+      "match": "Ratchaburi vs Rasi Salai United",
+      "kickoff": "2026-12-27T11:00:00+00:00",
+      "country": "Thailand",
+      "competition": "Thailand Thai League 1",
+      "market": "FT_TOTAL_2.5",
+      "outcome": "OVER",
+      "selection": "Mais de 2.5 golos",
+      "odds": null,
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Ratchaburi",
+          "away": "Rasi Salai United",
+          "event_date": "2026-12-27",
+          "kickoff": null,
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.betclan.com/predictionsdetails/football/1598129/ratchaburi-v-rasi-salai-united-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-27T08:20:35.529341+00:00",
+          "competition": "Thailand Thai League 1",
+          "metric": 84.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Thailand"
+        }
+      ],
+      "status": "awaiting_independent_source",
+      "is_recommendation": false,
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    },
+    {
+      "sport": "football",
+      "home": "Heart Of Midlothian",
+      "away": "Hibernian",
+      "match": "Heart Of Midlothian vs Hibernian",
+      "kickoff": "2026-12-27T12:00:00+00:00",
+      "country": "Scotland",
+      "competition": "Scotland Premiership",
+      "market": "FT_1X2",
+      "outcome": "HOME",
+      "selection": "Heart Of Midlothian vence",
+      "odds": 1.55,
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Heart Of Midlothian",
+          "away": "Hibernian",
+          "event_date": "2026-12-27",
+          "kickoff": "2026-12-27T12:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.zulubet.com/tips-27-12-2026.html",
+          "fetched_at": "2026-12-27T08:20:20.119068+00:00",
+          "competition": "Scotland Premiership",
+          "metric": 73.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.55,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Scotland"
+        }
+      ],
+      "status": "awaiting_independent_source",
+      "is_recommendation": false,
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    },
+    {
+      "sport": "football",
+      "home": "Heart Of Midlothian",
+      "away": "Hibernian",
+      "match": "Heart Of Midlothian vs Hibernian",
+      "kickoff": "2026-12-27T12:00:00+00:00",
+      "country": "Scotland",
+      "competition": "Scotland Premiership",
+      "market": "FT_TOTAL_2.5",
+      "outcome": "OVER",
+      "selection": "Mais de 2.5 golos",
+      "odds": null,
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Heart Of Midlothian",
+          "away": "Hibernian",
+          "event_date": "2026-12-27",
+          "kickoff": null,
+          "market": "FT_TOTAL_2.5",
+          "outcome": "OVER",
+          "url": "https://www.betclan.com/predictionsdetails/football/1556745/heart-of-midlothian-v-hibernian-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-27T08:20:35.066541+00:00",
+          "competition": "Scotland Premiership",
+          "metric": 66.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Scotland"
+        }
+      ],
+      "status": "awaiting_independent_source",
+      "is_recommendation": false,
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    },
+    {
+      "sport": "football",
+      "home": "Al-Gharafa",
+      "away": "Al Ahli Doha ★",
+      "match": "Al-Gharafa vs Al Ahli Doha ★",
+      "kickoff": "2026-12-27T13:00:00+00:00",
+      "country": "Desconhecido",
+      "competition": "Qatar QSL Cup",
+      "market": "FT_1X2",
+      "outcome": "AWAY",
+      "selection": "Al Ahli Doha ★ vence",
+      "odds": 1.47,
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Al-Gharafa",
+          "away": "Al Ahli Doha ★",
+          "event_date": "2026-12-27",
+          "kickoff": "2026-12-27T13:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.zulubet.com/tips-27-12-2026.html",
+          "fetched_at": "2026-12-27T08:20:20.119068+00:00",
+          "competition": "Qatar QSL Cup",
+          "metric": 75.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.47,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "status": "awaiting_independent_source",
+      "is_recommendation": false,
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    },
+    {
+      "sport": "football",
+      "home": "Al-Gharafa",
+      "away": "Al-Ahli Doha",
+      "match": "Al-Gharafa vs Al-Ahli Doha",
+      "kickoff": "2026-12-27T13:00:00+00:00",
+      "country": "Desconhecido",
+      "competition": "Qatar Qsl Cup",
+      "market": "FT_BTTS",
+      "outcome": "YES",
+      "selection": "Ambas marcam: sim",
+      "odds": null,
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "statarea",
+          "sport": "football",
+          "home": "Al-Gharafa",
+          "away": "Al-Ahli Doha",
+          "event_date": "2026-12-27",
+          "kickoff": null,
+          "market": "FT_BTTS",
+          "outcome": "YES",
+          "url": "https://www.statarea.com/olddevices/prediction/2026-12-27/",
+          "fetched_at": "2026-12-27T08:20:23.163220+00:00",
+          "competition": "Qatar Qsl Cup",
+          "metric": 69.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "status": "awaiting_independent_source",
+      "is_recommendation": false,
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    },
+    {
+      "sport": "football",
+      "home": "Al-Gharafa",
+      "away": "Al-Ahli Doha",
+      "match": "Al-Gharafa vs Al-Ahli Doha",
+      "kickoff": "2026-12-27T13:00:00+00:00",
+      "country": "Desconhecido",
+      "competition": "Qatar Qsl Cup",
+      "market": "FT_TOTAL_1.5",
+      "outcome": "OVER",
+      "selection": "Mais de 1.5 golos",
+      "odds": null,
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "statarea",
+          "sport": "football",
+          "home": "Al-Gharafa",
+          "away": "Al-Ahli Doha",
+          "event_date": "2026-12-27",
+          "kickoff": null,
+          "market": "FT_TOTAL_1.5",
+          "outcome": "OVER",
+          "url": "https://www.statarea.com/olddevices/prediction/2026-12-27/",
+          "fetched_at": "2026-12-27T08:20:23.163220+00:00",
+          "competition": "Qatar Qsl Cup",
+          "metric": 89.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "status": "awaiting_independent_source",
+      "is_recommendation": false,
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    },
+    {
+      "sport": "basketball",
+      "home": "Basket Osasco",
+      "away": "Franca",
+      "match": "Basket Osasco vs Franca",
+      "kickoff": "2026-12-27T14:00:00+00:00",
+      "country": "Brazil",
+      "competition": "Brazil NBB",
+      "market": "MATCH_WINNER",
+      "outcome": "AWAY",
+      "selection": "Franca vence",
+      "odds": null,
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "betclan",
+          "sport": "basketball",
+          "home": "Basket Osasco",
+          "away": "Franca",
+          "event_date": "2026-12-27",
+          "kickoff": "2026-12-27T14:00:00+00:00",
+          "market": "MATCH_WINNER",
+          "outcome": "AWAY",
+          "url": "https://www.betclan.com/basketball/predictionsdetails/206593629/Basket-Osasco-vs-Franca-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-27T08:20:35.104628+00:00",
+          "competition": "Brazil NBB",
+          "metric": 89.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Brazil"
+        }
+      ],
+      "status": "awaiting_independent_source",
+      "is_recommendation": false,
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      }
+    },
+    {
+      "sport": "basketball",
+      "home": "Corinthians",
+      "away": "Uniao Corinthians",
+      "match": "Corinthians vs Uniao Corinthians",
+      "kickoff": "2026-12-27T14:00:00+00:00",
+      "country": "Brazil",
+      "competition": "Brazil NBB",
+      "market": "MATCH_WINNER",
+      "outcome": "HOME",
+      "selection": "Corinthians vence",
+      "odds": null,
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "betclan",
+          "sport": "basketball",
+          "home": "Corinthians",
+          "away": "Uniao Corinthians",
+          "event_date": "2026-12-27",
+          "kickoff": "2026-12-27T14:00:00+00:00",
+          "market": "MATCH_WINNER",
+          "outcome": "HOME",
+          "url": "https://www.betclan.com/basketball/predictionsdetails/206593613/Corinthians-vs-Uniao-Corinthians-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-27T08:20:34.805159+00:00",
+          "competition": "Brazil NBB",
+          "metric": 65.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Brazil"
         }
       ],
       "status": "awaiting_independent_source",
@@ -88,32 +688,33 @@
   "diagnostics": {
     "coverage": "partial",
     "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
-    "today_forecasts": 167,
-    "today_events": 58,
-    "eligible_forecasts": 73,
-    "eligible_events": 38,
+    "today_forecasts": 212,
+    "today_events": 75,
+    "eligible_forecasts": 90,
+    "eligible_events": 46,
     "threshold_reasons": {
+      "insufficient_votes": 15,
       "missing_metric": 3,
-      "below_source_threshold": 91
+      "below_source_threshold": 103
     },
     "comparison_rejections": {
-      "insufficient_sources": 1,
-      "missing_kickoff": 71,
+      "insufficient_sources": 18,
+      "missing_kickoff": 61,
       "odds_filter": 0,
       "below_consensus_score": 0
     },
-    "watchlist_total": 1,
+    "watchlist_total": 18,
     "by_source": [
       {
         "id": "betclan",
-        "collected": 4,
-        "today": 4,
-        "eligible": 1
+        "collected": 25,
+        "today": 25,
+        "eligible": 14
       },
       {
         "id": "olbg",
-        "collected": 17,
-        "today": 0,
+        "collected": 35,
+        "today": 15,
         "eligible": 0
       },
       {
@@ -133,20 +734,27 @@
         "collected": 145,
         "today": 37,
         "eligible": 13
+      },
+      {
+        "id": "zulubet",
+        "collected": 9,
+        "today": 9,
+        "eligible": 4
       }
     ],
     "by_sport": [
       {
         "id": "football",
-        "forecasts": 167,
-        "eligible": 73,
-        "events": 58,
-        "confirmed": 0,
+        "forecasts": 190,
+        "eligible": 84,
+        "events": 60,
+        "confirmed": 4,
         "sources": [
           "betclan",
           "protipster",
           "statarea",
-          "vitibet"
+          "vitibet",
+          "zulubet"
         ]
       },
       {
@@ -159,11 +767,14 @@
       },
       {
         "id": "basketball",
-        "forecasts": 0,
-        "eligible": 0,
-        "events": 0,
+        "forecasts": 14,
+        "eligible": 6,
+        "events": 7,
         "confirmed": 0,
-        "sources": []
+        "sources": [
+          "betclan",
+          "olbg"
+        ]
       },
       {
         "id": "hockey",
@@ -175,11 +786,13 @@
       },
       {
         "id": "american_football",
-        "forecasts": 0,
+        "forecasts": 8,
         "eligible": 0,
-        "events": 0,
+        "events": 8,
         "confirmed": 0,
-        "sources": []
+        "sources": [
+          "olbg"
+        ]
       }
     ]
   },
@@ -187,7 +800,7 @@
     {
       "date": "2026-12-28",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-12-27T07:55:55.476029+00:00",
+      "updated_at": "2026-12-27T08:20:35.832537+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -210,14 +823,14 @@
         "history_min_sample": 30,
         "history_warning_roi": -10
       },
-      "total_collected": 292,
+      "total_collected": 340,
       "total_eligible": 7,
       "total_selected": 0,
       "discarded": {
-        "other_day": 256,
+        "other_day": 303,
         "started_or_soon": 0,
         "stale": 0,
-        "threshold": 29,
+        "threshold": 30,
         "conflict": 0,
         "excluded": 0
       },
@@ -227,11 +840,12 @@
       "diagnostics": {
         "coverage": "partial",
         "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
-        "today_forecasts": 36,
-        "today_events": 36,
+        "today_forecasts": 37,
+        "today_events": 37,
         "eligible_forecasts": 7,
         "eligible_events": 7,
         "threshold_reasons": {
+          "insufficient_votes": 1,
           "below_source_threshold": 29
         },
         "comparison_rejections": {
@@ -244,14 +858,14 @@
         "by_source": [
           {
             "id": "betclan",
-            "collected": 4,
+            "collected": 25,
             "today": 0,
             "eligible": 0
           },
           {
             "id": "olbg",
-            "collected": 17,
-            "today": 0,
+            "collected": 35,
+            "today": 1,
             "eligible": 0
           },
           {
@@ -271,6 +885,12 @@
             "collected": 145,
             "today": 36,
             "eligible": 7
+          },
+          {
+            "id": "zulubet",
+            "collected": 9,
+            "today": 0,
+            "eligible": 0
           }
         ],
         "by_sport": [
@@ -310,11 +930,13 @@
           },
           {
             "id": "american_football",
-            "forecasts": 0,
+            "forecasts": 1,
             "eligible": 0,
-            "events": 0,
+            "events": 1,
             "confirmed": 0,
-            "sources": []
+            "sources": [
+              "olbg"
+            ]
           }
         ]
       },
@@ -328,7 +950,7 @@
     {
       "date": "2026-12-29",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-12-27T07:55:55.476029+00:00",
+      "updated_at": "2026-12-27T08:20:35.832537+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -351,14 +973,14 @@
         "history_min_sample": 30,
         "history_warning_roi": -10
       },
-      "total_collected": 292,
+      "total_collected": 340,
       "total_eligible": 7,
       "total_selected": 0,
       "discarded": {
-        "other_day": 249,
+        "other_day": 296,
         "started_or_soon": 0,
         "stale": 0,
-        "threshold": 36,
+        "threshold": 37,
         "conflict": 0,
         "excluded": 0
       },
@@ -368,11 +990,12 @@
       "diagnostics": {
         "coverage": "partial",
         "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
-        "today_forecasts": 43,
-        "today_events": 43,
+        "today_forecasts": 44,
+        "today_events": 44,
         "eligible_forecasts": 7,
         "eligible_events": 7,
         "threshold_reasons": {
+          "insufficient_votes": 1,
           "below_source_threshold": 36
         },
         "comparison_rejections": {
@@ -385,14 +1008,14 @@
         "by_source": [
           {
             "id": "betclan",
-            "collected": 4,
+            "collected": 25,
             "today": 0,
             "eligible": 0
           },
           {
             "id": "olbg",
-            "collected": 17,
-            "today": 0,
+            "collected": 35,
+            "today": 1,
             "eligible": 0
           },
           {
@@ -412,6 +1035,12 @@
             "collected": 145,
             "today": 43,
             "eligible": 7
+          },
+          {
+            "id": "zulubet",
+            "collected": 9,
+            "today": 0,
+            "eligible": 0
           }
         ],
         "by_sport": [
@@ -451,11 +1080,13 @@
           },
           {
             "id": "american_football",
-            "forecasts": 0,
+            "forecasts": 1,
             "eligible": 0,
-            "events": 0,
+            "events": 1,
             "confirmed": 0,
-            "sources": []
+            "sources": [
+              "olbg"
+            ]
           }
         ]
       },
@@ -489,7 +1120,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-27T07:55:55.476029+00:00",
+    "generated_at": "2026-12-27T08:20:35.832537+00:00",
     "window_from": "2026-12-27",
     "window_through": "2026-12-29",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -558,11 +1189,11 @@
   },
   "performance": {
     "overall": {
-      "total": 99,
+      "total": 101,
       "settled": 83,
       "wins": 64,
       "losses": 19,
-      "pending": 16,
+      "pending": 18,
       "void": 0,
       "hit_rate": 77.1,
       "hit_rate_interval_95": [
@@ -579,11 +1210,11 @@
     "by_sport": [
       {
         "key": "football",
-        "total": 98,
+        "total": 100,
         "settled": 83,
         "wins": 64,
         "losses": 19,
-        "pending": 15,
+        "pending": 17,
         "void": 0,
         "hit_rate": 77.1,
         "hit_rate_interval_95": [
@@ -681,11 +1312,11 @@
       },
       {
         "key": "England",
-        "total": 18,
+        "total": 19,
         "settled": 14,
         "wins": 11,
         "losses": 3,
-        "pending": 4,
+        "pending": 5,
         "void": 0,
         "hit_rate": 78.6,
         "hit_rate_interval_95": [
@@ -901,11 +1532,11 @@
       },
       {
         "key": "Thailand",
-        "total": 2,
+        "total": 3,
         "settled": 2,
         "wins": 1,
         "losses": 1,
-        "pending": 0,
+        "pending": 1,
         "void": 0,
         "hit_rate": 50.0,
         "hit_rate_interval_95": [
@@ -983,11 +1614,11 @@
     "by_market": [
       {
         "key": "FT_1X2",
-        "total": 80,
+        "total": 82,
         "settled": 70,
         "wins": 55,
         "losses": 15,
-        "pending": 10,
+        "pending": 12,
         "void": 0,
         "hit_rate": 78.6,
         "hit_rate_interval_95": [
@@ -1112,11 +1743,11 @@
       {
         "sport": "football",
         "country": "England",
-        "total": 18,
+        "total": 19,
         "settled": 14,
         "wins": 11,
         "losses": 3,
-        "pending": 4,
+        "pending": 5,
         "void": 0,
         "hit_rate": 78.6,
         "hit_rate_interval_95": [
@@ -1354,11 +1985,11 @@
       {
         "sport": "football",
         "country": "Thailand",
-        "total": 2,
+        "total": 3,
         "settled": 2,
         "wins": 1,
         "losses": 1,
-        "pending": 0,
+        "pending": 1,
         "void": 0,
         "hit_rate": 50.0,
         "hit_rate_interval_95": [
@@ -1489,11 +2120,11 @@
       },
       {
         "key": "England Premier League",
-        "total": 5,
+        "total": 6,
         "settled": 5,
         "wins": 3,
         "losses": 2,
-        "pending": 0,
+        "pending": 1,
         "void": 0,
         "hit_rate": 60.0,
         "hit_rate_interval_95": [
@@ -1648,6 +2279,26 @@
         "sufficient_sample": false
       },
       {
+        "key": "Thailand Thai League 1",
+        "total": 3,
+        "settled": 2,
+        "wins": 1,
+        "losses": 1,
+        "pending": 1,
+        "void": 0,
+        "hit_rate": 50.0,
+        "hit_rate_interval_95": [
+          9.5,
+          90.5
+        ],
+        "priced_settled": 2,
+        "odds_coverage": 100.0,
+        "paper_profit_units": -0.79,
+        "paper_roi_pct": -39.5,
+        "paper_max_drawdown_units": 1.0,
+        "sufficient_sample": false
+      },
+      {
         "key": "England Championship",
         "total": 2,
         "settled": 2,
@@ -1724,26 +2375,6 @@
         "odds_coverage": 100.0,
         "paper_profit_units": -0.55,
         "paper_roi_pct": -27.5,
-        "paper_max_drawdown_units": 1.0,
-        "sufficient_sample": false
-      },
-      {
-        "key": "Thailand Thai League 1",
-        "total": 2,
-        "settled": 2,
-        "wins": 1,
-        "losses": 1,
-        "pending": 0,
-        "void": 0,
-        "hit_rate": 50.0,
-        "hit_rate_interval_95": [
-          9.5,
-          90.5
-        ],
-        "priced_settled": 2,
-        "odds_coverage": 100.0,
-        "paper_profit_units": -0.79,
-        "paper_roi_pct": -39.5,
         "paper_max_drawdown_units": 1.0,
         "sufficient_sample": false
       },
@@ -2571,11 +3202,11 @@
     "by_sources": [
       {
         "key": "betclan + zulubet",
-        "total": 32,
+        "total": 33,
         "settled": 28,
         "wins": 22,
         "losses": 6,
-        "pending": 4,
+        "pending": 5,
         "void": 0,
         "hit_rate": 78.6,
         "hit_rate_interval_95": [
@@ -2631,11 +3262,11 @@
       },
       {
         "key": "betclan + vitibet",
-        "total": 6,
+        "total": 7,
         "settled": 6,
         "wins": 4,
         "losses": 2,
-        "pending": 0,
+        "pending": 1,
         "void": 0,
         "hit_rate": 66.7,
         "hit_rate_interval_95": [
@@ -2853,11 +3484,11 @@
     "by_tier": [
       {
         "key": "silver",
-        "total": 75,
+        "total": 77,
         "settled": 60,
         "wins": 46,
         "losses": 14,
-        "pending": 15,
+        "pending": 17,
         "void": 0,
         "hit_rate": 76.7,
         "hit_rate_interval_95": [
@@ -2895,11 +3526,11 @@
     "by_score_band": [
       {
         "key": "70–74",
-        "total": 73,
+        "total": 75,
         "settled": 58,
         "wins": 46,
         "losses": 12,
-        "pending": 15,
+        "pending": 17,
         "void": 0,
         "hit_rate": 79.3,
         "hit_rate_interval_95": [
@@ -2978,15 +3609,71 @@
       "days": [
         {
           "date": "2026-12-27",
-          "picks": 2,
+          "picks": 4,
           "wins": 0,
           "losses": 0,
-          "pending": 2,
+          "pending": 4,
           "void": 0,
           "status": "pending",
           "late": 0,
           "combined_odds": null,
           "items": [
+            {
+              "match": "Ratchaburi vs Rasi Salai United",
+              "selection": "Ratchaburi vence",
+              "competition": "Thailand Thai League 1",
+              "kickoff": "2026-12-27T11:00:00+00:00",
+              "odds": null,
+              "result": "pending",
+              "final_score": null,
+              "sources": [
+                {
+                  "source": "betclan",
+                  "sport": "football",
+                  "home": "Ratchaburi",
+                  "away": "Rasi Salai United",
+                  "event_date": "2026-12-27",
+                  "kickoff": null,
+                  "market": "FT_1X2",
+                  "outcome": "HOME",
+                  "url": "https://www.betclan.com/predictionsdetails/football/1598129/ratchaburi-v-rasi-salai-united-prediction-h2h-tip-and-match-preview/",
+                  "fetched_at": "2026-12-27T08:20:35.529341+00:00",
+                  "competition": "Thailand Thai League 1",
+                  "metric": 86.0,
+                  "metric_kind": "model_pct",
+                  "votes_for": 0,
+                  "votes_total": 0,
+                  "odds": null,
+                  "event_id": "",
+                  "segment": "open",
+                  "status": "scheduled",
+                  "country": "Thailand"
+                },
+                {
+                  "source": "vitibet",
+                  "sport": "football",
+                  "home": "Ratchaburi",
+                  "away": "Rasi Salai United",
+                  "event_date": "2026-12-27",
+                  "kickoff": null,
+                  "market": "FT_1X2",
+                  "outcome": "HOME",
+                  "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1598129&league_id=296",
+                  "fetched_at": "2026-12-27T08:20:21.757305+00:00",
+                  "competition": "Thailand Thai Premier League",
+                  "metric": 79.0,
+                  "metric_kind": "model_pct",
+                  "votes_for": 0,
+                  "votes_total": 0,
+                  "odds": null,
+                  "event_id": "",
+                  "segment": "open",
+                  "status": "scheduled",
+                  "country": "Thailand"
+                }
+              ],
+              "tier": "silver"
+            },
             {
               "match": "Al-Gharafa vs Al Ahli Doha",
               "selection": "Mais de 2.5 golos",
@@ -3095,6 +3782,62 @@
                   "segment": "open",
                   "status": "scheduled",
                   "country": "Desconhecido"
+                }
+              ],
+              "tier": "silver"
+            },
+            {
+              "match": "Crystal Palace vs Arsenal",
+              "selection": "Arsenal vence",
+              "competition": "England Premier League",
+              "kickoff": "2026-12-27T19:00:00+00:00",
+              "odds": 1.38,
+              "result": "pending",
+              "final_score": null,
+              "sources": [
+                {
+                  "source": "zulubet",
+                  "sport": "football",
+                  "home": "Crystal Palace",
+                  "away": "Arsenal",
+                  "event_date": "2026-12-27",
+                  "kickoff": "2026-12-27T19:00:00+00:00",
+                  "market": "FT_1X2",
+                  "outcome": "AWAY",
+                  "url": "https://www.zulubet.com/tips-27-12-2026.html",
+                  "fetched_at": "2026-12-27T08:20:20.119068+00:00",
+                  "competition": "England Premier League",
+                  "metric": 79.0,
+                  "metric_kind": "model_pct",
+                  "votes_for": 0,
+                  "votes_total": 0,
+                  "odds": 1.38,
+                  "event_id": "",
+                  "segment": "open",
+                  "status": "scheduled",
+                  "country": "England"
+                },
+                {
+                  "source": "betclan",
+                  "sport": "football",
+                  "home": "Crystal Palace",
+                  "away": "Arsenal",
+                  "event_date": "2026-12-27",
+                  "kickoff": null,
+                  "market": "FT_1X2",
+                  "outcome": "AWAY",
+                  "url": "https://www.betclan.com/predictionsdetails/football/1557529/crystal-palace-v-arsenal-prediction-h2h-tip-and-match-preview/",
+                  "fetched_at": "2026-12-27T08:20:34.992329+00:00",
+                  "competition": "England Premier League",
+                  "metric": 68.0,
+                  "metric_kind": "model_pct",
+                  "votes_for": 0,
+                  "votes_total": 0,
+                  "odds": null,
+                  "event_id": "",
+                  "segment": "open",
+                  "status": "scheduled",
+                  "country": "England"
                 }
               ],
               "tier": "silver"
@@ -7061,7 +7804,7 @@
       "resource": "soccer/all/20261223",
       "checked_at": "2026-12-27T07:55:55.476029+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-27T10:55:55.476029+00:00"
     },
     {
@@ -7152,25 +7895,27 @@
       "id": "olbg",
       "name": "OLBG",
       "status": "partial",
-      "collected": 17,
-      "raw_rows": 18,
+      "collected": 35,
+      "raw_rows": 46,
       "message": "Falha de ligação (TimeoutError)",
       "pages": [
         {
           "id": "olbg",
           "url": "https://www.olbg.com/betting-tips/American_Football/11",
-          "status": "error",
-          "raw_rows": 0,
-          "collected": 0,
-          "message": "Falha de ligação (TimeoutError)"
+          "status": "ok",
+          "raw_rows": 12,
+          "collected": 12,
+          "missing_scores": 0,
+          "message": "Recolha concluída"
         },
         {
           "id": "olbg",
           "url": "https://www.olbg.com/betting-tips/Basketball/4",
-          "status": "error",
-          "raw_rows": 0,
-          "collected": 0,
-          "message": "Falha de ligação (TimeoutError)"
+          "status": "ok",
+          "raw_rows": 16,
+          "collected": 7,
+          "missing_scores": 0,
+          "message": "Recolha concluída"
         },
         {
           "id": "olbg",
@@ -7193,12 +7938,12 @@
           "url": "https://www.olbg.com/betting-tips/Tennis/3",
           "status": "ok",
           "raw_rows": 18,
-          "collected": 17,
+          "collected": 16,
           "missing_scores": 0,
           "message": "Recolha concluída"
         }
       ],
-      "today": 0,
+      "today": 15,
       "eligible": 0
     },
     {
@@ -7297,22 +8042,23 @@
     {
       "id": "zulubet",
       "name": "Zulubet",
-      "status": "error",
-      "collected": 0,
-      "raw_rows": 0,
-      "message": "Estrutura Zulubet alterada ou sem jogos publicados",
+      "status": "ok",
+      "collected": 9,
+      "raw_rows": 25,
+      "message": "Recolha concluída",
       "pages": [
         {
           "id": "zulubet",
           "url": "https://www.zulubet.com/tips-27-12-2026.html",
-          "status": "error",
-          "raw_rows": 0,
-          "collected": 0,
-          "message": "Estrutura Zulubet alterada ou sem jogos publicados"
+          "status": "ok",
+          "raw_rows": 25,
+          "collected": 9,
+          "missing_scores": 0,
+          "message": "Recolha concluída"
         }
       ],
-      "today": 0,
-      "eligible": 0
+      "today": 9,
+      "eligible": 4
     },
     {
       "id": "vitibet",
@@ -7370,9 +8116,9 @@
       "id": "betclan",
       "name": "BetClan",
       "status": "ok",
-      "collected": 4,
+      "collected": 25,
       "raw_rows": 440,
-      "details_requested": 2,
+      "details_requested": 16,
       "detail_limit": 24,
       "indexed_by_date": [
         {
@@ -7465,7 +8211,7 @@
           "fixtures": 0
         }
       ],
-      "message": "440 eventos indexados; 2 detalhes consultados para cruzar com outros feeds. Índice não equivale a previsões analisadas.",
+      "message": "440 eventos indexados; 16 detalhes consultados para cruzar com outros feeds. Índice não equivale a previsões analisadas.",
       "pages": [
         {
           "url": "https://www.betclan.com/todays-football-predictions/",
@@ -7523,7 +8269,17 @@
           "indexed_fixtures": 0
         },
         {
-          "url": "https://www.betclan.com/predictionsdetails/football/1557528/coventry-v-chelsea-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/predictionsdetails/football/1556745/heart-of-midlothian-v-hibernian-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
+        },
+        {
+          "url": "https://www.betclan.com/predictionsdetails/football/1639158/al-gharafa-v-al-ahli-doha-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
+        },
+        {
+          "url": "https://www.betclan.com/predictionsdetails/football/1639161/al-sailiya-v-muaither-sc-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
         },
@@ -7531,17 +8287,77 @@
           "url": "https://www.betclan.com/predictionsdetails/football/1557529/crystal-palace-v-arsenal-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
+        },
+        {
+          "url": "https://www.betclan.com/basketball/predictionsdetails/206593613/Corinthians-vs-Uniao-Corinthians-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 1
+        },
+        {
+          "url": "https://www.betclan.com/basketball/predictionsdetails/206593629/Basket-Osasco-vs-Franca-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 1
+        },
+        {
+          "url": "https://www.betclan.com/basketball/predictionsdetails/206593622/Sao-Jose-vs-Brasilia-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 1
+        },
+        {
+          "url": "https://www.betclan.com/basketball/predictionsdetails/206593635/Mogi-das-Cruzes-vs-Pato-Basquete-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 1
+        },
+        {
+          "url": "https://www.betclan.com/basketball/predictionsdetails/206593626/Pinheiros-vs-Bauru-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 1
+        },
+        {
+          "url": "https://www.betclan.com/basketball/predictionsdetails/206593714/Stal-Ostrow-vs-Gtk-Gliwice-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 1
+        },
+        {
+          "url": "https://www.betclan.com/basketball/predictionsdetails/206593632/Minas-vs-Flamengo-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 1
+        },
+        {
+          "url": "https://www.betclan.com/predictionsdetails/football/1598129/ratchaburi-v-rasi-salai-united-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
+        },
+        {
+          "url": "https://www.betclan.com/predictionsdetails/football/1557528/coventry-v-chelsea-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
+        },
+        {
+          "url": "https://www.betclan.com/predictionsdetails/football/1601682/sudtirol-v-carrarese-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
+        },
+        {
+          "url": "https://www.betclan.com/predictionsdetails/football/1645915/aigle-royal-v-unisport-bafang-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
+        },
+        {
+          "url": "https://www.betclan.com/predictionsdetails/football/1564976/dundela-v-h%26w-welders-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
         }
       ],
-      "today": 4,
-      "eligible": 1
+      "today": 25,
+      "eligible": 14
     }
   ],
   "request_id": "",
-  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/52077831158",
+  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/52080501877",
   "status": "partial",
   "pipeline_health": {
-    "checked_at": "2026-12-27T07:55:55.476029+00:00",
+    "checked_at": "2026-12-27T08:20:35.832537+00:00",
     "schedule": "13,43 * * * *",
     "timezone": "UTC",
     "workflow_state": "active",
