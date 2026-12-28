@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
   "timezone": "Europe/Lisbon",
-  "updated_at": "2026-12-28T21:01:07.157837+00:00",
+  "updated_at": "2026-12-28T21:26:22.379936+00:00",
   "schema_version": 1,
   "score_is_probability": false,
   "settings": {
@@ -24,90 +24,18 @@
     "history_min_sample": 30,
     "history_warning_roi": -10
   },
-  "total_collected": 368,
-  "total_eligible": 15,
-  "total_selected": 1,
+  "total_collected": 339,
+  "total_eligible": 14,
+  "total_selected": 0,
   "discarded": {
     "other_day": 292,
-    "started_or_soon": 33,
+    "started_or_soon": 0,
     "stale": 0,
     "threshold": 33,
     "conflict": 0,
     "excluded": 0
   },
-  "data": [
-    {
-      "id": "f561b5af55c4ff38",
-      "sport": "football",
-      "home": "Tru-Juice",
-      "away": "Molynes United",
-      "match": "Tru-Juice vs Molynes United",
-      "competition": "Jamaica Premier League",
-      "kickoff": "2026-12-28T22:05:00+00:00",
-      "market": "FT_1X2",
-      "country": "Desconhecido",
-      "odds": 1.35,
-      "odds_source": "zulubet",
-      "odds_observed_at": "2026-12-28T21:01:01.785730+00:00",
-      "outcome": "HOME",
-      "selection": "Tru-Juice vence",
-      "score": 71.1,
-      "tier": "silver",
-      "source_count": 2,
-      "sources": [
-        {
-          "source": "zulubet",
-          "sport": "football",
-          "home": "Tru-Juice",
-          "away": "Molynes United",
-          "event_date": "2026-12-28",
-          "kickoff": "2026-12-28T22:05:00+00:00",
-          "market": "FT_1X2",
-          "outcome": "HOME",
-          "url": "https://www.zulubet.com/tips-28-12-2026.html",
-          "fetched_at": "2026-12-28T21:01:01.785730+00:00",
-          "competition": "Jamaica Premier League",
-          "metric": 78.0,
-          "metric_kind": "model_pct",
-          "votes_for": 0,
-          "votes_total": 0,
-          "odds": 1.35,
-          "event_id": "",
-          "segment": "open",
-          "status": "scheduled",
-          "country": "Desconhecido"
-        },
-        {
-          "source": "vitibet",
-          "sport": "football",
-          "home": "Tru-Juice",
-          "away": "Molynes United",
-          "event_date": "2026-12-28",
-          "kickoff": null,
-          "market": "FT_1X2",
-          "outcome": "HOME",
-          "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1667175&league_id=322",
-          "fetched_at": "2026-12-28T21:01:02.922998+00:00",
-          "competition": "Jamaica Premier League",
-          "metric": 73.0,
-          "metric_kind": "model_pct",
-          "votes_for": 0,
-          "votes_total": 0,
-          "odds": null,
-          "event_id": "",
-          "segment": "open",
-          "status": "scheduled",
-          "country": "Desconhecido"
-        }
-      ],
-      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
-      "fixture_verification": {
-        "source": "openligadb_calendar",
-        "counts_as_prediction": false,
-        "status": "out_of_scope"
-      }
-    }
-  ],
+  "data": [],
   "watchlist": [
     {
       "sport": "basketball",
@@ -133,7 +61,7 @@
           "market": "MATCH_WINNER",
           "outcome": "HOME",
           "url": "https://www.betclan.com/basketball/predictionsdetails/206787528/Ferrocarril-Oeste-vs-San-Lorenzo-prediction-h2h-tip-and-match-preview/",
-          "fetched_at": "2026-12-28T21:01:05.489681+00:00",
+          "fetched_at": "2026-12-28T21:26:20.216953+00:00",
           "competition": "Argentina Liga Nacional",
           "metric": 81.0,
           "metric_kind": "model_pct",
@@ -160,9 +88,9 @@
   "diagnostics": {
     "coverage": "partial",
     "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
-    "today_forecasts": 76,
-    "today_events": 51,
-    "eligible_forecasts": 15,
+    "today_forecasts": 47,
+    "today_events": 36,
+    "eligible_forecasts": 14,
     "eligible_events": 10,
     "threshold_reasons": {
       "insufficient_votes": 1,
@@ -170,7 +98,7 @@
     },
     "comparison_rejections": {
       "insufficient_sources": 1,
-      "missing_kickoff": 6,
+      "missing_kickoff": 12,
       "odds_filter": 0,
       "below_consensus_score": 0
     },
@@ -199,25 +127,18 @@
         "collected": 141,
         "today": 35,
         "eligible": 8
-      },
-      {
-        "id": "zulubet",
-        "collected": 29,
-        "today": 29,
-        "eligible": 1
       }
     ],
     "by_sport": [
       {
         "id": "football",
-        "forecasts": 74,
-        "eligible": 14,
-        "events": 50,
-        "confirmed": 1,
+        "forecasts": 45,
+        "eligible": 13,
+        "events": 35,
+        "confirmed": 0,
         "sources": [
           "statarea",
-          "vitibet",
-          "zulubet"
+          "vitibet"
         ]
       },
       {
@@ -261,7 +182,7 @@
     {
       "date": "2026-12-29",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-12-28T21:01:07.157837+00:00",
+      "updated_at": "2026-12-28T21:26:22.379936+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -284,11 +205,11 @@
         "history_min_sample": 30,
         "history_warning_roi": -10
       },
-      "total_collected": 368,
+      "total_collected": 339,
       "total_eligible": 16,
       "total_selected": 0,
       "discarded": {
-        "other_day": 215,
+        "other_day": 186,
         "started_or_soon": 0,
         "stale": 0,
         "threshold": 137,
@@ -320,7 +241,7 @@
               "market": "MATCH_WINNER",
               "outcome": "HOME",
               "url": "https://www.betclan.com/basketball/predictionsdetails/206823655/Racing-de-Chivilcoy-vs-Argentino-Junin-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-28T21:01:06.525834+00:00",
+              "fetched_at": "2026-12-28T21:26:21.278434+00:00",
               "competition": "Argentina Liga Nacional",
               "metric": 80.0,
               "metric_kind": "model_pct",
@@ -365,7 +286,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1585430&league_id=43",
-              "fetched_at": "2026-12-28T21:01:02.922998+00:00",
+              "fetched_at": "2026-12-28T21:26:17.447433+00:00",
               "competition": "England National League",
               "metric": 65.0,
               "metric_kind": "model_pct",
@@ -410,7 +331,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1564488/barnsley-v-burton-albion-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-28T21:01:06.839758+00:00",
+              "fetched_at": "2026-12-28T21:26:21.980384+00:00",
               "competition": "England League One",
               "metric": 66.0,
               "metric_kind": "model_pct",
@@ -455,7 +376,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.betclan.com/predictionsdetails/football/1563363/middlesbrough-v-bolton-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-28T21:01:06.645581+00:00",
+              "fetched_at": "2026-12-28T21:26:21.596920+00:00",
               "competition": "England Championship",
               "metric": 74.0,
               "metric_kind": "model_pct",
@@ -500,7 +421,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1563363/middlesbrough-v-bolton-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-28T21:01:06.645581+00:00",
+              "fetched_at": "2026-12-28T21:26:21.596920+00:00",
               "competition": "England Championship",
               "metric": 74.0,
               "metric_kind": "model_pct",
@@ -545,7 +466,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.betclan.com/predictionsdetails/football/1563365/norwich-v-charlton-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-28T21:01:06.588744+00:00",
+              "fetched_at": "2026-12-28T21:26:21.564325+00:00",
               "competition": "England Championship",
               "metric": 67.0,
               "metric_kind": "model_pct",
@@ -590,7 +511,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1564498/reading-v-peterborough-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-28T21:01:06.338995+00:00",
+              "fetched_at": "2026-12-28T21:26:21.083931+00:00",
               "competition": "England League One",
               "metric": 70.0,
               "metric_kind": "model_pct",
@@ -635,7 +556,7 @@
               "market": "FT_1X2",
               "outcome": "AWAY",
               "url": "https://www.olbg.com/betting-tips/Football/UK/England_Premier_League/Everton_v_Man_City/1?event_id=2053058",
-              "fetched_at": "2026-12-28T21:00:59.734969+00:00",
+              "fetched_at": "2026-12-28T21:26:14.011532+00:00",
               "competition": "England Premier League",
               "metric": 88.24,
               "metric_kind": "vote_pct",
@@ -667,8 +588,8 @@
         "eligible_forecasts": 16,
         "eligible_events": 12,
         "threshold_reasons": {
-          "below_source_threshold": 64,
-          "insufficient_votes": 73
+          "insufficient_votes": 72,
+          "below_source_threshold": 65
         },
         "comparison_rejections": {
           "insufficient_sources": 8,
@@ -701,12 +622,6 @@
             "collected": 141,
             "today": 41,
             "eligible": 7
-          },
-          {
-            "id": "zulubet",
-            "collected": 29,
-            "today": 0,
-            "eligible": 0
           }
         ],
         "by_sport": [
@@ -798,7 +713,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.betclan.com/predictionsdetails/football/1563369/west-brom-v-preston-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-28T21:01:06.312492+00:00",
+              "fetched_at": "2026-12-28T21:26:21.030112+00:00",
               "competition": "England Championship",
               "metric": 73.0,
               "metric_kind": "model_pct",
@@ -820,7 +735,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1563369&league_id=40",
-              "fetched_at": "2026-12-28T21:01:02.922998+00:00",
+              "fetched_at": "2026-12-28T21:26:17.447433+00:00",
               "competition": "England Championship",
               "metric": 69.0,
               "metric_kind": "model_pct",
@@ -847,7 +762,7 @@
     {
       "date": "2026-12-30",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-12-28T21:01:07.157837+00:00",
+      "updated_at": "2026-12-28T21:26:22.379936+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -870,11 +785,11 @@
         "history_min_sample": 30,
         "history_warning_roi": -10
       },
-      "total_collected": 368,
+      "total_collected": 339,
       "total_eligible": 7,
       "total_selected": 0,
       "discarded": {
-        "other_day": 322,
+        "other_day": 293,
         "started_or_soon": 0,
         "stale": 0,
         "threshold": 39,
@@ -906,7 +821,7 @@
               "market": "FT_1X2",
               "outcome": "AWAY",
               "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1556749&league_id=179",
-              "fetched_at": "2026-12-28T21:01:02.922998+00:00",
+              "fetched_at": "2026-12-28T21:26:17.447433+00:00",
               "competition": "Scotland Premiership",
               "metric": 69.0,
               "metric_kind": "model_pct",
@@ -972,12 +887,6 @@
             "collected": 141,
             "today": 26,
             "eligible": 7
-          },
-          {
-            "id": "zulubet",
-            "collected": 29,
-            "today": 0,
-            "eligible": 0
           }
         ],
         "by_sport": [
@@ -1058,7 +967,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-28T21:01:07.157837+00:00",
+    "generated_at": "2026-12-28T21:26:22.379936+00:00",
     "window_from": "2026-12-28",
     "window_through": "2026-12-30",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -8353,7 +8262,7 @@
       "resource": "soccer/all/20261224",
       "checked_at": "2026-12-28T21:01:07.157837+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-29T00:01:07.157837+00:00"
     },
     {
@@ -8380,7 +8289,7 @@
       "resource": "soccer/all/20261220",
       "checked_at": "2026-12-28T21:01:07.157837+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-29T00:01:07.157837+00:00"
     },
     {
@@ -8407,7 +8316,7 @@
       "resource": "zulubet/20-12-2026",
       "checked_at": "2026-12-28T21:01:07.157837+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-29T00:01:07.157837+00:00"
     },
     {
@@ -8602,23 +8511,22 @@
     {
       "id": "zulubet",
       "name": "Zulubet",
-      "status": "ok",
-      "collected": 29,
-      "raw_rows": 49,
-      "message": "Recolha concluída",
+      "status": "error",
+      "collected": 0,
+      "raw_rows": 0,
+      "message": "Estrutura Zulubet alterada ou sem jogos publicados",
       "pages": [
         {
           "id": "zulubet",
           "url": "https://www.zulubet.com/tips-28-12-2026.html",
-          "status": "ok",
-          "raw_rows": 49,
-          "collected": 29,
-          "missing_scores": 0,
-          "message": "Recolha concluída"
+          "status": "error",
+          "raw_rows": 0,
+          "collected": 0,
+          "message": "Estrutura Zulubet alterada ou sem jogos publicados"
         }
       ],
-      "today": 29,
-      "eligible": 1
+      "today": 0,
+      "eligible": 0
     },
     {
       "id": "vitibet",
@@ -8859,17 +8767,17 @@
           "collected": 0
         },
         {
+          "url": "https://www.betclan.com/basketball/predictionsdetails/206884308/GS-Warriors-vs-PHX-Suns-prediction-h2h-tip-and-match-preview/",
+          "status": "partial",
+          "collected": 0
+        },
+        {
           "url": "https://www.betclan.com/basketball/predictionsdetails/206884311/MIN-Timberwolves-vs-DEN-Nuggets-prediction-h2h-tip-and-match-preview/",
           "status": "partial",
           "collected": 0
         },
         {
           "url": "https://www.betclan.com/basketball/predictionsdetails/206884304/CLE-Cavaliers-vs-BOS-Celtics-prediction-h2h-tip-and-match-preview/",
-          "status": "partial",
-          "collected": 0
-        },
-        {
-          "url": "https://www.betclan.com/basketball/predictionsdetails/206884308/GS-Warriors-vs-PHX-Suns-prediction-h2h-tip-and-match-preview/",
           "status": "partial",
           "collected": 0
         },
@@ -8954,13 +8862,13 @@
     }
   ],
   "request_id": "",
-  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/52384488879",
+  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/52388789070",
   "status": "partial",
   "pipeline_health": {
-    "checked_at": "2026-12-28T21:01:07.157837+00:00",
+    "checked_at": "2026-12-28T21:26:22.379936+00:00",
     "schedule": "13,43 * * * *",
     "timezone": "UTC",
-    "workflow_state": "active",
+    "workflow_state": "unknown",
     "scheduler_status": "unavailable",
     "last_scheduled_at": null,
     "last_successful_scheduled_at": null,
@@ -8971,7 +8879,8 @@
     "last_event": null,
     "last_run_url": null,
     "errors": {
-      "runs": "ValueError"
+      "workflow": "HTTP 403",
+      "runs": "HTTP 403"
     }
   },
   "run_event": "workflow_dispatch"
