@@ -10470,10 +10470,19 @@
       "date": "2026-12-29",
       "first_seen": "2026-12-29T00:21:28.453531+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "loss",
+      "settled_at": "2026-12-29T22:06:24.631689+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        0,
+        6
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261229",
+        "source_event_id": "401879667",
+        "verified_at": "2026-12-29T22:06:24.631689+00:00"
+      }
     },
     {
       "id": "9bc9bcc47397284e",
@@ -10836,11 +10845,29 @@
     {
       "id": "espn",
       "name": "ESPN",
+      "resource": "soccer/eng.2/20261230",
+      "checked_at": "2026-12-29T22:06:24.631689+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2026-12-30T01:06:24.631689+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
       "resource": "soccer/all/20261230",
       "checked_at": "2026-12-29T21:16:04.132424+00:00",
       "collected": 0,
       "status": "cached",
       "next_check_at": "2026-12-30T00:16:04.132424+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/eng.2/20261229",
+      "checked_at": "2026-12-29T22:06:24.631689+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2026-12-30T01:06:24.631689+00:00"
     },
     {
       "id": "espn",
@@ -10902,7 +10929,7 @@
       "resource": "soccer/all/20261223",
       "checked_at": "2026-12-29T21:41:07.352176+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-30T00:41:07.352176+00:00"
     },
     {
@@ -10955,7 +10982,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-29T21:41:07.352176+00:00",
+    "generated_at": "2026-12-29T22:06:24.631689+00:00",
     "window_from": "2026-12-29",
     "window_through": "2026-12-31",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
