@@ -3343,9 +3343,9 @@
       "date": "2026-12-20",
       "first_seen": "2026-12-20T14:14:23.394089+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
+      "result": "void",
+      "settled_at": "2026-12-30T15:51:54.009550+00:00",
+      "settlement_source": "sem_resultado_publico",
       "paper_stake_units": 1.0
     },
     {
@@ -3499,9 +3499,9 @@
       "date": "2026-12-20",
       "first_seen": "2026-12-20T14:25:37.381294+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
+      "result": "void",
+      "settled_at": "2026-12-30T15:51:54.009550+00:00",
+      "settlement_source": "sem_resultado_publico",
       "paper_stake_units": 1.0
     },
     {
@@ -11565,6 +11565,84 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "f389ccbbdd7b978e",
+      "sport": "football",
+      "home": "Hapoel Ramat Gan",
+      "away": "Hapoel Tel Aviv",
+      "match": "Hapoel Ramat Gan vs Hapoel Tel Aviv",
+      "competition": "Israel Premier League",
+      "kickoff": "2026-12-30T18:00:00+00:00",
+      "market": "FT_1X2",
+      "country": "Desconhecido",
+      "odds": 1.36,
+      "odds_source": "olbg",
+      "odds_observed_at": "2026-12-30T15:51:46.541408+00:00",
+      "outcome": "AWAY",
+      "selection": "Hapoel Tel Aviv vence",
+      "score": 75.2,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "olbg",
+          "sport": "football",
+          "home": "Hapoel Ramat Gan",
+          "away": "Hapoel Tel Aviv",
+          "event_date": "2026-12-30",
+          "kickoff": "2026-12-30T18:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.olbg.com/betting-tips/Football/World_Competitions/Israel_Premier_League/Hapoel_Ramat_Gan_v_Hapoel_Tel_Aviv/1?event_id=2053635",
+          "fetched_at": "2026-12-30T15:51:46.541408+00:00",
+          "competition": "Israel Premier League",
+          "metric": 88.0,
+          "metric_kind": "vote_pct",
+          "votes_for": 22,
+          "votes_total": 25,
+          "odds": 1.36,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        },
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Hapoel Ramat Gan",
+          "away": "Hapoel Tel Aviv",
+          "event_date": "2026-12-30",
+          "kickoff": "2026-12-30T18:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "AWAY",
+          "url": "https://www.zulubet.com/tips-30-12-2026.html",
+          "fetched_at": "2026-12-30T15:51:47.845263+00:00",
+          "competition": "Israel Ligat Ha'al",
+          "metric": 65.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.42,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Desconhecido"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-30",
+      "first_seen": "2026-12-30T15:51:54.009550+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
@@ -11608,19 +11686,19 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261225",
-      "checked_at": "2026-12-30T12:31:35.209637+00:00",
+      "checked_at": "2026-12-30T15:51:54.009550+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-30T15:31:35.209637+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-30T18:51:54.009550+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261224",
-      "checked_at": "2026-12-30T12:31:35.209637+00:00",
+      "checked_at": "2026-12-30T15:51:54.009550+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-30T15:31:35.209637+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-30T18:51:54.009550+00:00"
     },
     {
       "id": "espn",
@@ -11653,10 +11731,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261220",
-      "checked_at": "2026-12-30T12:31:35.209637+00:00",
+      "checked_at": "2026-12-30T15:51:54.009550+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-30T15:31:35.209637+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-30T18:51:54.009550+00:00"
     },
     {
       "id": "espn",
@@ -11671,17 +11749,17 @@
       "id": "zulubet_results",
       "name": "Zulubet (resultados)",
       "resource": "zulubet/20-12-2026",
-      "checked_at": "2026-12-30T12:31:35.209637+00:00",
+      "checked_at": "2026-12-30T15:51:54.009550+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-30T15:31:35.209637+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-30T18:51:54.009550+00:00"
     }
   ],
   "fixture_catalog": {
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
-    "status": "ok",
-    "generated_at": "2026-12-30T15:27:20.681215+00:00",
+    "status": "cached",
+    "generated_at": "2026-12-30T15:51:54.009550+00:00",
     "window_from": "2026-12-30",
     "window_through": "2027-01-01",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -11702,7 +11780,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "ok",
+        "status": "cached",
         "next_check_at": "2026-12-30T21:27:20.681215+00:00",
         "cache_from": "2026-12-30",
         "cache_through": "2027-01-06",
@@ -11720,7 +11798,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "ok",
+        "status": "cached",
         "next_check_at": "2026-12-30T21:27:20.681215+00:00",
         "cache_from": "2026-12-30",
         "cache_through": "2027-01-06",
@@ -11761,17 +11839,9 @@
     "status": "error",
     "reason": "provider_challenge",
     "http_status": 403,
-    "response_type": "html",
     "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
-    "catalogue": {
-      "endpoint": "/api/sports",
-      "status": "error",
-      "reason": "provider_challenge",
-      "http_status": 403,
-      "response_type": "html",
-      "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação."
-    },
-    "searches": [],
-    "next_check_at": "2026-12-30T21:27:20.681215+00:00"
+    "response_type": "html",
+    "next_check_at": "2026-12-30T21:27:20.681215+00:00",
+    "deferred": true
   }
 }
