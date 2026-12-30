@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "timezone": "Europe/Lisbon",
-  "updated_at": "2026-12-30T20:23:05.312609+00:00",
+  "updated_at": "2026-12-30T20:47:58.907789+00:00",
   "schema_version": 1,
   "score_is_probability": false,
   "settings": {
@@ -24,12 +24,12 @@
     "history_min_sample": 30,
     "history_warning_roi": -10
   },
-  "total_collected": 421,
+  "total_collected": 446,
   "total_eligible": 52,
   "total_selected": 0,
   "discarded": {
     "other_day": 283,
-    "started_or_soon": 0,
+    "started_or_soon": 42,
     "stale": 0,
     "threshold": 86,
     "conflict": 0,
@@ -42,8 +42,8 @@
   "diagnostics": {
     "coverage": "partial",
     "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
-    "today_forecasts": 138,
-    "today_events": 45,
+    "today_forecasts": 163,
+    "today_events": 56,
     "eligible_forecasts": 52,
     "eligible_events": 29,
     "threshold_reasons": {
@@ -52,7 +52,7 @@
     },
     "comparison_rejections": {
       "insufficient_sources": 0,
-      "missing_kickoff": 51,
+      "missing_kickoff": 34,
       "odds_filter": 0,
       "below_consensus_score": 0
     },
@@ -81,18 +81,25 @@
         "collected": 143,
         "today": 28,
         "eligible": 8
+      },
+      {
+        "id": "zulubet",
+        "collected": 25,
+        "today": 25,
+        "eligible": 0
       }
     ],
     "by_sport": [
       {
         "id": "football",
-        "forecasts": 137,
+        "forecasts": 162,
         "eligible": 52,
-        "events": 44,
+        "events": 55,
         "confirmed": 0,
         "sources": [
           "statarea",
-          "vitibet"
+          "vitibet",
+          "zulubet"
         ]
       },
       {
@@ -135,7 +142,7 @@
     {
       "date": "2026-12-31",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-12-30T20:23:05.312609+00:00",
+      "updated_at": "2026-12-30T20:47:58.907789+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -158,11 +165,11 @@
         "history_min_sample": 30,
         "history_warning_roi": -10
       },
-      "total_collected": 421,
+      "total_collected": 446,
       "total_eligible": 1,
       "total_selected": 0,
       "discarded": {
-        "other_day": 387,
+        "other_day": 412,
         "started_or_soon": 0,
         "stale": 0,
         "threshold": 33,
@@ -214,6 +221,12 @@
             "collected": 143,
             "today": 13,
             "eligible": 1
+          },
+          {
+            "id": "zulubet",
+            "collected": 25,
+            "today": 0,
+            "eligible": 0
           }
         ],
         "by_sport": [
@@ -278,7 +291,7 @@
     {
       "date": "2027-01-01",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-12-30T20:23:05.312609+00:00",
+      "updated_at": "2026-12-30T20:47:58.907789+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -301,18 +314,63 @@
         "history_min_sample": 30,
         "history_warning_roi": -10
       },
-      "total_collected": 421,
-      "total_eligible": 9,
+      "total_collected": 446,
+      "total_eligible": 10,
       "total_selected": 0,
       "discarded": {
-        "other_day": 322,
+        "other_day": 347,
         "started_or_soon": 0,
         "stale": 0,
-        "threshold": 90,
+        "threshold": 89,
         "conflict": 0,
         "excluded": 0
       },
       "watchlist": [
+        {
+          "sport": "tennis",
+          "home": "Hubert Hurkacz",
+          "away": "Jerome Kym",
+          "match": "Hubert Hurkacz vs Jerome Kym",
+          "kickoff": "2027-01-01T10:30:00+00:00",
+          "country": "Desconhecido",
+          "competition": "",
+          "market": "MATCH_WINNER",
+          "outcome": "HOME",
+          "selection": "Hubert Hurkacz vence",
+          "odds": 1.4,
+          "source_count": 1,
+          "sources": [
+            {
+              "source": "olbg",
+              "sport": "tennis",
+              "home": "Hubert Hurkacz",
+              "away": "Jerome Kym",
+              "event_date": "2027-01-01",
+              "kickoff": "2027-01-01T10:30:00+00:00",
+              "market": "MATCH_WINNER",
+              "outcome": "HOME",
+              "url": "https://www.olbg.com/betting-tips/Tennis/All_Tennis/All_Events/Hubert_Hurkacz_v_Jerome_Kym/3?event_id=913515",
+              "fetched_at": "2026-12-30T20:47:51.959888+00:00",
+              "competition": "",
+              "metric": 80.0,
+              "metric_kind": "vote_pct",
+              "votes_for": 12,
+              "votes_total": 15,
+              "odds": 1.4,
+              "event_id": "",
+              "segment": "open",
+              "status": "scheduled",
+              "country": "Desconhecido"
+            }
+          ],
+          "status": "awaiting_independent_source",
+          "is_recommendation": false,
+          "fixture_verification": {
+            "source": "openligadb_calendar",
+            "counts_as_prediction": false,
+            "status": "out_of_scope"
+          }
+        },
         {
           "sport": "football",
           "home": "Middlesbrough",
@@ -337,7 +395,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.betclan.com/predictionsdetails/football/1563375/middlesbrough-v-preston-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-30T20:23:03.881939+00:00",
+              "fetched_at": "2026-12-30T20:47:57.711042+00:00",
               "competition": "England Championship",
               "metric": 82.0,
               "metric_kind": "model_pct",
@@ -382,7 +440,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1563375/middlesbrough-v-preston-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-30T20:23:03.881939+00:00",
+              "fetched_at": "2026-12-30T20:47:57.711042+00:00",
               "competition": "England Championship",
               "metric": 71.0,
               "metric_kind": "model_pct",
@@ -427,7 +485,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.olbg.com/betting-tips/Football/UK/England_Premier_League/Leeds_v_Everton/1?event_id=2053063",
-              "fetched_at": "2026-12-30T20:22:58.872709+00:00",
+              "fetched_at": "2026-12-30T20:47:51.515015+00:00",
               "competition": "England Premier League",
               "metric": 84.21,
               "metric_kind": "vote_pct",
@@ -456,19 +514,19 @@
         "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
         "today_forecasts": 99,
         "today_events": 70,
-        "eligible_forecasts": 9,
-        "eligible_events": 8,
+        "eligible_forecasts": 10,
+        "eligible_events": 9,
         "threshold_reasons": {
-          "insufficient_votes": 38,
+          "insufficient_votes": 37,
           "below_source_threshold": 52
         },
         "comparison_rejections": {
-          "insufficient_sources": 3,
+          "insufficient_sources": 4,
           "missing_kickoff": 6,
           "odds_filter": 0,
           "below_consensus_score": 0
         },
-        "watchlist_total": 3,
+        "watchlist_total": 4,
         "by_source": [
           {
             "id": "betclan",
@@ -480,7 +538,7 @@
             "id": "olbg",
             "collected": 140,
             "today": 39,
-            "eligible": 1
+            "eligible": 2
           },
           {
             "id": "statarea",
@@ -493,6 +551,12 @@
             "collected": 143,
             "today": 36,
             "eligible": 6
+          },
+          {
+            "id": "zulubet",
+            "collected": 25,
+            "today": 0,
+            "eligible": 0
           }
         ],
         "by_sport": [
@@ -511,7 +575,7 @@
           {
             "id": "tennis",
             "forecasts": 8,
-            "eligible": 0,
+            "eligible": 1,
             "events": 8,
             "confirmed": 0,
             "sources": [
@@ -576,7 +640,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-30T20:23:05.312609+00:00",
+    "generated_at": "2026-12-30T20:47:58.907789+00:00",
     "window_from": "2026-12-30",
     "window_through": "2027-01-01",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -8790,7 +8854,7 @@
       "resource": "soccer/all/20261231",
       "checked_at": "2026-12-30T20:23:05.312609+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-30T23:23:05.312609+00:00"
     },
     {
@@ -8851,10 +8915,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261223",
-      "checked_at": "2026-12-30T17:32:28.577092+00:00",
+      "checked_at": "2026-12-30T20:47:58.907789+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-30T20:32:28.577092+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-30T23:47:58.907789+00:00"
     },
     {
       "id": "espn",
@@ -8862,7 +8926,7 @@
       "resource": "soccer/all/20261221",
       "checked_at": "2026-12-30T20:23:05.312609+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-30T23:23:05.312609+00:00"
     }
   ],
@@ -9021,21 +9085,22 @@
     {
       "id": "zulubet",
       "name": "Zulubet",
-      "status": "error",
-      "collected": 0,
-      "raw_rows": 0,
-      "message": "Estrutura Zulubet alterada ou sem jogos publicados",
+      "status": "ok",
+      "collected": 25,
+      "raw_rows": 57,
+      "message": "Recolha concluída",
       "pages": [
         {
           "id": "zulubet",
           "url": "https://www.zulubet.com/tips-30-12-2026.html",
-          "status": "error",
-          "raw_rows": 0,
-          "collected": 0,
-          "message": "Estrutura Zulubet alterada ou sem jogos publicados"
+          "status": "ok",
+          "raw_rows": 57,
+          "collected": 25,
+          "missing_scores": 0,
+          "message": "Recolha concluída"
         }
       ],
-      "today": 0,
+      "today": 25,
       "eligible": 0
     },
     {
@@ -9257,7 +9322,17 @@
           "collected": 0
         },
         {
+          "url": "https://www.betclan.com/basketball/predictionsdetails/206986590/NO-Pelicans-vs-DET-Pistons-prediction-h2h-tip-and-match-preview/",
+          "status": "partial",
+          "collected": 0
+        },
+        {
           "url": "https://www.betclan.com/basketball/predictionsdetails/206986594/WAS-Wizards-vs-TOR-Raptors-prediction-h2h-tip-and-match-preview/",
+          "status": "partial",
+          "collected": 0
+        },
+        {
+          "url": "https://www.betclan.com/basketball/predictionsdetails/206986597/BOS-Celtics-vs-CHI-Bulls-prediction-h2h-tip-and-match-preview/",
           "status": "partial",
           "collected": 0
         },
@@ -9270,16 +9345,6 @@
           "url": "https://www.betclan.com/predictionsdetails/football/1593732/central-coast-mariners-v-melbourne-city-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
-        },
-        {
-          "url": "https://www.betclan.com/basketball/predictionsdetails/206986590/NO-Pelicans-vs-DET-Pistons-prediction-h2h-tip-and-match-preview/",
-          "status": "partial",
-          "collected": 0
-        },
-        {
-          "url": "https://www.betclan.com/basketball/predictionsdetails/206986597/BOS-Celtics-vs-CHI-Bulls-prediction-h2h-tip-and-match-preview/",
-          "status": "partial",
-          "collected": 0
         },
         {
           "url": "https://www.betclan.com/basketball/predictionsdetails/206986607/HOU-Rockets-vs-GS-Warriors-prediction-h2h-tip-and-match-preview/",
@@ -9372,13 +9437,13 @@
     }
   ],
   "request_id": "",
-  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/52832670424",
+  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/52836838451",
   "status": "partial",
   "pipeline_health": {
-    "checked_at": "2026-12-30T20:23:05.312609+00:00",
+    "checked_at": "2026-12-30T20:47:58.907789+00:00",
     "schedule": "13,43 * * * *",
     "timezone": "UTC",
-    "workflow_state": "unknown",
+    "workflow_state": "active",
     "scheduler_status": "unavailable",
     "last_scheduled_at": null,
     "last_successful_scheduled_at": null,
@@ -9389,8 +9454,7 @@
     "last_event": null,
     "last_run_url": null,
     "errors": {
-      "workflow": "HTTP 403",
-      "runs": "HTTP 403"
+      "runs": "ValueError"
     }
   },
   "run_event": "workflow_dispatch"
