@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "timezone": "Europe/Lisbon",
-  "updated_at": "2026-12-30T21:13:20.232477+00:00",
+  "updated_at": "2026-12-30T21:38:06.290272+00:00",
   "schema_version": 1,
   "score_is_probability": false,
   "settings": {
@@ -24,12 +24,12 @@
     "history_min_sample": 30,
     "history_warning_roi": -10
   },
-  "total_collected": 402,
+  "total_collected": 428,
   "total_eligible": 44,
   "total_selected": 0,
   "discarded": {
-    "other_day": 285,
-    "started_or_soon": 0,
+    "other_day": 286,
+    "started_or_soon": 40,
     "stale": 0,
     "threshold": 73,
     "conflict": 0,
@@ -42,8 +42,8 @@
   "diagnostics": {
     "coverage": "partial",
     "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
-    "today_forecasts": 117,
-    "today_events": 40,
+    "today_forecasts": 142,
+    "today_events": 52,
     "eligible_forecasts": 44,
     "eligible_events": 25,
     "threshold_reasons": {
@@ -51,7 +51,7 @@
     },
     "comparison_rejections": {
       "insufficient_sources": 0,
-      "missing_kickoff": 43,
+      "missing_kickoff": 28,
       "odds_filter": 0,
       "below_consensus_score": 0
     },
@@ -65,7 +65,7 @@
       },
       {
         "id": "olbg",
-        "collected": 140,
+        "collected": 141,
         "today": 0,
         "eligible": 0
       },
@@ -80,18 +80,25 @@
         "collected": 143,
         "today": 28,
         "eligible": 8
+      },
+      {
+        "id": "zulubet",
+        "collected": 25,
+        "today": 25,
+        "eligible": 0
       }
     ],
     "by_sport": [
       {
         "id": "football",
-        "forecasts": 117,
+        "forecasts": 142,
         "eligible": 44,
-        "events": 40,
+        "events": 52,
         "confirmed": 0,
         "sources": [
           "statarea",
-          "vitibet"
+          "vitibet",
+          "zulubet"
         ]
       },
       {
@@ -132,7 +139,7 @@
     {
       "date": "2026-12-31",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-12-30T21:13:20.232477+00:00",
+      "updated_at": "2026-12-30T21:38:06.290272+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -155,11 +162,11 @@
         "history_min_sample": 30,
         "history_warning_roi": -10
       },
-      "total_collected": 402,
+      "total_collected": 428,
       "total_eligible": 2,
       "total_selected": 0,
       "discarded": {
-        "other_day": 365,
+        "other_day": 391,
         "started_or_soon": 0,
         "stale": 0,
         "threshold": 35,
@@ -191,7 +198,7 @@
               "market": "MATCH_WINNER",
               "outcome": "HOME",
               "url": "https://www.betclan.com/basketball/predictionsdetails/206784391/Anyang-Red-Boosters-vs-Seoul-Thunders-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-30T21:13:18.836226+00:00",
+              "fetched_at": "2026-12-30T21:38:05.119686+00:00",
               "competition": "Korea KBL",
               "metric": 71.0,
               "metric_kind": "model_pct",
@@ -223,8 +230,8 @@
         "eligible_forecasts": 2,
         "eligible_events": 2,
         "threshold_reasons": {
-          "insufficient_votes": 18,
-          "below_source_threshold": 17
+          "insufficient_votes": 17,
+          "below_source_threshold": 18
         },
         "comparison_rejections": {
           "insufficient_sources": 1,
@@ -242,7 +249,7 @@
           },
           {
             "id": "olbg",
-            "collected": 140,
+            "collected": 141,
             "today": 18,
             "eligible": 0
           },
@@ -257,6 +264,12 @@
             "collected": 143,
             "today": 13,
             "eligible": 1
+          },
+          {
+            "id": "zulubet",
+            "collected": 25,
+            "today": 0,
+            "eligible": 0
           }
         ],
         "by_sport": [
@@ -321,7 +334,7 @@
     {
       "date": "2027-01-01",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-12-30T21:13:20.232477+00:00",
+      "updated_at": "2026-12-30T21:38:06.290272+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -344,11 +357,11 @@
         "history_min_sample": 30,
         "history_warning_roi": -10
       },
-      "total_collected": 402,
+      "total_collected": 428,
       "total_eligible": 10,
       "total_selected": 0,
       "discarded": {
-        "other_day": 303,
+        "other_day": 329,
         "started_or_soon": 0,
         "stale": 0,
         "threshold": 89,
@@ -380,7 +393,7 @@
               "market": "MATCH_WINNER",
               "outcome": "HOME",
               "url": "https://www.olbg.com/betting-tips/Tennis/All_Tennis/All_Events/Hubert_Hurkacz_v_Jerome_Kym/3?event_id=913515",
-              "fetched_at": "2026-12-30T21:13:11.801934+00:00",
+              "fetched_at": "2026-12-30T21:37:58.646565+00:00",
               "competition": "",
               "metric": 80.0,
               "metric_kind": "vote_pct",
@@ -425,7 +438,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.betclan.com/predictionsdetails/football/1563375/middlesbrough-v-preston-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-30T21:13:19.070992+00:00",
+              "fetched_at": "2026-12-30T21:38:05.392803+00:00",
               "competition": "England Championship",
               "metric": 82.0,
               "metric_kind": "model_pct",
@@ -470,7 +483,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1563375/middlesbrough-v-preston-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-30T21:13:19.070992+00:00",
+              "fetched_at": "2026-12-30T21:38:05.392803+00:00",
               "competition": "England Championship",
               "metric": 71.0,
               "metric_kind": "model_pct",
@@ -515,7 +528,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.olbg.com/betting-tips/Football/UK/England_Premier_League/Leeds_v_Everton/1?event_id=2053063",
-              "fetched_at": "2026-12-30T21:13:11.660882+00:00",
+              "fetched_at": "2026-12-30T21:37:58.551488+00:00",
               "competition": "England Premier League",
               "metric": 80.0,
               "metric_kind": "vote_pct",
@@ -566,7 +579,7 @@
           },
           {
             "id": "olbg",
-            "collected": 140,
+            "collected": 141,
             "today": 39,
             "eligible": 2
           },
@@ -581,6 +594,12 @@
             "collected": 143,
             "today": 36,
             "eligible": 6
+          },
+          {
+            "id": "zulubet",
+            "collected": 25,
+            "today": 0,
+            "eligible": 0
           }
         ],
         "by_sport": [
@@ -646,7 +665,7 @@
     "id": "oddspedia",
     "name": "Oddspedia API",
     "configured": true,
-    "checked_at": "2026-12-30T15:27:20.681215+00:00",
+    "checked_at": "2026-12-30T21:38:06.290272+00:00",
     "url": "https://widgets.oddspedia.com/",
     "counts_as_prediction": false,
     "used_in_analysis": false,
@@ -655,16 +674,24 @@
     "status": "error",
     "reason": "provider_challenge",
     "http_status": 403,
-    "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
     "response_type": "html",
-    "next_check_at": "2026-12-30T21:27:20.681215+00:00",
-    "deferred": true
+    "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
+    "catalogue": {
+      "endpoint": "/api/sports",
+      "status": "error",
+      "reason": "provider_challenge",
+      "http_status": 403,
+      "response_type": "html",
+      "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação."
+    },
+    "searches": [],
+    "next_check_at": "2026-12-31T03:38:06.290272+00:00"
   },
   "fixture_catalog": {
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
-    "status": "cached",
-    "generated_at": "2026-12-30T21:13:20.232477+00:00",
+    "status": "ok",
+    "generated_at": "2026-12-30T21:38:06.290272+00:00",
     "window_from": "2026-12-30",
     "window_through": "2027-01-01",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -680,13 +707,13 @@
         "league": "bl1",
         "season": 2026,
         "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-        "checked_at": "2026-12-30T15:27:20.681215+00:00",
+        "checked_at": "2026-12-30T21:38:06.290272+00:00",
         "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "cached",
-        "next_check_at": "2026-12-30T21:27:20.681215+00:00",
+        "status": "ok",
+        "next_check_at": "2026-12-31T03:38:06.290272+00:00",
         "cache_from": "2026-12-30",
         "cache_through": "2027-01-06",
         "fixtures": [],
@@ -698,13 +725,13 @@
         "league": "bl2",
         "season": 2026,
         "url": "https://api.openligadb.de/getmatchdata/bl2/2026",
-        "checked_at": "2026-12-30T15:27:20.681215+00:00",
+        "checked_at": "2026-12-30T21:38:06.290272+00:00",
         "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "cached",
-        "next_check_at": "2026-12-30T21:27:20.681215+00:00",
+        "status": "ok",
+        "next_check_at": "2026-12-31T03:38:06.290272+00:00",
         "cache_from": "2026-12-30",
         "cache_through": "2027-01-06",
         "fixtures": [],
@@ -8887,7 +8914,7 @@
       "resource": "soccer/all/20261230",
       "checked_at": "2026-12-30T21:13:20.232477+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-31T00:13:20.232477+00:00"
     },
     {
@@ -8896,7 +8923,7 @@
       "resource": "zulubet/30-12-2026",
       "checked_at": "2026-12-30T21:13:20.232477+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-31T00:13:20.232477+00:00"
     },
     {
@@ -8960,7 +8987,7 @@
       "id": "olbg",
       "name": "OLBG",
       "status": "ok",
-      "collected": 140,
+      "collected": 141,
       "raw_rows": 212,
       "message": "Recolha concluída",
       "pages": [
@@ -9005,7 +9032,7 @@
           "url": "https://www.olbg.com/betting-tips/Tennis/3",
           "status": "ok",
           "raw_rows": 19,
-          "collected": 18,
+          "collected": 19,
           "missing_scores": 0,
           "message": "Recolha concluída"
         }
@@ -9109,21 +9136,22 @@
     {
       "id": "zulubet",
       "name": "Zulubet",
-      "status": "error",
-      "collected": 0,
-      "raw_rows": 0,
-      "message": "Estrutura Zulubet alterada ou sem jogos publicados",
+      "status": "ok",
+      "collected": 25,
+      "raw_rows": 57,
+      "message": "Recolha concluída",
       "pages": [
         {
           "id": "zulubet",
           "url": "https://www.zulubet.com/tips-30-12-2026.html",
-          "status": "error",
-          "raw_rows": 0,
-          "collected": 0,
-          "message": "Estrutura Zulubet alterada ou sem jogos publicados"
+          "status": "ok",
+          "raw_rows": 57,
+          "collected": 25,
+          "missing_scores": 0,
+          "message": "Recolha concluída"
         }
       ],
-      "today": 0,
+      "today": 25,
       "eligible": 0
     },
     {
@@ -9189,7 +9217,7 @@
       "indexed_by_date": [
         {
           "date": "2026-12-30",
-          "fixtures": 13
+          "fixtures": 12
         },
         {
           "date": "2026-12-31",
@@ -9214,7 +9242,7 @@
         {
           "date": "2026-12-30",
           "sport": "basketball",
-          "fixtures": 11
+          "fixtures": 10
         },
         {
           "date": "2026-12-30",
@@ -9355,12 +9383,12 @@
           "collected": 0
         },
         {
-          "url": "https://www.betclan.com/basketball/predictionsdetails/206986590/NO-Pelicans-vs-DET-Pistons-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/basketball/predictionsdetails/206986601/PHI-76ers-vs-PHX-Suns-prediction-h2h-tip-and-match-preview/",
           "status": "partial",
           "collected": 0
         },
         {
-          "url": "https://www.betclan.com/basketball/predictionsdetails/206986601/PHI-76ers-vs-PHX-Suns-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/basketball/predictionsdetails/206986590/NO-Pelicans-vs-DET-Pistons-prediction-h2h-tip-and-match-preview/",
           "status": "partial",
           "collected": 0
         },
@@ -9460,10 +9488,10 @@
     }
   ],
   "request_id": "",
-  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/52840918281",
+  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/52845027717",
   "status": "partial",
   "pipeline_health": {
-    "checked_at": "2026-12-30T21:13:20.232477+00:00",
+    "checked_at": "2026-12-30T21:38:06.290272+00:00",
     "schedule": "13,43 * * * *",
     "timezone": "UTC",
     "workflow_state": "active",
