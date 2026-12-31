@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "timezone": "Europe/Lisbon",
-  "updated_at": "2026-12-31T20:12:24.756334+00:00",
+  "updated_at": "2026-12-31T20:37:48.462541+00:00",
   "schema_version": 1,
   "score_is_probability": false,
   "settings": {
@@ -24,12 +24,12 @@
     "history_min_sample": 30,
     "history_warning_roi": -10
   },
-  "total_collected": 352,
+  "total_collected": 336,
   "total_eligible": 1,
   "total_selected": 0,
   "discarded": {
     "other_day": 317,
-    "started_or_soon": 17,
+    "started_or_soon": 0,
     "stale": 0,
     "threshold": 18,
     "conflict": 0,
@@ -42,8 +42,8 @@
   "diagnostics": {
     "coverage": "partial",
     "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
-    "today_forecasts": 35,
-    "today_events": 30,
+    "today_forecasts": 19,
+    "today_events": 19,
     "eligible_forecasts": 1,
     "eligible_events": 1,
     "threshold_reasons": {
@@ -51,7 +51,7 @@
     },
     "comparison_rejections": {
       "insufficient_sources": 0,
-      "missing_kickoff": 0,
+      "missing_kickoff": 1,
       "odds_filter": 0,
       "below_consensus_score": 0
     },
@@ -59,13 +59,13 @@
     "by_source": [
       {
         "id": "betclan",
-        "collected": 36,
+        "collected": 37,
         "today": 0,
         "eligible": 0
       },
       {
         "id": "olbg",
-        "collected": 157,
+        "collected": 156,
         "today": 3,
         "eligible": 0
       },
@@ -74,24 +74,17 @@
         "collected": 143,
         "today": 16,
         "eligible": 1
-      },
-      {
-        "id": "zulubet",
-        "collected": 16,
-        "today": 16,
-        "eligible": 0
       }
     ],
     "by_sport": [
       {
         "id": "football",
-        "forecasts": 32,
+        "forecasts": 16,
         "eligible": 1,
-        "events": 27,
+        "events": 16,
         "confirmed": 0,
         "sources": [
-          "vitibet",
-          "zulubet"
+          "vitibet"
         ]
       },
       {
@@ -136,7 +129,7 @@
     {
       "date": "2027-01-01",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-12-31T20:12:24.756334+00:00",
+      "updated_at": "2026-12-31T20:37:48.462541+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -159,14 +152,14 @@
         "history_min_sample": 30,
         "history_warning_roi": -10
       },
-      "total_collected": 352,
-      "total_eligible": 19,
+      "total_collected": 336,
+      "total_eligible": 18,
       "total_selected": 0,
       "discarded": {
-        "other_day": 219,
+        "other_day": 203,
         "started_or_soon": 0,
         "stale": 0,
-        "threshold": 114,
+        "threshold": 115,
         "conflict": 0,
         "excluded": 0
       },
@@ -195,7 +188,7 @@
               "market": "MATCH_WINNER",
               "outcome": "AWAY",
               "url": "https://www.betclan.com/tennis/predictionsdetails/207122132/Lizette-Cabrera-vs-Kristina-Liutova-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-31T20:12:24.003956+00:00",
+              "fetched_at": "2026-12-31T20:37:47.590228+00:00",
               "competition": "WTA Brisbane",
               "metric": 89.0,
               "metric_kind": "model_pct",
@@ -240,7 +233,7 @@
               "market": "MATCH_WINNER",
               "outcome": "HOME",
               "url": "https://www.betclan.com/tennis/predictionsdetails/206521545/Dino-Prizmic-vs-Alexander-Shevchenko-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-31T20:12:23.184693+00:00",
+              "fetched_at": "2026-12-31T20:37:47.099505+00:00",
               "competition": "United Cup",
               "metric": 65.0,
               "metric_kind": "model_pct",
@@ -251,51 +244,6 @@
               "segment": "open",
               "status": "scheduled",
               "country": "Desconhecido"
-            }
-          ],
-          "status": "awaiting_independent_source",
-          "is_recommendation": false,
-          "fixture_verification": {
-            "source": "openligadb_calendar",
-            "counts_as_prediction": false,
-            "status": "out_of_scope"
-          }
-        },
-        {
-          "sport": "football",
-          "home": "Auckland FC",
-          "away": "Adelaide United",
-          "match": "Auckland FC vs Adelaide United",
-          "kickoff": "2027-01-01T04:00:00+00:00",
-          "country": "Australia",
-          "competition": "Australia A League",
-          "market": "FT_1X2",
-          "outcome": "HOME",
-          "selection": "Auckland FC vence",
-          "odds": 2.15,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "olbg",
-              "sport": "football",
-              "home": "Auckland FC",
-              "away": "Adelaide United",
-              "event_date": "2027-01-01",
-              "kickoff": "2027-01-01T04:00:00+00:00",
-              "market": "FT_1X2",
-              "outcome": "HOME",
-              "url": "https://www.olbg.com/betting-tips/Football/World_Competitions/Australia_A_League/Auckland_FC_v_Adelaide_United/1?event_id=2053217",
-              "fetched_at": "2026-12-31T20:12:15.935349+00:00",
-              "competition": "Australia A League",
-              "metric": 75.86,
-              "metric_kind": "vote_pct",
-              "votes_for": 22,
-              "votes_total": 29,
-              "odds": 2.15,
-              "event_id": "",
-              "segment": "open",
-              "status": "scheduled",
-              "country": "Australia"
             }
           ],
           "status": "awaiting_independent_source",
@@ -330,12 +278,12 @@
               "market": "FT_1X2",
               "outcome": "AWAY",
               "url": "https://www.olbg.com/betting-tips/Football/UK/England_Championship/Bristol_City_v_West_Ham/1?event_id=2053818",
-              "fetched_at": "2026-12-31T20:12:15.935349+00:00",
+              "fetched_at": "2026-12-31T20:37:41.964541+00:00",
               "competition": "England Championship",
-              "metric": 75.0,
+              "metric": 76.19,
               "metric_kind": "vote_pct",
-              "votes_for": 15,
-              "votes_total": 20,
+              "votes_for": 16,
+              "votes_total": 21,
               "odds": 1.67,
               "event_id": "",
               "segment": "open",
@@ -375,7 +323,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.betclan.com/predictionsdetails/football/1563375/middlesbrough-v-preston-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-31T20:12:22.791457+00:00",
+              "fetched_at": "2026-12-31T20:37:46.715669+00:00",
               "competition": "England Championship",
               "metric": 80.0,
               "metric_kind": "model_pct",
@@ -420,7 +368,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1563375/middlesbrough-v-preston-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-31T20:12:22.791457+00:00",
+              "fetched_at": "2026-12-31T20:37:46.715669+00:00",
               "competition": "England Championship",
               "metric": 70.0,
               "metric_kind": "model_pct",
@@ -465,7 +413,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.olbg.com/betting-tips/Football/UK/England_Championship/Norwich_v_Lincoln_City/1?event_id=2053825",
-              "fetched_at": "2026-12-31T20:12:15.935349+00:00",
+              "fetched_at": "2026-12-31T20:37:41.964541+00:00",
               "competition": "England Championship",
               "metric": 86.96,
               "metric_kind": "vote_pct",
@@ -510,13 +458,58 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1563378/southampton-v-cardiff-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-31T20:12:23.580261+00:00",
+              "fetched_at": "2026-12-31T20:37:47.691280+00:00",
               "competition": "England Championship",
               "metric": 78.0,
               "metric_kind": "model_pct",
               "votes_for": 0,
               "votes_total": 0,
               "odds": null,
+              "event_id": "",
+              "segment": "open",
+              "status": "scheduled",
+              "country": "England"
+            }
+          ],
+          "status": "awaiting_independent_source",
+          "is_recommendation": false,
+          "fixture_verification": {
+            "source": "openligadb_calendar",
+            "counts_as_prediction": false,
+            "status": "out_of_scope"
+          }
+        },
+        {
+          "sport": "football",
+          "home": "Leeds",
+          "away": "Everton",
+          "match": "Leeds vs Everton",
+          "kickoff": "2027-01-01T20:00:00+00:00",
+          "country": "England",
+          "competition": "England Premier League",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "selection": "Leeds vence",
+          "odds": 1.83,
+          "source_count": 1,
+          "sources": [
+            {
+              "source": "olbg",
+              "sport": "football",
+              "home": "Leeds",
+              "away": "Everton",
+              "event_date": "2027-01-01",
+              "kickoff": "2027-01-01T20:00:00+00:00",
+              "market": "FT_1X2",
+              "outcome": "HOME",
+              "url": "https://www.olbg.com/betting-tips/Football/UK/England_Premier_League/Leeds_v_Everton/1?event_id=2053063",
+              "fetched_at": "2026-12-31T20:37:41.964541+00:00",
+              "competition": "England Premier League",
+              "metric": 81.97,
+              "metric_kind": "vote_pct",
+              "votes_for": 50,
+              "votes_total": 61,
+              "odds": 1.83,
               "event_id": "",
               "segment": "open",
               "status": "scheduled",
@@ -538,51 +531,45 @@
         "coverage": "partial",
         "coverage_note": "Apenas previsões publicadas nas fontes acessíveis; não é um calendário completo de jogos.",
         "today_forecasts": 133,
-        "today_events": 95,
-        "eligible_forecasts": 19,
-        "eligible_events": 16,
+        "today_events": 94,
+        "eligible_forecasts": 18,
+        "eligible_events": 15,
         "threshold_reasons": {
-          "below_source_threshold": 64,
-          "insufficient_votes": 50
+          "below_source_threshold": 66,
+          "insufficient_votes": 49
         },
         "comparison_rejections": {
-          "insufficient_sources": 10,
+          "insufficient_sources": 9,
           "missing_kickoff": 5,
           "odds_filter": 0,
           "below_consensus_score": 0
         },
-        "watchlist_total": 10,
+        "watchlist_total": 9,
         "by_source": [
           {
             "id": "betclan",
-            "collected": 36,
-            "today": 32,
+            "collected": 37,
+            "today": 33,
             "eligible": 8
           },
           {
             "id": "olbg",
-            "collected": 157,
-            "today": 66,
-            "eligible": 5
+            "collected": 156,
+            "today": 65,
+            "eligible": 4
           },
           {
             "id": "vitibet",
             "collected": 143,
             "today": 35,
             "eligible": 6
-          },
-          {
-            "id": "zulubet",
-            "collected": 16,
-            "today": 0,
-            "eligible": 0
           }
         ],
         "by_sport": [
           {
             "id": "football",
             "forecasts": 98,
-            "eligible": 14,
+            "eligible": 13,
             "events": 63,
             "confirmed": 1,
             "sources": [
@@ -606,9 +593,10 @@
             "id": "basketball",
             "forecasts": 5,
             "eligible": 0,
-            "events": 5,
+            "events": 4,
             "confirmed": 0,
             "sources": [
+              "betclan",
               "olbg"
             ]
           },
@@ -652,7 +640,7 @@
           "country": "Desconhecido",
           "odds": 1.4,
           "odds_source": "olbg",
-          "odds_observed_at": "2026-12-31T20:12:15.712653+00:00",
+          "odds_observed_at": "2026-12-31T20:37:42.399552+00:00",
           "outcome": "HOME",
           "selection": "Hubert Hurkacz vence",
           "score": 74.9,
@@ -669,7 +657,7 @@
               "market": "MATCH_WINNER",
               "outcome": "HOME",
               "url": "https://www.betclan.com/tennis/predictionsdetails/206521549/Hubert-Hurkacz-vs-Jerome-Kym-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-31T20:12:22.346930+00:00",
+              "fetched_at": "2026-12-31T20:37:46.579721+00:00",
               "competition": "United Cup",
               "metric": 73.0,
               "metric_kind": "model_pct",
@@ -691,7 +679,7 @@
               "market": "MATCH_WINNER",
               "outcome": "HOME",
               "url": "https://www.olbg.com/betting-tips/Tennis/All_Tennis/All_Events/Hubert_Hurkacz_v_Jerome_Kym/3?event_id=913515",
-              "fetched_at": "2026-12-31T20:12:15.712653+00:00",
+              "fetched_at": "2026-12-31T20:37:42.399552+00:00",
               "competition": "",
               "metric": 76.0,
               "metric_kind": "vote_pct",
@@ -742,7 +730,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.betclan.com/predictionsdetails/football/1563957/walsall-v-cheltenham-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-31T20:12:24.331284+00:00",
+              "fetched_at": "2026-12-31T20:37:47.965219+00:00",
               "competition": "England League Two",
               "metric": 65.0,
               "metric_kind": "model_pct",
@@ -764,8 +752,8 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1563957&league_id=42",
-              "fetched_at": "2026-12-31T20:12:18.880946+00:00",
-              "competition": "",
+              "fetched_at": "2026-12-31T20:37:44.392214+00:00",
+              "competition": "England League Two",
               "metric": 68.0,
               "metric_kind": "model_pct",
               "votes_for": 0,
@@ -774,7 +762,7 @@
               "event_id": "",
               "segment": "open",
               "status": "scheduled",
-              "country": "Desconhecido"
+              "country": "England"
             }
           ],
           "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
@@ -791,7 +779,7 @@
     {
       "date": "2027-01-02",
       "timezone": "Europe/Lisbon",
-      "updated_at": "2026-12-31T20:12:24.756334+00:00",
+      "updated_at": "2026-12-31T20:37:48.462541+00:00",
       "schema_version": 1,
       "score_is_probability": false,
       "settings": {
@@ -814,11 +802,11 @@
         "history_min_sample": 30,
         "history_warning_roi": -10
       },
-      "total_collected": 352,
+      "total_collected": 336,
       "total_eligible": 36,
       "total_selected": 0,
       "discarded": {
-        "other_day": 205,
+        "other_day": 189,
         "started_or_soon": 0,
         "stale": 0,
         "threshold": 111,
@@ -850,7 +838,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1557547/arsenal-v-ipswich-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-31T20:12:22.496530+00:00",
+              "fetched_at": "2026-12-31T20:37:46.602399+00:00",
               "competition": "England Premier League",
               "metric": 68.0,
               "metric_kind": "model_pct",
@@ -895,7 +883,7 @@
               "market": "FT_TOTAL_2.5",
               "outcome": "OVER",
               "url": "https://www.betclan.com/predictionsdetails/football/1557553/liverpool-v-coventry-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-31T20:12:22.983032+00:00",
+              "fetched_at": "2026-12-31T20:37:46.683695+00:00",
               "competition": "England Premier League",
               "metric": 73.0,
               "metric_kind": "model_pct",
@@ -940,7 +928,7 @@
               "market": "FT_1X2",
               "outcome": "AWAY",
               "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1570505&league_id=140",
-              "fetched_at": "2026-12-31T20:12:18.880946+00:00",
+              "fetched_at": "2026-12-31T20:37:44.392214+00:00",
               "competition": "Spain LaLiga",
               "metric": 81.0,
               "metric_kind": "model_pct",
@@ -985,7 +973,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1552858&league_id=61",
-              "fetched_at": "2026-12-31T20:12:18.880946+00:00",
+              "fetched_at": "2026-12-31T20:37:44.392214+00:00",
               "competition": "France Ligue 1",
               "metric": 65.0,
               "metric_kind": "model_pct",
@@ -1030,7 +1018,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1552861&league_id=61",
-              "fetched_at": "2026-12-31T20:12:18.880946+00:00",
+              "fetched_at": "2026-12-31T20:37:44.392214+00:00",
               "competition": "France Ligue 1",
               "metric": 68.0,
               "metric_kind": "model_pct",
@@ -1062,8 +1050,8 @@
         "eligible_forecasts": 36,
         "eligible_events": 30,
         "threshold_reasons": {
-          "below_source_threshold": 54,
-          "insufficient_votes": 57
+          "below_source_threshold": 55,
+          "insufficient_votes": 56
         },
         "comparison_rejections": {
           "insufficient_sources": 5,
@@ -1075,13 +1063,13 @@
         "by_source": [
           {
             "id": "betclan",
-            "collected": 36,
+            "collected": 37,
             "today": 4,
             "eligible": 4
           },
           {
             "id": "olbg",
-            "collected": 157,
+            "collected": 156,
             "today": 62,
             "eligible": 2
           },
@@ -1090,12 +1078,6 @@
             "collected": 143,
             "today": 81,
             "eligible": 30
-          },
-          {
-            "id": "zulubet",
-            "collected": 16,
-            "today": 0,
-            "eligible": 0
           }
         ],
         "by_sport": [
@@ -1169,10 +1151,10 @@
           "country": "England",
           "odds": 1.18,
           "odds_source": "olbg",
-          "odds_observed_at": "2026-12-31T20:12:15.935349+00:00",
+          "odds_observed_at": "2026-12-31T20:37:41.964541+00:00",
           "outcome": "HOME",
           "selection": "Arsenal vence",
-          "score": 90.0,
+          "score": 90.2,
           "tier": "gold",
           "source_count": 3,
           "sources": [
@@ -1186,12 +1168,12 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.olbg.com/betting-tips/Football/UK/England_Premier_League/Arsenal_v_Ipswich/1?event_id=2053829",
-              "fetched_at": "2026-12-31T20:12:15.935349+00:00",
+              "fetched_at": "2026-12-31T20:37:41.964541+00:00",
               "competition": "England Premier League",
-              "metric": 91.89,
+              "metric": 92.11,
               "metric_kind": "vote_pct",
-              "votes_for": 34,
-              "votes_total": 37,
+              "votes_for": 35,
+              "votes_total": 38,
               "odds": 1.18,
               "event_id": "",
               "segment": "open",
@@ -1208,7 +1190,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.betclan.com/predictionsdetails/football/1557547/arsenal-v-ipswich-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-31T20:12:22.496530+00:00",
+              "fetched_at": "2026-12-31T20:37:46.602399+00:00",
               "competition": "England Premier League",
               "metric": 82.0,
               "metric_kind": "model_pct",
@@ -1230,7 +1212,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1557547&league_id=39",
-              "fetched_at": "2026-12-31T20:12:18.880946+00:00",
+              "fetched_at": "2026-12-31T20:37:44.392214+00:00",
               "competition": "England Premier League",
               "metric": 79.0,
               "metric_kind": "model_pct",
@@ -1264,10 +1246,10 @@
           "country": "England",
           "odds": 1.25,
           "odds_source": "olbg",
-          "odds_observed_at": "2026-12-31T20:12:15.935349+00:00",
+          "odds_observed_at": "2026-12-31T20:37:41.964541+00:00",
           "outcome": "HOME",
           "selection": "Liverpool vence",
-          "score": 88.5,
+          "score": 88.7,
           "tier": "gold",
           "source_count": 3,
           "sources": [
@@ -1281,12 +1263,12 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.olbg.com/betting-tips/Football/UK/England_Premier_League/Liverpool_v_Coventry/1?event_id=2053831",
-              "fetched_at": "2026-12-31T20:12:15.935349+00:00",
+              "fetched_at": "2026-12-31T20:37:41.964541+00:00",
               "competition": "England Premier League",
-              "metric": 93.33,
+              "metric": 93.55,
               "metric_kind": "vote_pct",
-              "votes_for": 28,
-              "votes_total": 30,
+              "votes_for": 29,
+              "votes_total": 31,
               "odds": 1.25,
               "event_id": "",
               "segment": "open",
@@ -1303,7 +1285,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.betclan.com/predictionsdetails/football/1557553/liverpool-v-coventry-prediction-h2h-tip-and-match-preview/",
-              "fetched_at": "2026-12-31T20:12:22.983032+00:00",
+              "fetched_at": "2026-12-31T20:37:46.683695+00:00",
               "competition": "England Premier League",
               "metric": 76.0,
               "metric_kind": "model_pct",
@@ -1325,7 +1307,7 @@
               "market": "FT_1X2",
               "outcome": "HOME",
               "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1557553&league_id=39",
-              "fetched_at": "2026-12-31T20:12:18.880946+00:00",
+              "fetched_at": "2026-12-31T20:37:44.392214+00:00",
               "competition": "England Premier League",
               "metric": 74.0,
               "metric_kind": "model_pct",
@@ -1372,7 +1354,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-31T20:12:24.756334+00:00",
+    "generated_at": "2026-12-31T20:37:48.462541+00:00",
     "window_from": "2026-12-31",
     "window_through": "2027-01-02",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -9946,8 +9928,8 @@
       "id": "olbg",
       "name": "OLBG",
       "status": "ok",
-      "collected": 157,
-      "raw_rows": 192,
+      "collected": 156,
+      "raw_rows": 191,
       "message": "Recolha concluída",
       "pages": [
         {
@@ -9963,8 +9945,8 @@
           "id": "olbg",
           "url": "https://www.olbg.com/betting-tips/Basketball/4",
           "status": "ok",
-          "raw_rows": 19,
-          "collected": 7,
+          "raw_rows": 18,
+          "collected": 6,
           "missing_scores": 0,
           "message": "Recolha concluída"
         },
@@ -10095,22 +10077,21 @@
     {
       "id": "zulubet",
       "name": "Zulubet",
-      "status": "ok",
-      "collected": 16,
-      "raw_rows": 34,
-      "message": "Recolha concluída",
+      "status": "error",
+      "collected": 0,
+      "raw_rows": 0,
+      "message": "Estrutura Zulubet alterada ou sem jogos publicados",
       "pages": [
         {
           "id": "zulubet",
           "url": "https://www.zulubet.com/tips-31-12-2026.html",
-          "status": "ok",
-          "raw_rows": 34,
-          "collected": 16,
-          "missing_scores": 0,
-          "message": "Recolha concluída"
+          "status": "error",
+          "raw_rows": 0,
+          "collected": 0,
+          "message": "Estrutura Zulubet alterada ou sem jogos publicados"
         }
       ],
-      "today": 16,
+      "today": 0,
       "eligible": 0
     },
     {
@@ -10169,14 +10150,14 @@
       "id": "betclan",
       "name": "BetClan",
       "status": "partial",
-      "collected": 36,
+      "collected": 37,
       "raw_rows": 468,
       "details_requested": 24,
       "detail_limit": 24,
       "indexed_by_date": [
         {
           "date": "2026-12-31",
-          "fixtures": 32
+          "fixtures": 30
         },
         {
           "date": "2027-01-01",
@@ -10201,12 +10182,12 @@
         {
           "date": "2026-12-31",
           "sport": "basketball",
-          "fixtures": 25
+          "fixtures": 24
         },
         {
           "date": "2026-12-31",
           "sport": "hockey",
-          "fixtures": 6
+          "fixtures": 5
         },
         {
           "date": "2026-12-31",
@@ -10347,11 +10328,6 @@
           "collected": 2
         },
         {
-          "url": "https://www.betclan.com/basketball/predictionsdetails/207045101/LA-Lakers-vs-NO-Pelicans-prediction-h2h-tip-and-match-preview/",
-          "status": "partial",
-          "collected": 0
-        },
-        {
           "url": "https://www.betclan.com/predictionsdetails/football/1563375/middlesbrough-v-preston-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
@@ -10362,12 +10338,17 @@
           "collected": 1
         },
         {
-          "url": "https://www.betclan.com/tennis/predictionsdetails/206521973/Maja-Chwalinska-vs-Belinda-Bencic-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/basketball/predictionsdetails/207045098/MIA-Heat-vs-OKC-Thunder-prediction-h2h-tip-and-match-preview/",
+          "status": "partial",
+          "collected": 0
+        },
+        {
+          "url": "https://www.betclan.com/tennis/predictionsdetails/206521972/Donna-Vekic-vs-Yulia-Putintseva-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 1
         },
         {
-          "url": "https://www.betclan.com/tennis/predictionsdetails/206521972/Donna-Vekic-vs-Yulia-Putintseva-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/tennis/predictionsdetails/206521973/Maja-Chwalinska-vs-Belinda-Bencic-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 1
         },
@@ -10377,7 +10358,12 @@
           "collected": 1
         },
         {
-          "url": "https://www.betclan.com/basketball/predictionsdetails/207045098/MIA-Heat-vs-OKC-Thunder-prediction-h2h-tip-and-match-preview/",
+          "url": "https://www.betclan.com/tennis/predictionsdetails/207122132/Lizette-Cabrera-vs-Kristina-Liutova-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 1
+        },
+        {
+          "url": "https://www.betclan.com/basketball/predictionsdetails/207045104/NY-Knicks-vs-PHX-Suns-prediction-h2h-tip-and-match-preview/",
           "status": "partial",
           "collected": 0
         },
@@ -10392,24 +10378,14 @@
           "collected": 2
         },
         {
-          "url": "https://www.betclan.com/tennis/predictionsdetails/207122132/Lizette-Cabrera-vs-Kristina-Liutova-prediction-h2h-tip-and-match-preview/",
-          "status": "ok",
-          "collected": 1
-        },
-        {
-          "url": "https://www.betclan.com/predictionsdetails/football/1563374/derby-v-blackburn-prediction-h2h-tip-and-match-preview/",
-          "status": "ok",
-          "collected": 2
-        },
-        {
           "url": "https://www.betclan.com/predictionsdetails/football/1563380/watford-v-qpr-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
         },
         {
-          "url": "https://www.betclan.com/basketball/predictionsdetails/207045104/NY-Knicks-vs-PHX-Suns-prediction-h2h-tip-and-match-preview/",
-          "status": "partial",
-          "collected": 0
+          "url": "https://www.betclan.com/predictionsdetails/football/1563374/derby-v-blackburn-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 2
         },
         {
           "url": "https://www.betclan.com/predictionsdetails/football/1563379/swansea-v-charlton-prediction-h2h-tip-and-match-preview/",
@@ -10432,6 +10408,11 @@
           "collected": 2
         },
         {
+          "url": "https://www.betclan.com/basketball/predictionsdetails/206814576/Wonju-Promy-vs-Changwon-Sakers-prediction-h2h-tip-and-match-preview/",
+          "status": "ok",
+          "collected": 1
+        },
+        {
           "url": "https://www.betclan.com/predictionsdetails/football/1563382/wrexham-v-bolton-prediction-h2h-tip-and-match-preview/",
           "status": "ok",
           "collected": 2
@@ -10447,13 +10428,13 @@
     }
   ],
   "request_id": "",
-  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/53031152001",
+  "run_url": "https://github.com/juliomcm-tech/mister-mi/actions/runs/53034480633",
   "status": "partial",
   "pipeline_health": {
-    "checked_at": "2026-12-31T20:12:24.756334+00:00",
+    "checked_at": "2026-12-31T20:37:48.462541+00:00",
     "schedule": "13,43 * * * *",
     "timezone": "UTC",
-    "workflow_state": "active",
+    "workflow_state": "unknown",
     "scheduler_status": "unavailable",
     "last_scheduled_at": null,
     "last_successful_scheduled_at": null,
@@ -10464,7 +10445,8 @@
     "last_event": null,
     "last_run_url": null,
     "errors": {
-      "runs": "ValueError"
+      "workflow": "HTTP 403",
+      "runs": "HTTP 403"
     }
   },
   "run_event": "workflow_dispatch"
