@@ -11679,6 +11679,84 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "4393ee44ec92a297",
+      "sport": "football",
+      "home": "Pyramids FC",
+      "away": "National Bank of Egypt",
+      "match": "Pyramids FC vs National Bank of Egypt",
+      "competition": "Egypt Cup",
+      "kickoff": "2026-12-31T13:00:00+00:00",
+      "market": "FT_1X2",
+      "country": "Egypt",
+      "odds": 1.38,
+      "odds_source": "zulubet",
+      "odds_observed_at": "2026-12-31T00:02:24.815393+00:00",
+      "outcome": "HOME",
+      "selection": "Pyramids FC vence",
+      "score": 70.8,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Pyramids FC",
+          "away": "National Bank of Egypt",
+          "event_date": "2026-12-31",
+          "kickoff": "2026-12-31T13:00:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.zulubet.com/tips-31-12-2026.html",
+          "fetched_at": "2026-12-31T00:02:24.815393+00:00",
+          "competition": "Egypt Cup",
+          "metric": 77.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.38,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Egypt"
+        },
+        {
+          "source": "betclan",
+          "sport": "football",
+          "home": "Pyramids FC",
+          "away": "National Bank of Egypt",
+          "event_date": "2026-12-31",
+          "kickoff": null,
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.betclan.com/predictionsdetails/football/1649992/pyramids-fc-v-national-bank-of-egypt-prediction-h2h-tip-and-match-preview/",
+          "fetched_at": "2026-12-31T00:02:27.621689+00:00",
+          "competition": "Egypt Cup",
+          "metric": 70.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": null,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Egypt"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2026-12-31",
+      "first_seen": "2026-12-31T00:02:29.966026+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
@@ -11697,7 +11775,7 @@
       "resource": "soccer/all/20261231",
       "checked_at": "2026-12-30T23:43:37.904672+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-31T02:43:37.904672+00:00"
     },
     {
@@ -11767,10 +11845,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261223",
-      "checked_at": "2026-12-30T20:47:58.907789+00:00",
+      "checked_at": "2026-12-31T00:02:29.966026+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2026-12-30T23:47:58.907789+00:00"
+      "status": "ok",
+      "next_check_at": "2026-12-31T03:02:29.966026+00:00"
     },
     {
       "id": "espn",
@@ -11778,7 +11856,7 @@
       "resource": "soccer/all/20261221",
       "checked_at": "2026-12-30T23:43:37.904672+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2026-12-31T02:43:37.904672+00:00"
     }
   ],
@@ -11786,9 +11864,9 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2026-12-30T23:43:37.904672+00:00",
-    "window_from": "2026-12-30",
-    "window_through": "2027-01-01",
+    "generated_at": "2026-12-31T00:02:29.966026+00:00",
+    "window_from": "2026-12-31",
+    "window_through": "2027-01-02",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
     "complete_global_coverage": false,
     "counts_as_prediction": false,
@@ -11836,17 +11914,17 @@
     "fixtures": [],
     "counts_by_date": [
       {
-        "date": "2026-12-30",
-        "scheduled": 0,
-        "coverage": "configured_resources_only"
-      },
-      {
         "date": "2026-12-31",
         "scheduled": 0,
         "coverage": "configured_resources_only"
       },
       {
         "date": "2027-01-01",
+        "scheduled": 0,
+        "coverage": "configured_resources_only"
+      },
+      {
+        "date": "2027-01-02",
         "scheduled": 0,
         "coverage": "configured_resources_only"
       }
