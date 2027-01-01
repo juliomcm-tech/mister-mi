@@ -12819,10 +12819,10 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261231",
-      "checked_at": "2027-01-01T20:12:45.548430+00:00",
+      "checked_at": "2027-01-01T23:19:01.593707+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2027-01-01T23:12:45.548430+00:00"
+      "status": "ok",
+      "next_check_at": "2027-01-02T02:19:01.593707+00:00"
     },
     {
       "id": "espn",
@@ -12846,19 +12846,19 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261225",
-      "checked_at": "2027-01-01T20:12:45.548430+00:00",
+      "checked_at": "2027-01-01T23:19:01.593707+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2027-01-01T23:12:45.548430+00:00"
+      "status": "ok",
+      "next_check_at": "2027-01-02T02:19:01.593707+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261224",
-      "checked_at": "2027-01-01T20:12:45.548430+00:00",
+      "checked_at": "2027-01-01T23:19:01.593707+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2027-01-01T23:12:45.548430+00:00"
+      "status": "ok",
+      "next_check_at": "2027-01-02T02:19:01.593707+00:00"
     },
     {
       "id": "espn",
@@ -12873,8 +12873,8 @@
   "fixture_catalog": {
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
-    "status": "ok",
-    "generated_at": "2027-01-01T22:53:49.418900+00:00",
+    "status": "cached",
+    "generated_at": "2027-01-01T23:19:01.593707+00:00",
     "window_from": "2027-01-01",
     "window_through": "2027-01-03",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -12895,7 +12895,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "ok",
+        "status": "cached",
         "next_check_at": "2027-01-02T04:53:49.418900+00:00",
         "cache_from": "2027-01-01",
         "cache_through": "2027-01-08",
@@ -12934,7 +12934,7 @@
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "ok",
+        "status": "cached",
         "next_check_at": "2027-01-02T04:53:49.418900+00:00",
         "cache_from": "2027-01-01",
         "cache_through": "2027-01-08",
@@ -12975,17 +12975,9 @@
     "status": "error",
     "reason": "provider_challenge",
     "http_status": 403,
-    "response_type": "html",
     "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
-    "catalogue": {
-      "endpoint": "/api/sports",
-      "status": "error",
-      "reason": "provider_challenge",
-      "http_status": 403,
-      "response_type": "html",
-      "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação."
-    },
-    "searches": [],
-    "next_check_at": "2027-01-02T04:53:49.418900+00:00"
+    "response_type": "html",
+    "next_check_at": "2027-01-02T04:53:49.418900+00:00",
+    "deferred": true
   }
 }
