@@ -12310,7 +12310,7 @@
       "resource": "soccer/all/20261231",
       "checked_at": "2027-01-01T03:58:47.611046+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2027-01-01T06:58:47.611046+00:00"
     },
     {
@@ -12355,7 +12355,7 @@
       "resource": "soccer/all/20261225",
       "checked_at": "2027-01-01T03:58:47.611046+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2027-01-01T06:58:47.611046+00:00"
     },
     {
@@ -12364,7 +12364,7 @@
       "resource": "soccer/all/20261224",
       "checked_at": "2027-01-01T03:58:47.611046+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2027-01-01T06:58:47.611046+00:00"
     },
     {
@@ -12380,8 +12380,8 @@
   "fixture_catalog": {
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
-    "status": "cached",
-    "generated_at": "2027-01-01T03:58:47.611046+00:00",
+    "status": "ok",
+    "generated_at": "2027-01-01T04:23:52.520451+00:00",
     "window_from": "2027-01-01",
     "window_through": "2027-01-03",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
@@ -12397,16 +12397,37 @@
         "league": "bl1",
         "season": 2026,
         "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-        "checked_at": "2026-12-31T22:17:18.440971+00:00",
+        "checked_at": "2027-01-01T04:23:52.520451+00:00",
         "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "cached",
-        "next_check_at": "2027-01-01T04:17:18.440971+00:00",
-        "cache_from": "2026-12-31",
-        "cache_through": "2027-01-07",
-        "fixtures": [],
+        "status": "ok",
+        "next_check_at": "2027-01-01T10:23:52.520451+00:00",
+        "cache_from": "2027-01-01",
+        "cache_through": "2027-01-08",
+        "fixtures": [
+          {
+            "source": "openligadb",
+            "source_event_id": "83282",
+            "league": "bl1",
+            "season": 2026,
+            "sport": "football",
+            "country": "Germany",
+            "segment": "open",
+            "competition": "Bundesliga 1",
+            "home": "Borussia Dortmund",
+            "away": "1. FSV Mainz 05",
+            "date": "2027-01-08",
+            "kickoff": "2027-01-08T19:30:00+00:00",
+            "provider_finished": false,
+            "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+            "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
+            "license": "ODbL-1.0",
+            "license_url": "https://www.openligadb.de/en/license",
+            "counts_as_prediction": false
+          }
+        ],
         "failures": 0
       },
       {
@@ -12415,15 +12436,15 @@
         "league": "bl2",
         "season": 2026,
         "url": "https://api.openligadb.de/getmatchdata/bl2/2026",
-        "checked_at": "2026-12-31T22:17:18.440971+00:00",
+        "checked_at": "2027-01-01T04:23:52.520451+00:00",
         "attribution": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0",
         "license": "ODbL-1.0",
         "license_url": "https://www.openligadb.de/en/license",
         "counts_as_prediction": false,
-        "status": "cached",
-        "next_check_at": "2027-01-01T04:17:18.440971+00:00",
-        "cache_from": "2026-12-31",
-        "cache_through": "2027-01-07",
+        "status": "ok",
+        "next_check_at": "2027-01-01T10:23:52.520451+00:00",
+        "cache_from": "2027-01-01",
+        "cache_through": "2027-01-08",
         "fixtures": [],
         "failures": 0
       }
@@ -12452,7 +12473,7 @@
     "id": "oddspedia",
     "name": "Oddspedia API",
     "configured": true,
-    "checked_at": "2026-12-31T22:17:18.440971+00:00",
+    "checked_at": "2027-01-01T04:23:52.520451+00:00",
     "url": "https://widgets.oddspedia.com/",
     "counts_as_prediction": false,
     "used_in_analysis": false,
@@ -12461,9 +12482,17 @@
     "status": "error",
     "reason": "provider_challenge",
     "http_status": 403,
-    "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
     "response_type": "html",
-    "next_check_at": "2027-01-01T04:17:18.440971+00:00",
-    "deferred": true
+    "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação.",
+    "catalogue": {
+      "endpoint": "/api/sports",
+      "status": "error",
+      "reason": "provider_challenge",
+      "http_status": 403,
+      "response_type": "html",
+      "message": "A resposta exige verificação de navegador ou recusa tráfego automatizado. O coletor não tenta contornar essa verificação."
+    },
+    "searches": [],
+    "next_check_at": "2027-01-01T10:23:52.520451+00:00"
   }
 }
