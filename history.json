@@ -13593,6 +13593,84 @@
       "settled_at": null,
       "settlement_source": null,
       "paper_stake_units": 1.0
+    },
+    {
+      "id": "8b5a091eb5ae5207",
+      "sport": "football",
+      "home": "Real Sociedad",
+      "away": "Osasuna",
+      "match": "Real Sociedad vs Osasuna",
+      "competition": "Spain Primera Liga",
+      "kickoff": "2027-01-02T17:30:00+00:00",
+      "market": "FT_1X2",
+      "country": "Spain",
+      "odds": 1.63,
+      "odds_source": "zulubet",
+      "odds_observed_at": "2027-01-02T10:03:46.281337+00:00",
+      "outcome": "HOME",
+      "selection": "Real Sociedad vence",
+      "score": 74.3,
+      "tier": "silver",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "olbg",
+          "sport": "football",
+          "home": "Real Sociedad",
+          "away": "Osasuna",
+          "event_date": "2027-01-02",
+          "kickoff": "2027-01-02T17:30:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.olbg.com/betting-tips/Football/European_Competitions/Spain_Primera_Liga/Real_Sociedad_v_Osasuna/1?event_id=2052452",
+          "fetched_at": "2027-01-02T10:03:44.622603+00:00",
+          "competition": "Spain Primera Liga",
+          "metric": 93.33,
+          "metric_kind": "vote_pct",
+          "votes_for": 14,
+          "votes_total": 15,
+          "odds": 1.65,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Spain"
+        },
+        {
+          "source": "zulubet",
+          "sport": "football",
+          "home": "Real Sociedad",
+          "away": "Osasuna",
+          "event_date": "2027-01-02",
+          "kickoff": "2027-01-02T17:30:00+00:00",
+          "market": "FT_1X2",
+          "outcome": "HOME",
+          "url": "https://www.zulubet.com/tips-02-01-2027.html",
+          "fetched_at": "2027-01-02T10:03:46.281337+00:00",
+          "competition": "Spain La Liga",
+          "metric": 72.0,
+          "metric_kind": "model_pct",
+          "votes_for": 0,
+          "votes_total": 0,
+          "odds": 1.63,
+          "event_id": "",
+          "segment": "open",
+          "status": "scheduled",
+          "country": "Spain"
+        }
+      ],
+      "reason": "2 fontes concordam na mesma seleção e no mesmo mercado.",
+      "fixture_verification": {
+        "source": "openligadb_calendar",
+        "counts_as_prediction": false,
+        "status": "out_of_scope"
+      },
+      "date": "2027-01-02",
+      "first_seen": "2027-01-02T10:03:52.995576+00:00",
+      "criteria_revision": "84974be650e9",
+      "result": "pending",
+      "settled_at": null,
+      "settlement_source": null,
+      "paper_stake_units": 1.0
     }
   ],
   "result_sources": [
@@ -13602,7 +13680,7 @@
       "resource": "tennis/atp/20270101",
       "checked_at": "2027-01-02T09:39:25.169684+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2027-01-02T12:39:25.169684+00:00"
     },
     {
@@ -13611,7 +13689,7 @@
       "resource": "tennis/wta/20270101",
       "checked_at": "2027-01-02T09:39:25.169684+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2027-01-02T12:39:25.169684+00:00"
     },
     {
@@ -13627,19 +13705,19 @@
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261227",
-      "checked_at": "2027-01-02T06:44:09.629343+00:00",
+      "checked_at": "2027-01-02T10:03:52.995576+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2027-01-02T09:44:09.629343+00:00"
+      "status": "ok",
+      "next_check_at": "2027-01-02T13:03:52.995576+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "soccer/all/20261226",
-      "checked_at": "2027-01-02T06:44:09.629343+00:00",
+      "checked_at": "2027-01-02T10:03:52.995576+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2027-01-02T09:44:09.629343+00:00"
+      "status": "ok",
+      "next_check_at": "2027-01-02T13:03:52.995576+00:00"
     },
     {
       "id": "espn",
@@ -13673,7 +13751,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2027-01-02T09:39:25.169684+00:00",
+    "generated_at": "2027-01-02T10:03:52.995576+00:00",
     "window_from": "2027-01-02",
     "window_through": "2027-01-04",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
