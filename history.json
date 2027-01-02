@@ -12868,10 +12868,19 @@
       "date": "2027-01-02",
       "first_seen": "2027-01-02T00:09:05.417819+00:00",
       "criteria_revision": "84974be650e9",
-      "result": "pending",
-      "settled_at": null,
-      "settlement_source": null,
-      "paper_stake_units": 1.0
+      "result": "loss",
+      "settled_at": "2027-01-02T06:19:10.728063+00:00",
+      "settlement_source": "espn",
+      "paper_stake_units": 1.0,
+      "final_score": [
+        2,
+        3
+      ],
+      "settlement_evidence": {
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard?dates=20270101",
+        "source_event_id": "401892107",
+        "verified_at": "2027-01-02T06:19:10.728063+00:00"
+      }
     },
     {
       "id": "3fb1bb5759045c0c",
@@ -13356,20 +13365,65 @@
     {
       "id": "espn",
       "name": "ESPN",
-      "resource": "tennis/atp/20270101",
-      "checked_at": "2027-01-02T03:04:22.982378+00:00",
+      "resource": "soccer/aus.1/20270102",
+      "checked_at": "2027-01-02T06:19:10.728063+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2027-01-02T06:04:22.982378+00:00"
+      "status": "ok",
+      "next_check_at": "2027-01-02T09:19:10.728063+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/all/20270102",
+      "checked_at": "2027-01-02T06:19:10.728063+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2027-01-02T09:19:10.728063+00:00"
+    },
+    {
+      "id": "zulubet_results",
+      "name": "Zulubet (resultados)",
+      "resource": "zulubet/02-01-2027",
+      "checked_at": "2027-01-02T06:19:10.728063+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2027-01-02T09:19:10.728063+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "tennis/atp/20270101",
+      "checked_at": "2027-01-02T06:19:10.728063+00:00",
+      "collected": 0,
+      "status": "ok",
+      "next_check_at": "2027-01-02T09:19:10.728063+00:00"
     },
     {
       "id": "espn",
       "name": "ESPN",
       "resource": "tennis/wta/20270101",
-      "checked_at": "2027-01-02T03:04:22.982378+00:00",
+      "checked_at": "2027-01-02T06:19:10.728063+00:00",
       "collected": 0,
-      "status": "cached",
-      "next_check_at": "2027-01-02T06:04:22.982378+00:00"
+      "status": "ok",
+      "next_check_at": "2027-01-02T09:19:10.728063+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/aus.1/20270101",
+      "checked_at": "2027-01-02T06:19:10.728063+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2027-01-02T09:19:10.728063+00:00"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "resource": "soccer/all/20270101",
+      "checked_at": "2027-01-02T06:19:10.728063+00:00",
+      "collected": 1,
+      "status": "ok",
+      "next_check_at": "2027-01-02T09:19:10.728063+00:00"
     },
     {
       "id": "espn",
@@ -13377,7 +13431,7 @@
       "resource": "soccer/all/20261231",
       "checked_at": "2027-01-02T05:53:42.224892+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2027-01-02T08:53:42.224892+00:00"
     },
     {
@@ -13404,7 +13458,7 @@
       "resource": "soccer/all/20261225",
       "checked_at": "2027-01-02T05:53:42.224892+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2027-01-02T08:53:42.224892+00:00"
     },
     {
@@ -13413,7 +13467,7 @@
       "resource": "soccer/all/20261224",
       "checked_at": "2027-01-02T05:53:42.224892+00:00",
       "collected": 0,
-      "status": "ok",
+      "status": "cached",
       "next_check_at": "2027-01-02T08:53:42.224892+00:00"
     },
     {
@@ -13430,7 +13484,7 @@
     "id": "openligadb_calendar",
     "kind": "fixture_calendar",
     "status": "cached",
-    "generated_at": "2027-01-02T05:53:42.224892+00:00",
+    "generated_at": "2027-01-02T06:19:10.728063+00:00",
     "window_from": "2027-01-02",
     "window_through": "2027-01-04",
     "scope": "Futebol masculino · Alemanha · Bundesliga 1 e 2",
